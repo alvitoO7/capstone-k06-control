@@ -446,6 +446,8 @@ def audit_text(text: str, stem: str, params: dict, info: dict | None) -> tuple[l
             blockers.append(f"{stem}: Forbidden legacy title '{bad}'")
 
     for bad in params.get("typo_and_drift_blacklist", []):
+        if bad == "Tugas 3 Capstone Design 1" and stem.startswith("03_T3"):
+            continue
         if bad in text:
             blockers.append(f"{stem}: Blacklisted string '{bad}'")
 

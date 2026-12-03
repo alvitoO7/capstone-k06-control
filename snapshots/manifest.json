@@ -58,5 +58,34 @@
         "image3.jpeg: 220 DPI (<300)"
       ]
     }
+  },
+  "03_T3_Literatur.docx": {
+    "snapshot_sha256": "0d2cdb6f436892c41eaad145ce123d69afe31732e4a341384099ba20dd83aa49",
+    "original_name": "Kelompok 06_Nahlayla Punta_Tugas 3.docx",
+    "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 3.docx",
+    "last_modified_by": "Muhammad Alvito",
+    "modified_at": "2026-12-03T09:11:00Z",
+    "xray": {
+      "pages": 42,
+      "tables": 5,
+      "csl_citation_count": 69,
+      "mendeley_cite_count": 0,
+      "open_ins": 0,
+      "open_del": 0,
+      "comments": 0,
+      "pengesahan_has_image": true,
+      "low_dpi": [
+        "image1.png: 220 DPI (<300)",
+        "image5.jpg: 124 DPI (<300)",
+        "image6.jpg: 123 DPI (<300)",
+        "image7.jpeg: 181 DPI (<300)",
+        "image8.png: 72 DPI (<300)",
+        "image9.png: 102 DPI (<300)",
+        "image10.jpeg: 101 DPI (<300)",
+        "image11.jpeg: 107 DPI (<300)",
+        "image2.jpeg: 220 DPI (<300)",
+        "image3.jpeg: 220 DPI (<300)"
+      ]
+    }
   }
 }

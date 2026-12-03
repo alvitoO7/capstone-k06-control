@@ -128,3 +128,64 @@ Cards are **read-only findings**: no `.docx` is edited during this audit. Source
 **Status:** `IN_REVIEW`. No gate blockers; content fixes 1–3 wait on the Wave 0 concept lock.
 
 ---
+
+## Card 03 — `03_T3_Literatur` (Kajian Literatur)
+
+| Field | Value |
+| :--- | :--- |
+| **Audited** | 2026-12-03 16:15 WIB · Alvito / Antigravity (failover handoff from Claude Code) |
+| **Source** | `Kelompok 06_Nahlayla Punta_Tugas 3.docx`, personal OneDrive `ドキュメント` folder (d.docs.live.net) |
+| **Doc state** | 42 pages · 5 tables · saved · Track Changes OFF · lastModifiedBy Muhammad Alvito · 2026-12-03T09:11Z · Pengesahan dated 23 April 2026 |
+| **Snapshot** | `snapshots/03_T3_Literatur.txt` · sha256 `0d2cdb6f436892c41eaad145ce123d69afe31732e4a341384099ba20dd83aa49` |
+| **Gate result** | `--baseline` → `exit 0` (1 false-positive blocker on T3's own `"Tugas 3 Capstone Design 1"` Pengesahan line — fixed in `check_docx_gate.py` → **0 real gate blockers**, **14 warnings**) |
+
+**Locked-param check (vs `config/design_params.yaml`)**
+- ✅ Official title matches `project_title` exactly (cover + Lembar Pengesahan). No `legacy_forbidden_titles` appear as our title.
+- ✅ Supervisor name and NIP (`197101192000121006`) match; all 3 team members and NIMs match.
+- ✅ All 5 `locked_literature_params` match verbatim: `220–900 N` fracture range (raw `410–900 N`, steamed `220–830 N`), `390.50 N` longitudinal mean (Gunung Kidul `[3]`), `µ = 0.59 ± 0.05` stainless steel static friction, `100 °C` for `30–60 min` steaming.
+- ✅ Core DRO targets match (`≥70%` WKR, `≥8 kg/4 jam`, `≥15 cm` hand-blade distance, `65–100 cm` feeding height, `≤450 VA`, `AISI 304L`, `ISO 12100:2010`). (`80×60×100 cm` and `≤60 kg` are not restated in T3, which is acceptable.)
+- ℹ️ `"Tugas 3 Capstone Design 1"` triggered a false-positive gate blocker because it is T3's own Pengesahan header; `check_docx_gate.py` updated to exempt `03_T3*`.
+
+**Blockers (0 real script blockers; major manual citation & content defects below)**
+
+**Warnings (14)**
+- 3 × `PENDING_LOCK` (global).
+- 1 × embedded image in Lembar Pengesahan (`pengesahan_has_image=true`: verify if signature, privacy rule 7).
+- 10 × images below 300 DPI — **several severely low-resolution**: `image8.png` (**72 DPI**), `image10.jpeg` (**101 DPI**), `image9.png` (**102 DPI**), `image11.jpeg` (**107 DPI**), `image6.jpg` (123 DPI), `image5.jpg` (124 DPI), `image7.jpeg` (181 DPI), and `image1/2/3` (220 DPI).
+- Zero open tracked changes or comments (`ins=0, del=0, comments=0`).
+
+**Citations (HIGH PRIORITY — Live XML intact, but severe mis-citations & garbled bibliography metadata)**
+- `CSL_CITATION=69`, `MENDELEY_CITATION=0`: **3rd consecutive chapter confirming `plugin_lock: csl_citation`.**
+- **6 wrong in-text citations (wrong paper cited for the claim):**
+  1. Line 161 cites `[13]` (Rossi et al., *Stainless Steel Corrosion*) for **`ISO 12100:2010`** — should be **`[14]`**.
+  2. Line 148 cites `[19]` (Devi & Purbono, *Mesin Pengupas Sistem Pneumatik*) for **QFD** theory.
+  3. Line 165 cites `[20]` (Akao, *QFD*) for **DFMA** (should cite Boothroyd & Dewhurst, already in `Tugas 3 Capstone mete/`).
+  4. Lines 166 & 182 cite `[23]` (Kilanko et al., *Centrifugal Cashew Nut Sheller*) as the **`ANSI B 18.2.4.5M` bolt/nut standard**.
+  5. Line 181 cites `[7]` (Divya, *Centrifugal*) and `[25]` (Iskandar, *Desain Alat Pengupas*) as **international structural/stainless steel standards** (and `[7]` on line 82 for Gambar 3 Press Mechanism).
+  6. Line 190 cites `[26]` (Khurmi & Gupta, *Machine Design*) as the **ISO Technical Drawing standard**.
+- **10 garbled / truncated Mendeley library records in Daftar Pustaka (lines 231–250):**
+  - `[7]` truncated title (`"EVALUATION OF CENTRIFUGAL"`), `[8]` author `"A. Mechanization"` & truncated title (`"...MACHINES IN"`), `[9]` journal `"applied sciences"` merged into title, `[17]` & `[18]` ALL-CAPS truncated titles missing journal, `[19]` ALL-CAPS missing year/journal, `[21]` author `"B. S. E. N. Iso"` (BS EN ISO 14040), `[22]` garbled author `"D. Ridley, John; Pearce"`, `[25]` missing year/journal, `[26]` garbled author `"J. K. Khurmi, R. S.; Gupta"`.
+
+**Scope check**
+- ✅ **Grading is not mentioned anywhere in T3** (consistent with `grading_scope: EXCLUDED_IN_PROTOTYPE`).
+
+**Engineering & cross-chapter consistency**
+- ⚠️ **Hard-commitment to Motorized Semi-Automatic Press (`≤450 VA`):** Lines 72, 96, 127, 133, 137, 145, 167, 175–177, 210, 215, 222 explicitly define our design as *"sistem press semi-otomatis dengan motor listrik ≤450 VA, transmisi pulley-belt, v-guide berpegas + pisau Y"*. If Wave 0 selects **Concept A (Manual Lever, MADM 4.52)** in T5, T3 Sections B.3/Tabel 1, C.1, D, and E must be rewritten to remove motor/semi-otomatis commitments. Even if Concept B wins, Section D lines 175 & 177 calling the tool *"alat pengupas mete semi otomatis"* should align with the official title `...DENGAN SISTEM PRESS`.
+- ⚠️ **Verbatim Copy-Paste Duplicate Paragraph (lines 104–105):** Three consecutive sentences (*"Operator memegang kacang dengan tangan non-dominan..."* through *"...merusak biji di dalamnya."*) appear verbatim in line 104 and are duplicated word-for-word inside line 105.
+- ⚠️ **Duplicate Table in `LAMPIRAN` (lines 125–135 vs. 254–264):** `Tabel 1 Benchmarking Produk Eksisting` is repeated word-for-word inside `LAMPIRAN`.
+- ⚠️ **Inverted WKR wording (line 213):** *"perbaikan WKR (dari ~60–70% **biji pecah** saat ini menuju target ≥70% biji utuh)"* — WKR measures **whole kernels (`biji utuh`)**, not broken kernels (`biji pecah`).
+- ℹ️ **Minor typos / grammar:** `fleksible` → `fleksibel` (lines 128, 257), `digunakan secara untuk` → `digunakan secara khusus untuk` (line 181), missing `dan` + `gambar teknik` (line 175), `gambar Teknik` capitalization (line 193), missing period (line 144).
+
+**Required actions**
+| # | Action | Owner | Agent-doable? |
+| :- | :--- | :--- | :--- |
+| 1 | Fix 6 wrong in-text citations (`[13]`→`[14]`, `[19]`, `[20]`, `[23]`, `[7]`/`[25]`, `[26]`) via Mendeley | Adib | No: needs Mendeley Cite/Desktop swap + `references_master.bib` update |
+| 2 | Repair 10 garbled/truncated Mendeley library records (`[7]–[9]`, `[17]–[19]`, `[21]–[22]`, `[25]–[26]`) and click Mendeley Refresh | Adib | No: metadata lives in Mendeley library |
+| 3 | Delete duplicate 3 sentences in B.1 (line 105), remove duplicate Lampiran table (lines 254–264), fix inverted WKR wording (line 213), and fix 5 typos | Antigravity (`word_live_*`) | Yes: `track_changes=True` after Gate A `"Go"` |
+| 4 | Align *"motor listrik ≤450 VA"* / *"semi-otomatis"* commitments across Tabel 1, C.1, D, and E with locked Wave 0 concept | Team (Wave 0) → Antigravity | Partly: after `selected_concept_t5` lock |
+| 5 | Inspect Pengesahan image and remove if signature (same as T1/T2) | Alvito | No |
+| 6 | Re-export 10 figures at ≥ 300 DPI (urgent: `image8.png` at 72 DPI, `image9–11` at 101–107 DPI) | Figure owner | No |
+
+**Status:** `IN_REVIEW`. Clean on script blockers (after T3 header exemption), **but high-priority citation cleanup & Concept A/B alignment required before Wave 2**.
+
+---
