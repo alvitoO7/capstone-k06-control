@@ -1,0 +1,342 @@
+--- [word/document.xml] ---
+PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS
+Disusun oleh:
+Adib Farhan ‘Arifin | I0423009
+Muhammad Alvito Zaidan Ismail | I0423088
+Nahlayla Punta | I0423102
+PROGRAM STUDI TEKNIK MESIN
+FAKULTAS TEKNIK
+UNIVERSITAS SEBELAS MARET
+SURAKARTA
+2026
+LEMBAR PENGESAHAN
+Tugas 4 Capstone Design 1 dengan judul “PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS” ini telah diperiksa, disetujui, dan disahkan sebagai salah satu syarat untuk memenuhi mata kuliah pada Program Studi Teknik Mesin, Fakultas Teknik, Universitas Sebelas Maret.  Proyek ini disusun oleh mahasiswa dengan nama yang tercantum di bawah ini dan telah melalui proses bimbingan serta evaluasi oleh dosen pembimbing. Oleh karena itu, laporan ini dinyatakan layak untuk diajukan dan dipertanggungjawabkan.
+Surakarta, 6 Mei 2026
+Disusun oleh :
+Anggota 1 Adib Farhan ‘Arifin NIM I0423009 | Anggota 2 Muhammad Alvito Zaidan Ismail NIM I0423088 | Ketua Kelompok Nahlayla Punta NIM I0423102
+Disetujui Oleh :
+Dosen Pembimbing
+Dr. Ir. Rendy Adhi Rachmanto S.T., M.T.
+NIP 197101192000121006
+DAFTAR ISI
+LEMBAR PENGESAHAN	ii
+DAFTAR ISI	iii
+DAFTAR TABEL	v
+DAFTAR GAMBAR	vi
+A.	STRUKTUR PEKERJAAN PROYEK	1
+1.	Work Breakdown Structure (WBS) Proyek	1
+2.	Tahapan Kerja Utama dan Rincian Aktivitas	1
+3.	Keterkaitan Aktivitas dengan Tujuan Proyek dan DRO	5
+4.	Identifikasi Aktivitas Kritis terhadap Jadwal	6
+5.	Batasan Lingkup Pekerjaan	7
+B.	TIMELINE DAN JADWAL PELAKSAAN	8
+1.	Gambaran Umum Struktur Waktu Proyek	8
+2.	Gantt Chart Fase Capstone Design 1	8
+3.	Gantt Chart Fase Capstone Design 2	9
+4.	Milestone Utama Proyek	10
+5.	Hubungan Ketergantungan Antaraktivitas	13
+6.	Alokasi Waktu Bimbingan, Revisi, dan Validasi	15
+7.	Buffer Time dan Strategi Antisipasi Keterlambatan	15
+8.	Alasan Penetapan Urutan Kerja	16
+C.	PEMBAGIAN PERAN DAN TANGGUNG JAWAB	17
+1.	Daftar Anggota	18
+2.	Rincian Tanggung Jawab	18
+3.	Aktivitas yang Dikerjakan Bersama	20
+D.	SUMBER DAYA DAN BIAYA	20
+1.	Kebutuhan Perangkat Lunak	21
+2.	Kebutuhan Material, Komponen, dan Peralatan	22
+E.	IDENTIFIKASI RISIKO DAN STRATEGI MITIGASI	24
+F.	RENCANA MONITORING DAN EVALUASI PROGRES	30
+1.	Evaluasi Internal Tim	30
+2.	Dokumentasi Progres	31
+3.	Indikator Ketercapaian	31
+4.	Mekanisme Konsultasi	31
+5.	Penanganan Deviasi Jadwal	32
+DAFTAR PUSTAKA	33
+LAMPIRAN	34
+DAFTAR TABEL
+Tabel 1 Tahapan Kerja, Rincian Aktivitas, dan Keterkaitan DRO Proyek	1
+Tabel 2 Milestone Utama Proyek Capstone Design Alat Pengupas Kacang Mete	11
+Tabel 3 Hubungan Ketergantungan Antaraktivitas Proyek	13
+Tabel 4 Alokasi Buffer Time Proyek	15
+Tabel 5 Anggota Kelompok	18
+Tabel 6 Estimasi Biaya Alat Manual	22
+Tabel 7 Estimasi Biaya Alat Semi Otomatis	22
+Tabel 8 Peralatan dan APD	23
+Tabel 9 Risk Register	24
+Tabel 10 Prioritas Risiko	26
+Tabel 11 Matriks Prioritas	29
+DAFTAR GAMBAR
+Gambar 1 Work Breakdown Structure (WBS)	1
+Gambar 2 Gantt Chart Timeline Proyek Capstone Design 1	9
+Gambar 3 Gantt Chart Timeline Proyek Capstone Design 2	10
+STRUKTUR PEKERJAAN PROYEK
+Work Breakdown Structure (WBS) Proyek
+Struktur pekerjaan proyek Alat Pengupas Kacang Mete (Kacip) dengan Sistem Press disusun berdasarkan roadmap Capstone Design yang telah ditetapkan. Pekerjaan proyek secara keseluruhan dibagi menjadi 11 tahapan utama (T1-T11) yang mencakup seluruh siklus pengembangan produk, mulai dari identifikasi masalah hingga dokumentasi akhir. Setiap tahapan memuat aktivitas-aktivitas yang saling berkaitan dan berkontribusi langsung terhadap pencapaian tujuan proyek serta pemenuhan Design Requirements and Objectives (DRO) yang telah ditetapkan pada Tugas 2.
+Gambar 1 berikut menyajikan WBS proyek secara visual dalam bentuk bagan hierarki yang memperlihatkan dekomposisi setiap tahapan utama beserta aktivitas pendukungnya.
+Gambar 1 Work Breakdown Structure (WBS)
+Tahapan Kerja Utama dan Rincian Aktivitas
+Berdasarkan WBS pada Gambar 1, proyek ini terdiri atas 11 tahapan kerja utama. Tabel 1 merangkum setiap tahapan beserta rincian aktivitas, keterkaitan dengan DRO, dan status kekritisan terhadap jadwal proyek.
+Tabel 1 Tahapan Kerja, Rincian Aktivitas, dan Keterkaitan DRO Proyek
+Kode | Tahapan Kerja | Rincian Aktivitas Utama | Keterkaitan DRO | Kritis
+T1 | Identifikasi Masalah & Tujuan Desain | Identifikasi permasalahan pengupasan mete; analisis kelebihan & kekurangan produk di pasaran; penetapan tujuan, fungsi utama & batasan desain; studi kelayakan awal; perumusan masalah dan arah solusi. | DRO kapasitas (≥8 kg/4 jam), DRO keselamatan (jarak tangan-pisau ≥15 cm), DRO ergonomi (tinggi feeding 65-100 cm) | Tidak
+T2 | Analisis Kebutuhan & Spesifikasi | Observasi & wawancara pengguna (Desa Kudi); penyusunan VoC & HoQ; perumusan DRO; prioritas spesifikasi desain & target angka spesifikasi. | Seluruh DRO (kapasitas, keselamatan, ergonomi, persentase biji utuh) | Ya
+T3 | Studi Literatur & Teknologi Eksisting | Kajian literatur sifat kacang mete, mekanisme pemotongan, dan aspek keselamatan kerja; benchmarking dan peluang inovasi; kajian metode perancangan; kajian standar, regulasi, dan teknis pendukung; sintesis state-of-the-art. | DRO keselamatan, DRO material, standar teknis (ANSI, ISO) | Tidak
+T4 | Perencanaan Proyek | Penyusunan WBS & Gantt chart proyek; pembagian peran & tanggung jawab tim; estimasi biaya & RAB prototipe; identifikasi & mitigasi risiko (risk register); rencana monitoring & evaluasi progres. | Seluruh DRO (sebagai dasar perencanaan pelaksanaan) | Ya
+T5 | Generasi & Seleksi Konsep | Pengembangan alternatif konsep pengupasan dan sketsa tangan; analisis awal tiap konsep; evaluasi & seleksi konsep dengan MADM; penentuan konsep terpilih. | DRO biji utuh (≥70%), DRO kapasitas, DRO keselamatan | Ya
+T6 | Embodiment Design | Penetapan arsitektur sistem & konfigurasi komponen; pembuatan model gambar 3D (CAD): bentuk awal alat, tata letak, dimensi; simulasi komputasi komponen kritis (FEA/CAE); evaluasi kegagalan & keandalan subsistem (FMEA); validasi hasil analisis terhadap DRO. | DRO kapasitas, DRO biji utuh, DRO keselamatan | Ya
+T7 | Critical Analysis | Identifikasi komponen kritis; analisis beban, tegangan & faktor keamanan; pemasangan mekanisme penggerak; pemasangan safety guard, pelindung tangan & sistem feeding; integrasi subsistem & commissioning alat; uji fungsional, safety, dan ergonomi awal; revisi minor. | DRO kapasitas (≥8 kg/4 jam), DRO keselamatan (jarak ≥15 cm), DRO ergonomi (65-100 cm) | Ya
+T8 | Desain Rinci | Finalisasi desain 3D pasca analisis komponen kritis; penentuan dimensi final, toleransi & fits; pemilihan material akhir & penyusunan Bill of Materials (BOM); pembuatan gambar kerja sesuai standar ISO (2D engineering drawing); Design for Manufacturing & Assembly (DFMA). | DRO material, DRO dimensi, DRO keselamatan | Ya
+T9 | Prototyping | Perencanaan RAB pembuatan prototipe & rencana pengadaan; pengadaan material & komponen standar; fabrikasi mekanisme pisau press, v-guide berpegas & fixture; evaluasi kegagalan subsistem (FMEA); pemasangan mekanisme penggerak, pemasangan safety guard & sistem feeding (65-100 cm); integrasi subsistem, commissioning & inspeksi awal. | DRO kapasitas, DRO keselamatan, DRO ergonomi | Ya
+T10 | Pengujian & Validasi Prototipe | Uji fungsional pengupasan: WKR ≥70% biji utuh; uji kapasitas produksi: ≥8 kg/4 jam; uji keselamatan: jarak tangan-pisau ≥15 cm & paparan CNSL; uji ergonomi: tinggi feeding, postur kerja & beban fisiologis; analisis data pengujian & evaluasi kesesuaian terhadap DRO; revisi minor & penyempurnaan konfigurasi pasca-uji. | Seluruh DRO (verifikasi akhir) | Ya
+T11 | Dokumentasi Tugas Akhir | Penyusunan naskah TA Bab 1-3 (latar belakang, desain, literatur); penyusunan naskah TA Bab 4-5 (implementasi, pengujian, analisis); penyusunan kesimpulan & rekomendasi pengembangan lanjutan; finalisasi naskah, review pembimbing & revisi akhir; Design for Manufacturing & Assembly (DFMA) final. | Seluruh DRO (dokumentasi ketercapaian) | Tidak
+Keterkaitan Aktivitas dengan Tujuan Proyek dan DRO
+Seluruh tahapan kerja dirancang agar memiliki keterkaitan langsung dengan tujuan utama proyek, yaitu menghasilkan alat pengupas kacang mete dengan sistem press yang mampu meningkatkan efisiensi dan keselamatan kerja pengrajin di Desa Kudi. Tujuan proyek diturunkan dari hasil analisis kebutuhan pada Tugas 2 yang mencakup tiga dimensi utama: produktivitas, keselamatan, dan ergonomi. Ketiga dimensi ini tercermin dalam DRO sebagai berikut:
+DRO Produktivitas: kapasitas produksi ≥8 kg/4 jam dan persentase biji utuh ≥70% (Whole Kernel Ratio/WKR). DRO ini menjadi tolok ukur utama pada tahap T5 (seleksi konsep), T6 (embodiment design), T7 (critical analysis), dan T10 (pengujian validasi).
+DRO Keselamatan: jarak aman tangan-pisau ≥15 cm dan perlindungan terhadap paparan Cashew Nut Shell Liquid (CNSL). DRO ini diverifikasi mulai dari T3 (studi literatur standar keselamatan), T6, T8, hingga T10 (pengujian keselamatan).
+DRO Ergonomi: tinggi feeding 65-100 cm yang sesuai postur operator berdiri. DRO ini diintegrasikan dalam T6 (desain tata letak), T7 (commissioning), dan divalidasi pada T10.
+Keterkaitan antara tahapan dan DRO memastikan bahwa setiap keputusan desain dapat ditelusuri kembali (traceable) hingga ke kebutuhan pengguna yang teridentifikasi pada Tugas 1 dan Tugas 2.
+Identifikasi Aktivitas Kritis terhadap Jadwal
+Aktivitas kritis adalah aktivitas yang apabila mengalami keterlambatan akan secara langsung berdampak pada penyelesaian proyek secara keseluruhan. Berdasarkan analisis ketergantungan antaraktivitas, tahapan yang bersifat kritis terhadap jadwal adalah T2, T4, T5, T6, T7, T8, T9, dan T10 (ditandai 'Ya' pada Tabel 1). Alasan kekritisan masing-masing tahapan tersebut adalah sebagai berikut:
+T2 (Analisis Kebutuhan & Spesifikasi): menjadi landasan seluruh keputusan desain berikutnya. Keterlambatan pada tahap ini akan menunda dimulainya T3 dan T4 secara bersamaan.
+T4 (Perencanaan Proyek): dokumen rencana proyek harus tersedia sebelum eksekusi tahap T5 dan seterusnya dapat dimulai secara terkoordinasi.
+T5 (Generasi & Seleksi Konsep): konsep terpilih menjadi dasar seluruh pekerjaan desain pada T6-T8. Keterlambatan seleksi konsep akan menggeser seluruh jadwal implementasi.
+T6-T8 (Embodiment, Critical Analysis, Desain Rinci): ketiga tahapan ini membentuk jalur kritis utama dengan hubungan ketergantungan sekuensial yang ketat. Setiap keterlambatan akan memperpanjang durasi total proyek secara proporsional.
+T9 (Prototyping): tahap ini sangat bergantung pada ketersediaan material dan jadwal fabrikasi. Keterlambatan pengadaan bahan merupakan risiko kritis tertinggi.
+T10 (Pengujian & Validasi): batas waktu pengujian ditentukan oleh jadwal sidang Tugas Akhir, sehingga tahap ini memiliki tenggat waktu paling kaku dan tidak dapat diundur.
+Batasan Lingkup Pekerjaan
+Untuk menjaga fokus dan ketercapaian proyek dalam batas waktu dan sumber daya yang tersedia, lingkup pekerjaan ditetapkan secara eksplisit. Berikut adalah aktivitas yang termasuk dan tidak termasuk dalam proyek ini.
+Aktivitas yang termasuk dalam lingkup proyek:
+Perancangan dan pembuatan satu unit prototipe alat pengupas kacang mete dengan mekanisme press dan v-guide berpegas untuk satu jenis ukuran kacang mete standar.
+Penggunaan mekanisme penggerak ( tuas pengungkit atau motor listrik 450 VA dengan transmisi pulley-belt dan poros) sesuai konsep terpilih.
+Pengujian fungsional, kapasitas, keselamatan, dan ergonomi sesuai DRO yang telah ditetapkan.
+Penyusunan gambar kerja sesuai standar ISO, Bill of Materials (BOM), dan analisis DFMA.
+Dokumentasi lengkap dalam bentuk naskah Tugas Akhir (TA).
+Aktivitas yang tidak termasuk dalam lingkup proyek:
+Produksi massal alat atau komersialisasi produk.
+Otomasi penuh berbasis sensor, PLC, atau kontrol digital.
+Pengupasan lebih dari satu varian ukuran kacang mete dalam satu konfigurasi alat.
+Perancangan sistem pengolahan pasca-kupas (pemisahan biji, pengeringan, atau pengolahan CNSL).
+Pengujian jangka panjang (uji ketahanan >100 jam operasi) di luar anggaran dan waktu yang tersedia.
+TIMELINE DAN JADWAL PELAKSAAN
+Gambaran Umum Struktur Waktu Proyek
+Proyek Capstone Design Alat Pengupas Kacang Mete (Kacip) dengan Sistem Press dilaksanakan dalam rentang waktu 10 bulan secara berkesinambungan. Keseluruhan 11 tahapan kerja (T1-T11) merupakan satu rangkaian proyek yang tidak terputus, mulai dari identifikasi masalah pada Bulan 1 hingga pendadaran Tugas Akhir pada Bulan 10. Pembagian ke dalam dua mata kuliah, yaitu Capstone Design 1 (CD1) dan Capstone Design 2 (CD2), semata-mata merupakan pembagian administratif akademik: CD1 mencakup tahapan T1-T6 yang berlangsung hingga sekitar Bulan 6, sedangkan CD2 melanjutkan proyek dengan tahapan T7-T11 yang berlangsung hingga Bulan 10. Tidak ada jeda atau pengulangan antara kedua mata kuliah tersebut; CD2 dilanjutkan langsung dari titik penyelesaian CD1.
+Jadwal proyek disusun berdasarkan lima prinsip utama: (1) urutan logis aktivitas berbasis hubungan ketergantungan antartahapan, (2) alokasi rutin waktu konsultasi dan bimbingan yang terintegrasi dalam jadwal, (3) estimasi realistis untuk pengadaan material dan proses fabrikasi, (4) penyediaan buffer time pada titik-titik kritis jalur proyek, dan (5) sinkronisasi dengan tenggat asesmen yang ditetapkan oleh program studi.
+Gantt Chart Fase Capstone Design 1
+Gambar 2 menyajikan Gantt chart pelaksanaan proyek untuk fase CD1 yang mencakup Tugas 1 hingga Tugas 6. Kolom sumbu waktu menunjukkan Bulan 1 hingga Bulan 10 dengan pembagian per minggu (M1-M4). Bilah berwarna biru tua pada baris judul menandai tahapan utama, bilah oranye menandai aktivitas pelaksanaan, dan baris abu-abu menandai asesmen program studi.
+Gambar 2 Gantt Chart Timeline Proyek Capstone Design 1
+Berdasarkan Gambar 2, proyek dimulai pada Bulan 1 M1 dengan konsultasi perdana bersama dosen pembimbing dan penetapan judul alat. T1 (Identifikasi Masalah & Tujuan Desain) diselesaikan dalam rentang Bulan 1 M1 hingga Bulan 2 M2, dilanjutkan T2 (Analisis Kebutuhan & Spesifikasi) pada Bulan 2 M1-M4 dengan aktivitas utama observasi lapangan di Desa Kudi, penyusunan HoQ, dan perumusan DRO. T3 (Studi Literatur & Teknologi Eksisting) berlangsung sepanjang Bulan 3. T4 (Perencanaan Proyek) diselesaikan pada Bulan 3 M4 hingga Bulan 4 M2, meliputi penyusunan WBS, estimasi biaya RAB prototipe, dan penyusunan risk register. T5 (Generasi & Seleksi Konsep) berjalan di Bulan 4 M2-M4, dan T6 (Embodiment Design) mencakup Bulan 4 M4 hingga Bulan 5 M4. Fase CD1 diakhiri dengan dua asesmen: Asesmen 1 (pengumpulan laporan desain awal) pada akhir Bulan 5 dan Asesmen 2 (presentasi poster tim) pada awal Bulan 6.
+Gantt Chart Fase Capstone Design 2
+Gambar 3 menyajikan Gantt chart untuk fase CD2, yang merupakan kelanjutan langsung dari CD1 dalam satu proyek yang berkesinambungan. CD2 dimulai segera setelah Asesmen 2 CD1 selesai, tanpa jeda pelaksanaan, dan menggunakan sumbu waktu yang sama (Bulan 1-10 proyek).
+Gambar 3 Gantt Chart Timeline Proyek Capstone Design 2
+Berdasarkan Gambar 3, T7 (Critical Analysis) dimulai pada Bulan 6 M2 dan diselesaikan sekitar Bulan 7 M1, mencakup identifikasi komponen kritis, analisis FEA/CAE, dan FMEA. T8 (Desain Rinci) berlangsung pada Bulan 7 M1-M3 dengan luaran berupa gambar kerja ISO dan BOM final. T9 (Prototyping) merupakan tahapan dengan durasi terpanjang, yaitu Bulan 7 M3 hingga Bulan 9 M1, mencakup pengadaan material, fabrikasi rangka, mekanisme pisau press, pemasangan mekanisme penggerak, dan integrasi subsistem. T10 (Pengujian & Validasi) berlangsung pada Bulan 9 M1-M4, meliputi uji fungsional, kapasitas, keselamatan, dan ergonomi. T11 (Dokumentasi TA) berjalan secara paralel sejak Bulan 8 M2 dan diselesaikan pada Bulan 10 M1. Tiga asesmen akhir CD2 Dok. Desain Industri/Paten (Bulan 9 M4), Pameran Poster & Alat (Bulan 9 M3), dan Pendadaran TA (Bulan 10 M1) menandai penyelesaian seluruh proyek.
+Milestone Utama Proyek
+Milestone adalah titik kendali yang menandai penyelesaian satu tahapan atau pencapaian deliverable penting dalam proyek. Penetapan 17 milestone sepanjang Bulan 1-10 memungkinkan tim dan dosen pembimbing memverifikasi progres proyek secara berkala. Tabel 2 menyajikan seluruh milestone beserta target waktu dan indikator ketercapaiannya, dengan referensi waktu menggunakan sistem bulan proyek terpadu (Bulan 1-10).
+Tabel 2 Milestone Utama Proyek Capstone Design Alat Pengupas Kacang Mete
+Kode | Milestone | Target Waktu | Indikator Ketercapaian
+M-01 | Penetapan judul & kesepakatan lingkup proyek | Bulan 1 M1 | Notulensi konsultasi perdana, persetujuan pembimbing
+M-02 | Selesai T1: Rumusan masalah & tujuan desain ditetapkan | Bulan 1 M4-Bulan 2 M2 | Dokumen identifikasi masalah, tujuan desain, & studi kelayakan awal
+M-03 | Selesai T2: Spesifikasi desain (DRO) terverifikasi | Bulan 2 M4 | HoQ lengkap, DRO disetujui pembimbing
+M-04 | Selesai T3: State-of-the-art tersintesis | Bulan 3 M4 | Tabel benchmarking & sintesis posisi inovasi proyek
+M-05 | Selesai T4: Dokumen rencana proyek disetujui | Bulan 4 M2 | WBS, Gantt chart, RAB, risk register disetujui pembimbing
+M-06 | Selesai T5: Konsep terpilih ditetapkan | Bulan 4 M4 | Hasil MADM, sketsa konsep terpilih dengan justifikasi
+M-07 | Asesmen 1 CD1 (Laporan Desain Awal) | Bulan 5 M4 | Laporan T1-T5 dikumpulkan dan dinilai dosen
+M-08 | Selesai T6: Model 3D & perhitungan awal selesai | Bulan 5 M4 | File CAD, perhitungan kapasitas & daya, evaluasi awal DRO
+M-09 | Asesmen 2 CD1 (Poster & Presentasi Tim) | Bulan 6 M1 | Poster desain awal, presentasi 15 menit di hadapan dosen
+M-10 | Selesai T7: Analisis kritis terverifikasi | Bulan 6 M4-Bulan 7 M1 | Hasil FEA/CAE, FMEA, validasi terhadap DRO keselamatan & kekuatan
+M-11 | Selesai T8: Gambar kerja & BOM final | Bulan 7 M3 | 2D engineering drawing standar ISO, BOM lengkap, analisis DFMA
+M-12 | Selesai T9: Prototipe terakit & inspeksi awal | Bulan 8 M3-Bulan 9 M1 | Prototipe berfungsi, commissioning selesai, inspeksi awal lulus
+M-13 | Selesai T10: Validasi prototipe terhadap seluruh DRO | Bulan 9 M3-Bulan 9 M4 | WKR ≥70%, kapasitas ≥8 kg/4 jam, jarak tangan-pisau ≥15 cm terpenuhi
+M-14 | Asesmen 1 CD2 (Dok. Desain Industri / Paten Sederhana) | Bulan 9 M4 | Draft paten sederhana atau desain industri dikumpulkan ke program studi
+M-15 | Selesai T11: Naskah TA final disetujui pembimbing | Bulan 9 M4-Bulan 10 M1 | Naskah TA Bab 1-5 beserta kesimpulan, disetujui pembimbing untuk sidang
+M-16 | Asesmen 2 CD2 (Pameran Poster & Alat) | Bulan 9 M3 | Alat dapat didemonstrasikan secara fungsional di hadapan juri pameran
+M-17 | Asesmen 3 CD2 (Laporan TA & Pendadaran) | Bulan 10 M1 | Laporan final dikumpulkan, sidang pendadaran selesai & lulus
+Hubungan Ketergantungan Antaraktivitas
+Urutan pelaksanaan 11 tahapan proyek tidak bersifat bebas, melainkan mengikuti hubungan ketergantungan logis yang harus dijaga agar proyek dapat berjalan efisien. Tabel 3 merangkum jenis ketergantungan antartahapan. Perlu dicatat bahwa perpindahan dari T6 ke T7 (CD1 ke CD2) bukan merupakan jeda proyek, melainkan kelanjutan sekuensial dalam satu alur pengerjaan yang sama.
+Tabel 3 Hubungan Ketergantungan Antaraktivitas Proyek
+Tahap | Bergantung Pada | Jenis Ketergantungan | Keterangan
+T1 | Konsultasi perdana | Finish-to-Start | T1 dimulai setelah judul dan lingkup proyek disepakati bersama pembimbing pada Bulan 1 M1.
+T2 | T1 | Finish-to-Start | Analisis kebutuhan memerlukan rumusan masalah dan tujuan desain dari T1 sebagai dasar penyusunan VoC dan HoQ.
+T3 | T1, T2 (parsial) | Start-to-Start + lag 1 minggu | Studi literatur dapat dimulai bersamaan dengan akhir T2; pemahaman domain masalah dari T1 sudah cukup sebagai dasar awal.
+T4 | T2, T3 (parsial) | Finish-to-Start | Perencanaan proyek memerlukan DRO dari T2 dan gambaran teknologi dari T3 untuk estimasi biaya dan risk register yang realistis.
+T5 | T4 | Finish-to-Start | Generasi konsep hanya dimulai setelah dokumen rencana proyek (T4) disetujui pembimbing agar konsep sesuai batasan anggaran dan waktu.
+T6 | T5 | Finish-to-Start | Embodiment design menggunakan konsep terpilih dari T5 sebagai acuan penetapan arsitektur sistem dan konfigurasi komponen.
+T7 | T6 | Finish-to-Start | Analisis kritis dilakukan terhadap komponen yang telah didefinisikan pada model 3D Capstone Design 1 (T6).
+T8 | T7 | Finish-to-Start | Dimensi final, toleransi, dan BOM hanya dapat ditetapkan setelah hasil analisis kritis (T7) memverifikasi desain aman terhadap DRO.
+T9 | T8 | Finish-to-Start | Fabrikasi hanya dapat dilaksanakan setelah gambar kerja dan BOM final dari T8 tersedia dan divalidasi pembimbing.
+T10 | T9 | Finish-to-Start | Pengujian dan validasi dilakukan terhadap prototipe yang telah selesai dirakit dan di-commissioning pada T9.
+T11 | T9 (parsial), T10 | Start-to-Start + overlap | Bab 1-3 dapat ditulis paralel sejak T9 berjalan; Bab 4-5 baru dapat diselesaikan setelah data pengujian dari T10 tersedia.
+Dari pola ketergantungan pada Tabel 3, dapat diidentifikasi bahwa jalur kritis utama proyek adalah: T2-T4-T5-T6-T7-T8-T9-T10. Keterlambatan pada salah satu tahapan dalam jalur ini akan secara langsung menggeser seluruh jadwal berikutnya. Sebaliknya, T3 dan T11 memiliki fleksibilitas parsial karena dapat berjalan secara paralel dengan tahapan lain, meskipun tetap harus diselesaikan sebelum batas waktu asesmen masing-masing.
+Alokasi Waktu Bimbingan, Revisi, dan Validasi
+Waktu konsultasi dengan dosen pembimbing dialokasikan sebagai bagian integral dari jadwal proyek, bukan sebagai tambahan di luar jadwal. Hal ini penting agar umpan balik pembimbing dapat ditindaklanjuti sebelum tahapan berikutnya dimulai. Ketentuan alokasi yang ditetapkan tim adalah sebagai berikut:
+Konsultasi rutin dijadwalkan minimum dua kali per bulan, pada setiap minggu kedua dan keempat, sepanjang Bulan 1 hingga Bulan 10. Setiap sesi menghasilkan catatan progres dan arahan yang didokumentasikan dalam logbook tim.
+Alokasi revisi dokumen ditetapkan selama 3-5 hari kerja setelah setiap sesi konsultasi, sehingga perbaikan dapat diselesaikan sebelum pekerjaan tahapan berikutnya dimulai.
+Satu minggu persiapan ekstra dialokasikan sebelum setiap asesmen, mencakup finalisasi dokumen, latihan presentasi, dan pengecekan kelengkapan deliverable.
+Proses validasi DRO pada T10 dialokasikan selama tiga minggu tersebar (Bulan 9 M1-M4) dengan setiap jenis pengujian mendapatkan alokasi waktu tersendiri agar tidak saling mengganggu.
+Buffer Time dan Strategi Antisipasi Keterlambatan
+Buffer time merupakan cadangan waktu yang sengaja disisipkan pada titik-titik kritis jadwal untuk mengantisipasi keterlambatan yang tidak dapat sepenuhnya diprediksi. Tabel 4 menyajikan lokasi, durasi, dan justifikasi setiap buffer time yang direncanakan dalam proyek ini.
+Tabel 4 Alokasi Buffer Time Proyek
+Lokasi Buffer | Durasi Buffer | Posisi dalam Jadwal | Justifikasi
+Antara T4 dan T5 | 1 minggu | Bulan 4 M2 | Finalisasi dokumen rencana proyek oleh pembimbing sebelum generasi konsep dimulai.
+Transisi T6 ke T7 (lintas mata kuliah) | 1 minggu | Bulan 6 M1-M2 | Penyesuaian jadwal apabila ada revisi pasca-Asesmen CD1; menghindari carry-over masalah ke CD2.
+Antara T8 dan T9 (pengadaan) | 3-5 hari kerja | Bulan 7 M3-M4 | Konfirmasi vendor fabrikasi dan waktu pengiriman material; lead time pengadaan komponen standar (bearing, motor).
+Selama T9 (fabrikasi) | 1 minggu tersebar | Bulan 8-9 | Mengantisipasi keterlambatan mesin, pengerjaan ulang komponen, atau penyesuaian dimensi di lapangan.
+Antara T10 dan penulisan T11 Bab 4-5 | 3-5 hari kerja | Bulan 9 M3-M4 | Analisis data pengujian dan revisi minor sebelum hasil dapat dituangkan ke dalam naskah TA.
+Menjelang Asesmen 3 (Pendadaran) | 1 minggu | Bulan 9 M4-Bulan 10 M1 | Revisi akhir naskah TA berdasarkan umpan balik pembimbing; persiapan bahan sidang.
+Total buffer time yang direncanakan adalah sekitar 4-5 minggu tersebar sepanjang Bulan 1-10. Strategi penanganan deviasi jadwal yang disepakati tim adalah: (1) keterlambatan ≤1 minggu buffer time yang tersedia diaktifkan tanpa penyesuaian lingkup; (2) keterlambatan 1-2 minggu tim melakukan akselerasi dengan pembagian tugas paralel antaranggota; (3) keterlambatan >2 minggu tim segera melaporkan kepada dosen pembimbing untuk evaluasi dan kemungkinan penyesuaian milestone.
+Alasan Penetapan Urutan Kerja
+Urutan 11 tahapan dalam Gantt chart mencerminkan logika pengembangan produk yang sistematis. Berikut adalah justifikasi penetapan urutan untuk aktivitas-aktivitas yang saling bergantung:
+T1 sebelum T2: rumusan masalah dan tujuan desain dari T1 merupakan prasyarat untuk menetapkan Voice of Customer yang relevan pada T2. Tanpa pemahaman masalah yang jelas, proses wawancara pengguna tidak akan terarah.
+T3 paralel dengan akhir T2: studi literatur dapat dimulai segera setelah tim memahami domain masalah dari T1, sehingga T3 tidak perlu menunggu seluruh T2 selesai. Strategi ini menghemat sekitar satu minggu pada jalur kritis.
+T5 setelah T4: penetapan konsep (T5) baru bermakna jika telah ada rencana proyek (T4) yang mengatur batas waktu, biaya, dan risiko. Memulai T5 sebelum T4 selesai berisiko menghasilkan konsep yang tidak dapat diimplementasikan dalam batas sumber daya yang ada.
+T7 langsung setelah T6 tanpa jeda: perpindahan dari T6 (CD1) ke T7 (CD2) tidak memerlukan jeda proyek. Satu minggu buffer yang disisipkan di awal CD2 semata-mata untuk mengantisipasi revisi pasca-asesmen CD1, bukan karena ada discontinuity dalam alur kerja.
+T9 setelah T8, bukan setelah T7: fabrikasi dilakukan hanya setelah gambar kerja final dan BOM tersedia dari T8, guna menghindari biaya fabrikasi ulang akibat perubahan dimensi atau material yang mungkin terjadi pada T8.
+T11 paralel dengan T9-T10: penulisan TA Bab 1-3 tidak memerlukan hasil pengujian dan dapat dikerjakan paralel sejak T9 berjalan. Strategi ini menghemat sekitar 4-6 minggu waktu total penyelesaian proyek dibandingkan apabila T11 dikerjakan secara sekuensial penuh setelah T10.
+PEMBAGIAN PERAN DAN TANGGUNG JAWAB
+Pembagian peran dan tanggung jawab antaranggota tim disusun berdasarkan prinsip keadilan beban kerja, kejelasan akuntabilitas, dan kesesuaian dengan kompetensi masing-masing anggota. Pembagian ini penting agar tidak terjadi tumpang tindih pekerjaan, kekosongan tanggung jawab, maupun ketidakseimbangan beban kerja selama proyek berlangsung. Meskipun demikian, seluruh anggota tim tetap diharapkan memahami keseluruhan proyek secara utuh (bukan hanya tugasnya masing-masing) sehingga proyek dapat terus berjalan apabila terjadi perubahan kondisi atau hambatan tertentu pada salah satu anggota.
+Mengingat proyek ini adalah perancangan alat pengupas kacang mete semi otomatis dengan sistem press yang melibatkan aspek kajian ilmiah, perancangan mekanis, analisis standar dan regulasi, perencanaan proyek, serta fabrikasi dan pengujian, pembagian tugas dirancang agar setiap anggota memiliki domain tanggung jawab utama yang jelas sekaligus terlibat dalam aktivitas lintas domain pada tahap-tahap tertentu.
+Daftar Anggota
+Tabel 5 Anggota Kelompok
+No | Nama | NIM | Jabatan | Peran Utama
+1. | Nahlayla Punta | I0423102 | Ketua | Koordinator proyek, penanggung jawab desain mekanis sistem press dan v-guide, penanggung jawab integrasi laporan.
+2. | Adib Farhan ‘Arifin | I0423009 | Anggota | Penanggung jawab kajian literatur ilmiah dan standar regulasi, analisis sifat mekanis bahan baku, penanggung jawab gambar teknik.
+3. | Muhammad Alvito Zaidan Ismail | I0423088 | Anggota | Penanggung jawab sistem penggerak, perencanaan proyek (WBS, jadwal, RAB, risiko), penanggung jawab pengujian dan validasi kinerja.
+Rincian Tanggung Jawab
+Nahlayla Punta
+Sebagai ketua kelompok, Nahlayla bertanggung jawab atas koordinasi dan pengendalian keseluruhan jalannya proyek. Tanggung jawab utamanya meliputi:
+Pertama, memimpin dan memfasilitasi seluruh rapat tim mingguan serta memastikan agenda rapat berjalan produktif dan selesai tepat waktu. Kedua, merancang dan mengembangkan konsep mekanisme press utama mencakup geometri pisau Y, sistem v-guide berpegas, mekanisme penekanan, dan zona loading berdasarkan data sifat mekanis bahan baku yang diperoleh dari kajian literatur maupun pengujian empiris bahan baku lokal. Ketiga, menyusun model CAD 3D keseluruhan assembly alat menggunakan SolidWorks atau Fusion 360, memastikan tidak ada konflik geometri antar komponen, dan menghasilkan gambar assembly akhir. Keempat, mengintegrasikan seluruh bagian laporan dari semua anggota menjadi satu dokumen yang kohesif, konsisten, dan memenuhi format penulisan yang ditetapkan. Kelima, menjadi penghubung utama antara tim dengan dosen pembimbing menjadwalkan sesi konsultasi, menyiapkan materi konsultasi, dan mendistribusikan hasil konsultasi kepada seluruh anggota tim.
+Adib Farhan 'Arifin
+Adib bertanggung jawab atas seluruh pekerjaan berbasis literatur ilmiah dan standar teknis yang menjadi fondasi keputusan desain. Tanggung jawab utamanya meliputi:
+Pertama, melakukan kajian literatur ilmiah secara mendalam mencakup sifat mekanis kacang mete, mekanisme embrittlement cangkang akibat pra-perlakuan termal, mekanisme pengupasan berbasis press, bahaya CNSL, serta standar dan regulasi yang relevan (ISO 12100:2010, Permenaker No. 5 Tahun 2018, ANSI B 18.2.4.5M, dan standar material AISI 304L) sebagaimana telah dihasilkan pada Tugas 3. Kedua, melaksanakan pengujian sifat mekanis bahan baku lokal pada tahap awal proyek mengukur dimensi dan gaya fraktur sampel kacang mete dari Desa Kudi, Wonogiri untuk mengkonfirmasi atau merevisi parameter desain yang diasumsikan dari literatur. Ketiga, membuat seluruh gambar kerja (engineering drawing) komponen dalam format 2D berstandar ISO, mencakup gambar detail setiap komponen beserta toleransi, anotasi, dan daftar bahan (Bill of Materials/BOM). Keempat, menyusun dan memutakhirkan daftar pustaka proyek menggunakan reference management software (Mendeley) sesuai gaya sitasi IEEE.
+Muhammad Alvito Zaidan Ismail
+Alvito bertanggung jawab atas aspek rekayasa sistem penggerak dan perencanaan proyek secara menyeluruh. Tanggung jawab utamanya meliputi:
+Pertama, merancang sistem penggerak agar mampu memenuhi kebutuhan gaya dan kapasitas alat. Kedua, bertanggung jawab penuh atas seluruh dokumen perencanaan proyek (Tugas 4) meliputi WBS, Gantt chart, estimasi RAB, risk register, dan rencana monitoring. Keempat, memimpin pelaksanaan pengujian dan validasi kinerja alat pada tahap akhir, mengukur parameter whole kernel recovery (WKR), kapasitas produksi ( kg/4 jam), dan memverifikasi ketercapaian DRO yang telah ditetapkan.
+Aktivitas yang Dikerjakan Bersama
+Terdapat sejumlah aktivitas yang bersifat lintas domain dan memerlukan kontribusi aktif dari seluruh anggota tim secara bersama-sama, yaitu:
+Pertama, pengujian sifat mekanis bahan baku lokal (Milestone M2). Pengujian ini memerlukan keterlibatan semua anggota karena hasilnya berdampak langsung pada keputusan desain di semua domain geometri v-guide (Nahlayla), parameter gaya referensi desain (Adib), dan spesifikasi mekanisme penggerak (Alvito). Kedua, sesi konsultasi dengan dosen pembimbing. Seluruh anggota wajib hadir dalam setiap sesi konsultasi formal agar keputusan yang dihasilkan dipahami dan disepakati bersama, bukan hanya oleh ketua. Ketiga, fabrikasi dan perakitan alat. Proses fabrikasi di bengkel memerlukan keterlibatan semua anggota mengingat cakupan pekerjaan fisiknya yang tidak dapat diselesaikan oleh satu orang dalam waktu yang tersedia. Keempat, pengujian dan validasi kinerja alat. Pengujian dilakukan bersama untuk memastikan pengamatan yang objektif dan komprehensif terhadap performa alat, termasuk pengamatan terhadap aspek keselamatan dan paparan CNSL yang memerlukan lebih dari satu pengamat secara bersamaan.
+SUMBER DAYA DAN BIAYA
+Perencanaan sumber daya merupakan bagian kritis dalam manajemen proyek perancangan alat pengupas mete semi otomatis ini. Pada tahap ini, estimasi kebutuhan disusun berdasarkan analisis komponen utama alat yang telah diidentifikasi dalam spesifikasi desain, yakni sistem rangka dan struktur, komponen mekanik transmisi dan pembelah, sistem kelistrikan dan kontrol, bahan habis pakai proses manufaktur, serta peralatan kerja pendukung. Estimasi biaya yang disajikan bersifat awal namun realistis, dengan harga satuan yang mengacu pada harga pasar daring (online marketplace) yang dapat diverifikasi melalui tautan referensi pada setiap item. Pendekatan ini dipilih karena mencerminkan harga aktual yang akan dihadapi tim pada saat pengadaan, sekaligus memungkinkan pembaruan harga secara real-time apabila terjadi perubahan harga pasar sebelum tahap implementasi dimulai.
+Sumber daya proyek dikelompokkan ke dalam dua kategori besar, yaitu sumber daya fisik (material, komponen, dan peralatan) serta sumber daya perangkat lunak (software). Kedua kategori ini saling melengkapi: sumber daya fisik digunakan pada tahap fabrikasi dan perakitan, sedangkan sumber daya perangkat lunak digunakan pada tahap perancangan teknis yang mendahului proses fabrikasi.
+Kebutuhan Perangkat Lunak
+Sebelum memasuki tahap fabrikasi, tim memerlukan perangkat lunak teknik untuk menyelesaikan proses perancangan secara digital. Kebutuhan perangkat lunak yang diidentifikasi adalah sebagai berikut.
+Pertama, perangkat lunak Computer-Aided Design (CAD) tiga dimensi digunakan untuk memodelkan geometri alat secara menyeluruh, menyusun arsitektur produk, dan menghasilkan gambar kerja (engineering drawing). Perangkat lunak yang digunakan adalah SolidWorks 2022 (lisensi kampus Universitas Sebelas Maret) atau alternatifnya Autodesk Fusion 360 (lisensi pendidikan gratis). Kedua perangkat lunak ini memungkinkan pembuatan model CAD parametrik, simulasi kinematika mekanisme, dan ekspor gambar teknik berformat standar.
+Kedua, perangkat lunak Computer-Aided Engineering (CAE) atau analisis elemen hingga (Finite Element Analysis/FEA) digunakan untuk memvalidasi kekuatan struktur rangka, tegangan pada poros, dan performa komponen kritis secara simulasi sebelum fabrikasi dilakukan. Perangkat lunak yang digunakan adalah ANSYS Student (lisensi gratis untuk mahasiswa) atau modul simulasi bawaan SolidWorks Simulation. Penggunaan perangkat lunak ini akan dilaksanakan pada tahapan berikutnya (Tugas 5 dan seterusnya), namun perlu diidentifikasi sejak tahap perencanaan agar ketersediaan akses lisensi dapat dipastikan lebih awal.
+Ketiga, perangkat lunak pengolah dokumen dan manajemen referensi digunakan selama keseluruhan proyek berlangsung. Penyusunan laporan menggunakan Microsoft Word, sedangkan manajemen referensi dan sitasi menggunakan Mendeley sesuai ketentuan Petunjuk Tugas yang mewajibkan penggunaan reference management software.
+Seluruh perangkat lunak di atas dapat diakses tanpa biaya tambahan melalui fasilitas lisensi kampus atau lisensi pendidikan resmi dari pengembang, sehingga tidak menimbulkan beban biaya tambahan pada anggaran proyek.
+Kebutuhan Material, Komponen, dan Peralatan
+Estimasi kebutuhan material, dan komponen disusun berdasarkan hasil identifikasi awal desain konseptual alat pengupas mete. Terdapat 2 ide konsep alat yang akan dirancang dan dipilih pada Tugas 5. Rangkuman estimasi biaya pengadaan alat dibagi menjadi 2 yaitu manual dan semi otomatis, dengan rincian anggarannya terdapat di lampiran.
+Alat Pengupas Kacang Mete Manual
+Tabel 6 Estimasi Biaya Alat Manual
+No | Komponen | Subtotal
+1 | Rangka dan Struktur | Rp1.004.000
+2 | Komponen Mekanik | Rp423.000
+ | Total | Rp1.427.000
+Alat Pengupas Kacang Mete Semi Otomatis
+Tabel 7 Estimasi Biaya Alat Semi Otomatis
+No | Komponen | Subtotal
+1 | Rangka dan Struktur | Rp1.814.500
+2 | Komponen Mekanik | Rp2.999.000
+3 | Sistem Listrik dan Kontrol | Rp2.330.000
+ | Total | Rp7.143.500
+Proses manufaktur alat pengupas mete memerlukan berbagai peralatan untuk mendukung tahapan pengukuran, pemotongan, pemesinan, penyambungan, perakitan, hingga proses finishing. Peralatan yang digunakan dipilih sesuai dengan kebutuhan proses fabrikasi agar setiap komponen dapat dibuat sesuai dimensi rancangan dan memiliki kualitas yang baik. Selain mesin utama, digunakan pula berbagai alat ukur, alat bantu, dan alat keselamatan kerja untuk menunjang ketelitian, efisiensi, serta keselamatan selama proses manufaktur.
+Tabel 8 Peralatan dan APD
+No. | Peralatan | Fungsi
+1 | Gerinda tangan | Memotong material, merapikan hasil pengelasan, dan menghaluskan permukaan komponen.
+2 | Gerinda duduk | Mengasah pahat, merapikan tepi komponen, dan membentuk ujung alat potong.
+3 | Mesin las SMAW | Menyambungkan rangka dan komponen berbahan baja.
+4 | Mesin milling | Membuat bidang datar, alur, dan membentuk komponen sesuai rancangan.
+5 | Mesin bubut | Membuat komponen silindris seperti poros dan bushing.
+6 | Mesin bor duduk | Membuat lubang baut, poros, dan lubang perakitan.
+7 | Penggaris siku | Memastikan kesikuan komponen.
+8 | Jangka sorong | Mengukur dimensi luar, dalam, dan kedalaman secara presisi.
+9 | Mistar baja | Mengukur dan memberi tanda pada material.
+10 | Meteran | Mengukur dimensi material berukuran panjang.
+11 | Ragum | Menjepit benda kerja selama proses manufaktur.
+12 | Palu | Membantu proses perakitan dan penyetelan komponen.
+13 | Kikir | Menghaluskan hasil pemotongan dan pengeboran.
+14 | Sikat kawat | Membersihkan kerak las dan kotoran.
+15 | Set kunci pas/ring dan kunci L | Merakit dan mengencangkan baut serta mur.
+16 | Tang kombinasi | Membantu memegang dan membentuk komponen kecil.
+17 | APD | Melindungi operator selama proses manufaktur.
+IDENTIFIKASI RISIKO DAN STRATEGI MITIGASI
+Identifikasi risiko merupakan komponen esensial dalam perencanaan proyek perancangan alat pengupas kacang mete semi otomatis ini. Proyek ini memiliki karakteristik risiko yang cukup kompleks karena melibatkan perpaduan antara proses desain teknis yang bergantung pada data empiris sifat mekanis bahan baku lokal, pengadaan komponen yang sebagian bersifat custom, proses fabrikasi di bengkel umum, serta validasi kinerja terhadap DRO yang telah ditetapkan.
+Sejumlah asumsi desain seperti rentang gaya fraktur 220-830 N untuk kacang mete dalam kondisi dikukus [1], koefisien gesekan stainless steel µ = 0,59 [2], dan target whole kernel recovery ≥70% [3] belum divalidasi secara empiris terhadap bahan baku lokal dari Desa Kudi, Wonogiri. Kondisi ini menciptakan ketidakpastian teknis yang harus dikelola secara antisipatif, bukan reaktif.
+Risiko-risiko berikut dikategorikan berdasarkan sumbernya, dinilai berdasarkan probabilitas dan keparahan dampaknya, serta dilengkapi dengan strategi mitigasi dan rencana cadangan.
+Tabel 9 Risk Register
+No | Risiko | Sumber/Penyebab | Dampak Potensial
+1 | Data gaya fraktur kacang mete lokal Wonogiri berbeda signifikan dari referensi literatur. | Data literatur menggunakan sampel dari lokasi berbeda; varietas lokal Wonogiri belum diuji secara empiris. | Parameter gaya pisau dan kapasitas motor tidak valid; target WKR ≥70% tidak tercapai.
+2 | Pisau Y AISI 304L custom tidak tersedia sesuai spesifikasi atau mengalami keterlambatan pengadaan. | Komponen berstatus custom; tidak tersedia sebagai produk standar di pasaran lokal. | Jadwal fabrikasi tertunda; desain pisau harus diubah.
+3 | Mekanisme v-guide berpegas tidak mampu mengakomodasi variasi ukuran kacang mete lokal. | Dimensi kacang mete Wonogiri belum tervalidasi; data dimensi dari literatur menggunakan sampel Gunung Kidul. | Tingkat biji pecah meningkat; WKR di bawah target ≥70% DRO.
+4 | Motor listrik (jika konsep semi otomatis terpilih) tidak cukup untuk menggerakkan mekanisme press pada beban puncak. | Gaya fraktur puncak bisa mencapai 900 N; momen puntir dan rasio transmisi belum diverifikasi rinci. | Mesin macet saat operasi; motor terbakar; produksi terhenti.
+5 | Keterbatasan akses dan jadwal fasilitas laboratorium/bengkel fabrikasi. | Fasilitas lab digunakan bersama banyak kelompok; jadwal mesin las, gerinda, bor, bubut, dan milling bisa bentrok. | Keterlambatan proses fabrikasi; jadwal keseluruhan mundur.
+6 | Percikan CNSL pada tahap pengujian kinerja mencederai anggota tim. | Proses pembelahan cangkang melepaskan CNSL; sistem splash guard belum sepenuhnya tervalidasi. | Iritasi kulit atau mata anggota tim; pengujian harus dihentikan.
+7 | Konsultasi dengan dosen pembimbing tidak terjadwal tepat waktu sehingga revisi desain tertunda. | Kesibukan dosen pembimbing; komunikasi yang kurang proaktif dari tim. | Keputusan desain tertunda; milestone tidak tercapai sesuai jadwal.
+8 | Hasil fabrikasi tidak sesuai toleransi desain akibat keterbatasan presisi bengkel umum. | Bengkel umum tidak selalu memiliki alat ukur presisi; operator bengkel mungkin tidak terbiasa toleransi teknik mesin. | Dimensi v-guide dan zona pisau tidak akurat; WKR turun; risiko keselamatan meningkat.
+9 | Salah satu anggota tim tidak dapat menjalankan tugasnya karena sakit atau kendala lain. | Kondisi kesehatan tidak terduga; padatnya jadwal akademik anggota. | Beban kerja tidak seimbang; milestone terlambat.
+10 | Harga komponen naik signifikan antara waktu estimasi RAB dan waktu pengadaan aktual. | Fluktuasi harga pasar daring; kelangkaan komponen tertentu. | Total biaya melebihi anggaran; perlu penyesuaian spesifikasi.
+Tabel 10 Prioritas Risiko
+No | Risiko | P | S | Prioritas | Strategi Mitigasi
+1 | Data gaya fraktur kacang mete lokal Wonogiri berbeda signifikan dari referensi literatur. | Tinggi | Tinggi | Kritis | Lakukan uji tekan pada sampel kacang mete dari Desa Kudi sebelum finalisasi spesifikasi motor dan dimensi pisau. Atau gunakan nilai gaya tertinggi dari literatur (900 N) sebagai batas atas desain konservatif.
+2 | Pisau Y AISI 304L custom tidak tersedia sesuai spesifikasi atau mengalami keterlambatan pengadaan. | Tinggi | Tinggi | Kritis | Identifikasi minimal 2 pemasok custom cutting sejak awal; lakukan pemesanan lebih awal dari jadwal. Pertimbangkan alternatif pisau dari pelat AISI 304L yang dibentuk ulang di bengkel setempat.
+3 | Mekanisme v-guide berpegas tidak mampu mengakomodasi variasi ukuran kacang mete lokal. | Tinggi | Tinggi | Kritis | Ukur minimal 50 sampel kacang mete dari Desa Kudi sebelum finalisasi desain v-guide; rancang v-guide adjustable. Siapkan dua varian v-guide dengan dimensi berbeda untuk diuji pada tahap validasi.
+4 | Motor listrik (jika konsep semi otomatis terpilih) tidak cukup untuk menggerakkan mekanisme press pada beban puncak. | Sedang | Tinggi | Tinggi | Lakukan perhitungan kebutuhan daya aktual (torsi × kecepatan) dengan faktor keamanan ≥1,5 sebelum finalisasi spesifikasi motor. Siapkan opsi penggantian motor ke kapasitas lebih besar (tetap dalam batas ≤450 VA) jika perhitungan menunjukkan insufisiensi.
+5 | Keterbatasan akses dan jadwal fasilitas laboratorium/bengkel fabrikasi. | Sedang | Sedang | Tinggi | Koordinasikan peminjaman fasilitas minimal 2 minggu sebelum waktu fabrikasi; daftarkan slot penggunaan alat lebih awal. Identifikasi bengkel fabrikasi eksternal di sekitar UNS sebagai cadangan apabila fasilitas lab tidak tersedia.
+6 | Percikan CNSL pada tahap pengujian kinerja mencederai anggota tim. | Sedang | Tinggi | Tinggi | Wajibkan APD lengkap (sarung tangan nitril, kacamata pelindung, apron) pada seluruh sesi pengujian; lakukan dry run tanpa bahan baku terlebih dahulu. Siapkan larutan penetral (air sabun) di lokasi pengujian; tetapkan prosedur penanganan darurat paparan CNSL.
+7 | Konsultasi dengan dosen pembimbing tidak terjadwal tepat waktu sehingga revisi desain tertunda. | Sedang | Sedang | Tinggi | Jadwalkan konsultasi minimal 1x per minggu; kirimkan draf perkembangan desain minimal 2 hari sebelum sesi konsultasi. Manfaatkan media komunikasi daring (WhatsApp/email) untuk konsultasi cepat di luar jadwal formal.
+8 | Hasil fabrikasi tidak sesuai toleransi desain akibat keterbatasan presisi bengkel umum. | Sedang | Tinggi | Tinggi | Sederhanakan desain sesuai prinsip DFMA: hindari toleransi ketat; gunakan komponen standar pasar sebanyak mungkin. Lakukan inspeksi dimensi dengan kaliper/mikrometer setelah setiap tahap fabrikasi; koreksi sebelum melanjutkan.
+9 | Salah satu anggota tim tidak dapat menjalankan tugasnya karena sakit atau kendala lain. | Rendah | Sedang | Sedang | Dokumentasikan seluruh progres dan keputusan desain dalam logbook yang dapat diakses semua anggota. Redistribusi tugas sementara kepada anggota lain; komunikasikan kondisi ke dosen pembimbing.
+10 | Harga komponen naik signifikan antara waktu estimasi RAB dan waktu pengadaan aktual. | Rendah | Sedang | Sedang | Pantau harga komponen secara berkala; lakukan pengadaan komponen stabil lebih awal. Sisihkan contingency budget ±10%; identifikasi komponen yang dapat diganti alternatif terjangkau.
+Keterangan:
+P = Probability (kemungkinan)
+S = Severity (keparahan)
+Tabel 11 Matriks Prioritas
+ | Keparahan: Rendah | Keparahan: Sedang | Keparahan: Tinggi
+Kemungkinan: Tinggi | - | - | 1, 2, 3
+Kemungkinan: Sedang | - | 5 dan 7 | 4, 6, 8
+Kemungkinan: Rendah | - | 9 dan 10 | -
+Keterangan:
+Merah	= Kritis
+Oranye	= Tinggi
+Hijau	= Sedang
+RENCANA MONITORING DAN EVALUASI PROGRES
+Rencana monitoring dan evaluasi progres disusun sebagai mekanisme pengendalian proyek yang berjalan secara paralel dengan pelaksanaan seluruh tahapan perancangan alat pengupas kacang mete semi otomatis ini. Monitoring yang efektif tidak hanya berfungsi untuk memantau ketercapaian jadwal, tetapi juga untuk mendeteksi secara dini apabila terjadi deviasi teknis terutama pada aspek-aspek yang bergantung pada validasi empiris, seperti kesesuaian parameter gaya fraktur bahan baku lokal dengan asumsi desain yang bersumber dari literatur [1], [2] sehingga tindakan korektif dapat dilakukan sebelum deviasi tersebut berdampak pada kualitas desain akhir.
+Mekanisme monitoring yang dirancang pada bagian ini mencakup lima dimensi utama: frekuensi evaluasi internal tim, bentuk dokumentasi progres, indikator ketercapaian tiap milestone, mekanisme konsultasi dengan dosen pembimbing, dan cara menangani deviasi terhadap jadwal.
+Evaluasi Internal Tim
+Tim melaksanakan dua jenis evaluasi internal secara rutin selama proyek berlangsung.
+Evaluasi Mingguan dilaksanakan setiap akhir pekan dalam format rapat singkat tim selama 30-60 menit, baik secara tatap muka maupun daring. Agenda evaluasi mingguan mencakup:
+Pelaporan progres masing-masing anggota sesuai pembagian tugas yang telah ditetapkan.
+Identifikasi hambatan teknis atau operasional yang dihadapi dalam pekan tersebut
+Penyesuaian rencana kerja pekan berikutnya apabila diperlukan
+Update logbook tim.
+Evaluasi mingguan berfokus pada level operasional memastikan bahwa aktivitas berjalan sesuai rencana kerja mingguan.
+Evaluasi Milestone dilaksanakan setiap kali tim mencapai sebuah milestone utama proyek. Evaluasi ini bersifat lebih menyeluruh dan mencakup penilaian terhadap kualitas luaran yang dihasilkan, bukan hanya ketercapaian jadwal. Hasil evaluasi milestone didokumentasikan secara formal dalam laporan kemajuan yang disampaikan kepada dosen pembimbing.
+Dokumentasi Progres
+Dokumentasi progres proyek dilakukan melalui dua instrumen utama yang bersifat saling melengkapi.
+Logbook Tim merupakan catatan harian yang diisi oleh seluruh anggota tim setiap kali terdapat aktivitas proyek yang dilakukan. Logbook memuat tanggal dan durasi kegiatan, jenis aktivitas yang dilakukan (studi literatur, perancangan, konsultasi, fabrikasi, pengujian, dll), hasil atau keluaran yang dihasilkan, permasalahan yang ditemukan, serta rencana tindak lanjut. Logbook disimpan dalam format digital yang dapat diakses oleh seluruh anggota tim secara real-time menggunakan platform berbagi dokumen (Google Docs atau OneDrive). Seluruh anggota tim wajib mengisi logbook secara konsisten agar informasi progres tidak hanya tersimpan dalam pengetahuan satu anggota, melainkan terdistribusi dan dapat diakses apabila terjadi pergantian penanggung jawab suatu aktivitas akibat kondisi tidak terduga.
+Laporan Kemajuan Mingguan merupakan ringkasan satu halaman yang disusun oleh ketua tim setiap minggu, merangkum progres keseluruhan proyek terhadap jadwal, aktivitas yang telah dan belum selesai, serta status risiko terkini dari risk register. Laporan ini menjadi basis komunikasi dengan dosen pembimbing.
+Indikator Ketercapaian
+Setiap milestone utama proyek memiliki indikator ketercapaian yang terukur dan spesifik, sehingga status ketercapaian dapat dinilai secara objektif, bukan hanya berdasarkan perkiraan subjektif. Indikator-indikator tersebut disajikan pada Tabel 2.
+Mekanisme Konsultasi
+Konsultasi dengan dosen pembimbing yaitu Dr. Ir. Rendy Adhi Rachmanto, S.T., M.T. yang dilaksanakan secara terjadwal minimal satu kali per dua minggu dalam sesi konsultasi formal, serta secara tidak terjadwal melalui komunikasi daring apabila terdapat keputusan teknis yang tidak dapat ditunda.
+Untuk memaksimalkan efektivitas setiap sesi konsultasi, tim menerapkan protokol berikut. Pertama, tim menyiapkan dan mengirimkan draf materi konsultasi kepada dosen pembimbing minimal 2 hari kerja sebelum sesi berlangsung. Materi tersebut memuat: ringkasan progres sejak konsultasi terakhir, permasalahan teknis yang memerlukan arahan, dan pertanyaan spesifik yang ingin didiskusikan. Kedua, selama sesi konsultasi, salah satu anggota tim bertugas sebagai pencatat (notulis) yang mendokumentasikan seluruh arahan, masukan, dan keputusan yang diambil dalam sesi tersebut. Ketiga, dalam 24 jam setelah sesi konsultasi, notulen konsultasi dikirimkan kepada dosen pembimbing untuk dikonfirmasi, sehingga tidak terjadi perbedaan pemahaman antara tim dan pembimbing terhadap keputusan yang telah disepakati.
+Penanganan Deviasi Jadwal
+Deviasi terhadap jadwal diklasifikasikan ke dalam dua tingkat berdasarkan besaran dampaknya terhadap milestone utama, sehingga respons yang diberikan dapat proporsional terhadap tingkat urgensinya.
+Deviasi Minor didefinisikan sebagai keterlambatan aktivitas non-kritis yang tidak berdampak langsung pada milestone berikutnya. Contohnya adalah keterlambatan penyelesaian salah satu bagian gambar kerja yang masih memiliki buffer time sebelum milestone persetujuan desain. Deviasi jenis ini ditangani melalui redistribusi beban kerja internal tim, dengan memprioritaskan penyelesaian aktivitas yang tertinggal pada pekan berikutnya tanpa perlu mengubah jadwal milestone utama.
+Deviasi Mayor didefinisikan sebagai keterlambatan atau hambatan yang berpotensi menggeser milestone utama. Contohnya adalah hasil pengujian sifat mekanis bahan baku menunjukkan gaya fraktur yang jauh di luar rentang yang diasumsikan dalam desain [1], [2], sehingga parameter spesifikasi motor dan dimensi pisau harus direvisi ulang. Deviasi jenis ini memerlukan langkah-langkah berikut secara berurutan: (1) tim segera mengidentifikasi akar penyebab deviasi dan estimasi waktu yang dibutuhkan untuk koreksi; (2) dosen pembimbing diberitahu dalam waktu maksimal 48 jam setelah deviasi teridentifikasi, bukan menunggu jadwal konsultasi berikutnya; (3) tim dan dosen pembimbing bersama-sama menetapkan penyesuaian jadwal yang realistis; serta (4) risk register diperbarui untuk mencatat realisasi risiko dan tindakan yang diambil.
+Sebagai pengaman terhadap deviasi yang tidak terduga, tim telah mengalokasikan buffer time pada jadwal pelaksanaan proyek. Buffer time ini tidak dialokasikan pada satu titik di akhir proyek, melainkan didistribusikan secara strategis di antara milestone-milestone yang paling berisiko mengalami deviasi.
+DAFTAR PUSTAKA
+[1]	A. Sanchez et al., “Physical, morphological, and mechanical properties of raw and steamed cashew nuts (Anacardium occidentale L.),” Int. J. Food Prop., vol. 27, no. 1, pp. 224-244, 2024, doi: 10.1080/10942912.2024.2304271.
+[2]	A. Sudaryanto, D. D. Hidayat, D. Sagita, A. Indriati, and A. Rahayuningtyas, “Engineering properties of the cashew nut in context of designing post-harvest handling and processing machinery,” Res. Agric. Eng., vol. 68, no. 4, pp. 201-209, 2022, doi: 10.17221/83/2021-RAE.
+[3]	S. J. Ojolo, O. Damisa, J. I. Orisaleye, and C. Ogbonnaya, “Design and development of cashew nut shelling machine,” J. Eng. Des. Technol., vol. 8, no. 2, pp. 146-157, 2010, doi: 10.1108/17260531011062528.
+LAMPIRAN
+Detail WBS
+Detail Gantt Chart CD1
+Detail Gantt Chart CD2
+Detail RAB Alat Manual
+Detail RAB Alat Semi Otomatis
+--- [word/footer2.xml] ---
+2
+--- [word/footer3.xml] ---
+2
+--- [word/footer4.xml] ---
+2

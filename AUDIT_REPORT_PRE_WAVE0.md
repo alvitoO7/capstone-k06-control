@@ -189,3 +189,68 @@ Cards are **read-only findings**: no `.docx` is edited during this audit. Source
 **Status:** `IN_REVIEW`. Clean on script blockers (after T3 header exemption), **but high-priority citation cleanup & Concept A/B alignment required before Wave 2**.
 
 ---
+
+## Card 04 — `04_T4_Perencanaan` (Perencanaan Proyek & RAB)
+
+| Field | Value |
+| :--- | :--- |
+| **Audited** | 2026-12-03 16:23 WIB · Alvito / Antigravity |
+| **Source** | `Kelompok 06_Nahlayla Punta_Tugas 4.docx`, personal OneDrive `ドキュメント` folder (d.docs.live.net) |
+| **Doc state** | 44 pages · 13 tables · saved · Track Changes OFF · lastModifiedBy Lenovo loq · 2026-07-06T09:43Z · Pengesahan dated 6 Mei 2026 |
+| **Snapshot** | `snapshots/04_T4_Perencanaan.txt` · sha256 `0327205379ea85cefab94a50dddab00b6a1f66037fb1f5f6eca47bebaaa0d9b9` |
+| **Gate result** | `--baseline` → `exit 0` (**1 real gate blocker**, **15 warnings**) |
+
+**Locked-param check (vs `config/design_params.yaml`)**
+- ✅ Official title matches `project_title` (`PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS`), supervisor name/NIP (`197101192000121006`) match, and all 3 team members/NIMs match.
+- ✅ **Pengesahan header ALREADY FIXED:** Line 13 says `"Tugas 4 Capstone Design 1"` (old `"Tugas 3"` error is gone).
+- ✅ Core DRO targets match (`≥70%` WKR, `≥8 kg/4 jam`, `≥15 cm` hand-blade distance, `65-100 cm` feeding height, `450 VA`, `AISI 304L`, `220-830 N` / `900 N` fracture force, `µ = 0,59`).
+- ❌ **1 blacklisted typo present:** `JADWAL PELAKSAAN` (Daftar Isi line 32 + Heading B line 121).
+
+**Blockers (1)**
+- `Blacklisted string 'JADWAL PELAKSAAN'` (lines 32 & 121 — missing `N`, should be `JADWAL PELAKSANAAN`).
+
+**Warnings (15)**
+- 3 × `PENDING_LOCK` (global).
+- 1 × embedded image in Lembar Pengesahan (`pengesahan_has_image=true`: verify if signature, privacy rule 7).
+- 11 × images below 300 DPI: `image12.emf` (**129 DPI**), `image11.jpeg` (**144 DPI**), `image10.jpeg` (**145 DPI**), `image13.emf` (**153 DPI**), `image1/2/3/6/9` (220 DPI), and `image7/8` (251 DPI). Note: Lampiran WBS, Gantt, and Detailed RAB appear pasted as images (no XML tables under lines 331–336).
+- Zero open tracked changes or comments (`ins=0, del=0, comments=0`).
+
+**Citations**
+- `CSL_CITATION=5`, `MENDELEY_CITATION=0`: **4th consecutive chapter confirming `plugin_lock: csl_citation`.**
+- 3 references (`[1]` Sanchez 2024, `[2]` Sudaryanto 2022, `[3]` Ojolo 2010) — all 3 cited in the body (`lines 263, 302, 325`) and cleanly formatted in IEEE style.
+- ℹ️ Line 210 mentions `Permenaker No. 5 Tahun 2018` without a Daftar Pustaka entry (minor polish).
+
+**Scope check**
+- ✅ **Grading & post-shelling explicitly excluded** (lines 115–120: *"Perancangan sistem pengolahan pasca-kupas (pemisahan biji, pengeringan, atau pengolahan CNSL)"* excluded).
+- ℹ️ Line 118 excludes *"Pengupasan lebih dari satu varian ukuran kacang mete dalam satu konfigurasi alat"* — clarify wording so it does not appear to contradict T3's *adjustable v-guide berpegas* for natural local size variation.
+
+**Engineering & cross-chapter consistency**
+- ✅ **MAJOR RAB UPDATE (old `Rp10.671.500` workshop-machinery bug ALREADY REMOVED):** T4 now cleanly separates workshop machines into `Tabel 8 Peralatan dan APD` and splits prototype RAB into two verified arithmetic tables:
+  - **`Tabel 6 Estimasi Biaya Alat Manual`:** `Rp1.004.000 + Rp423.000 = Rp1.427.000` (exact ✅)
+  - **`Tabel 7 Estimasi Biaya Alat Semi Otomatis`:** `Rp1.814.500 + Rp2.999.000 + Rp2.330.000 = Rp7.143.500` (exact ✅)
+  - ⚠️ **Wave 0 RAB Lock updated:** Reconcile `Rp1.427.000` (T4 Manual) vs. `Rp7.143.500` (T4 Semi-Otomatis) vs. `Rp5.500.000` (T1 Tabel 2) and update `design_params.yaml` `rab_total_idr.note` (the `Rp10.671.500` figure is obsolete).
+- ⚠️ **CRITICAL: `Tabel 1` WBS Scramble (`T7` vs. `T9` vs. `T11`, lines 88, 90, 92):**
+  - Line 88 (`T7 Critical Analysis`) erroneously contains `T9` fabrication/assembly tasks (*"pemasangan mekanisme penggerak; pemasangan safety guard... integrasi subsistem & commissioning alat"*), directly contradicting Gantt prose on line 132 (*"identifikasi komponen kritis, analisis FEA/CAE, dan FMEA"*).
+  - Line 90 (`T9 Prototyping`) contains *"evaluasi kegagalan subsistem (FMEA)"* (belongs in T6/T7).
+  - Line 92 (`T11 Dokumentasi TA`) contains *"Design for Manufacturing & Assembly (DFMA) final"* (belongs in T8).
+- ⚠️ **Missing `"Ketiga"` in Alvito's Role (line 213):** Jumps directly from `Kedua` to `Keempat` (plus stray spaces in `( kg/4 jam)` and line 111 `( tuas pengungkit`).
+- ⚠️ **Internal Schedule/Protocol Mismatches:**
+  - Consultation frequency: *"minimal 1x per dua minggu"* (lines 172, 320) vs. *"minimal 1x per minggu"* (Tabel 10 Risk #7, line 285).
+  - Milestone numbering: `M-14` (`Bulan 9 M4`) precedes `M-16` (`Bulan 9 M3`); line 216 calls raw-material testing *"Milestone M2"* whereas `Tabel 2` defines `M-02` as *"Selesai T1"*.
+  - Asesmen 1 scope (`M-07`, line 143): states `"Laporan T1-T5"` while `M-08` (`T6`) shares the same `Bulan 5 M4` deadline — confirm `T1–T5` vs. `T1–T6` with Dr. Rendy.
+- ⚠️ **Concept Drift in Prose:** While `Batasan Lingkup` (line 111) and `Tabel 6/7` stay concept-neutral, lines 197, 218, 262, and 302 still state *"perancangan alat pengupas kacang mete **semi otomatis** ini"*. Align after Wave 0 locks `selected_concept_t5`.
+
+**Required actions**
+| # | Action | Owner | Agent-doable? |
+| :- | :--- | :--- | :--- |
+| 1 | Fix `JADWAL PELAKSAAN` → `JADWAL PELAKSANAAN` in Heading B and refresh Daftar Isi | Antigravity (`word_live_*`) | Yes: `track_changes=True` after Gate A `"Go"` |
+| 2 | Fix `Tabel 1` WBS scramble (`T7` removing T9 assembly/commissioning, `T9` removing FMEA, `T11` removing DFMA) to match line 132 Gantt prose | Alvito → Antigravity (`word_live_*`) | Yes: `track_changes=True` after Gate A `"Go"` |
+| 3 | Fix missing `"Ketiga"` ordinal in Alvito's role (line 213), harmonize consultation frequency (`1x/2 minggu` vs `1x/minggu`), fix `M2` cross-ref (line 216), and clean stray spaces | Antigravity (`word_live_*`) | Yes: `track_changes=True` after Gate A `"Go"` |
+| 4 | Lock `rab_total_idr` (`Rp1.427.000` Manual vs `Rp7.143.500` Semi-Otomatis) once `selected_concept_t5` is locked; align 4 `"semi otomatis"` prose paragraphs and update `design_params.yaml` | Team (Wave 0) → Antigravity | Partly: after Wave 0 lock |
+| 5 | Confirm `M-07` Asesmen 1 scope (`T1–T5` vs `T1–T6`) with Dr. Rendy | Nahlayla | No |
+| 6 | Inspect Pengesahan image and remove if signature (same as T1–T3) | Alvito | No |
+| 7 | Re-export 11 figures at ≥ 300 DPI (priority: Lampiran Gantt/RAB images `image10–13` at 129–153 DPI) | Alvito / Figure owner | No |
+
+**Status:** `IN_REVIEW`. Blocked from `--strict` PASS by 1 trivial typo (`JADWAL PELAKSAAN`); WBS `Tabel 1` fix and Wave 0 concept/RAB lock needed before finalization.
+
+---
