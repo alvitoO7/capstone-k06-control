@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "word": {
+      "command": "uvx",
+      "args": ["word-mcp-live"]
+    }
+  }
+}

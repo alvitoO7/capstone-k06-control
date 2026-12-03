@@ -1,0 +1,44 @@
+# Living Word binaries stay on OneDrive (not in Git) & Word lock files
+*.docx
+~$*
+*.tmp
+*.bak
+
+# Machine-specific environment, workspace files & generated audit bundles
+.env
+*.code-workspace
+_audit_bundle_*.md
+
+# CAD & FEA binaries (upper & lowercase for Linux CI portability)
+*.SLDPRT
+*.sldprt
+*.SLDASM
+*.sldasm
+*.SLDDRW
+*.slddrw
+*.STEP
+*.step
+*.STP
+*.stp
+*.IGES
+*.iges
+*.IGS
+*.igs
+*.f3d
+*.odb
+*.cae
+*.jnl
+
+# Personal signatures & compressed Turnitin exports
+TTD*.png
+ttd*.png
+*_turnitin_compressed.pdf
+
+# OS & Python cache
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+venv/

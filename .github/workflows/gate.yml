@@ -1,0 +1,10 @@
+name: capstone-gate
+on: [push]
+jobs:
+  snapshot-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      # Add --strict in Wave 2 once all Wave 0 PENDING_LOCK items in design_params.yaml are resolved
+      - run: uv run scripts/check_docx_gate.py --ci-snapshots-only

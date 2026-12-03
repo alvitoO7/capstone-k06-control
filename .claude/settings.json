@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__word__word_live_*",
+      "Bash(uv run scripts/check_docx_gate.py *)"
+    ],
+    "deny": [
+      "mcp__word__accept_*",
+      "mcp__word__add_*",
+      "mcp__word__apply_*",
+      "mcp__word__auto_fit_*",
+      "mcp__word__convert_*",
+      "mcp__word__copy_*",
+      "mcp__word__create_*",
+      "mcp__word__customize_*",
+      "mcp__word__delete_*",
+      "mcp__word__format_*",
+      "mcp__word__highlight_*",
+      "mcp__word__insert_*",
+      "mcp__word__manage_*",
+      "mcp__word__merge_*",
+      "mcp__word__protect_*",
+      "mcp__word__reject_*",
+      "mcp__word__replace_*",
+      "mcp__word__search_*",
+      "mcp__word__set_*",
+      "mcp__word__track_*",
+      "mcp__word__unprotect_*",
+      "mcp__word__word_live_accept_revisions",
+      "mcp__word__word_live_reject_revisions"
+    ]
+  }
+}

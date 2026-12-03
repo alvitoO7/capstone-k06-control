@@ -1,0 +1,79 @@
+project_title: "PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS"
+legacy_forbidden_titles:
+  - "SEMI-OTOMATIS DENGAN SISTEM GRADING BERPENGGERAK MOTOR"
+  - "PERANCANGAN ALAT PENGUPAS KACANG METE SEMI-OTOMATIS"
+
+onedrive_workspace_rel_hint: "Capstone_K06"
+
+supervisor:
+  name: "Dr. Ir. Rendy Adhi Rachmanto, S.T., M.T."
+  nip: "197101192000121006"
+
+team_members:
+  - { name: "Nahlayla Punta", nim: "I0423102", role: "Ketua, CAD 3D & Mekanisme", github_backup: true }
+  - { name: "Adib Farhan 'Arifin", nim: "I0423009", role: "Literatur, Standar & Teknik", github_backup: false }
+  - { name: "Muhammad Alvito Zaidan Ismail", nim: "I0423088", role: "Documentation Lead & Gatekeeper", github_backup: false }
+
+citation_config:
+  # Wave 0 MUST lock ONE plugin for all 3 teammates:
+  # - "csl_citation"  = Legacy Mendeley Desktop or Zotero (ADDIN CSL_CITATION)
+  # - "mendeley_cite" = Modern Mendeley Cite (<w:sdt> MENDELEY_CITATION)
+  # WARNING: Opening a CSL_CITATION doc in modern Mendeley Cite triggers a one-way XML conversion!
+  plugin_lock: PENDING_LOCK
+  citation_required_chapters: ["01_T1", "03_T3", "06_T6"]
+
+uns_format_rules_verified:
+  source: "Buku Panduan Capstone Design 2025.pdf"
+  paper_size: "A4"
+  font_family: "Times New Roman"
+  font_size_pt: 12
+  line_spacing: 1.15
+  alignment: "justified"
+  paragraph_indent_cm: 0
+  paragraph_spacing_after_pt: 6
+  heading_to_paragraph_pt: 12
+  margins_cm: { top: 4, left: 4, right: 3, bottom: 3 }
+  citation_style: "IEEE numeric (via reference manager)"
+  similarity_max_percent: 25
+
+locked_dro:
+  wkr_min_percent: 70
+  capacity_min_kg_per_4h: 8
+  hand_blade_distance_min_cm: 15
+  feeding_height_cm: "65-100"
+  power_max_va: 450
+  dimensions_cm: "80 x 60 x 100"
+  max_mass_kg: 60
+  contact_material: "Stainless Steel AISI 304L"
+
+locked_literature_params:
+  fracture_force_range_n: "220-900"
+  longitudinal_force_mean_n: 390.50
+  stainless_static_friction: 0.59
+  steaming_temp_c: 100
+  steaming_duration_min: "30-60"
+
+typo_and_drift_blacklist:
+  - "JADWAL PELAKSAAN"
+  - "meDnggunakan"
+  - "Bukuromo"
+  - "Terrestrial Laser Scanning"
+  - "Tugas 3 Capstone Design 1"
+
+pending_team_locks:
+  selected_concept_t5:
+    status: PENDING_LOCK
+    note: "Kualitatif menjagokan Konsep B (Crank-Slider Bermotor); skor MADM memenangkan Konsep A (Tuas Pengungkit) 4.52 vs 4.08"
+  rab_total_idr:
+    status: PENDING_LOCK
+    note: "Tabel 6 T4 Rp10.671.500 (termasuk mesin las/bor/gerinda) vs Gantt Chart ~Rp5.500.000; simpan hitungan di Excel _INBOX_TIM/"
+  grading_scope:
+    status: EXCLUDED_IN_PROTOTYPE
+    note: "Wish di T2, dikeluarkan di Batasan Lingkup T4; wajib selaraskan Rumusan Masalah T1"
+
+preflight_submission:
+  assessment_1_format: PENDING_CONFIRM
+  max_file_size_mb: PENDING_CONFIRM
+  submission_platform: "Cloud link Prodi Teknik Mesin UNS (per Buku Panduan)"
+  uns_template_verified: true
+  signature_mode: "All team members + supervisor required before upload (verify wet vs digital)"
