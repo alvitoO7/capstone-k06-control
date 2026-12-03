@@ -509,10 +509,13 @@ def print_open_word_xray(doc_name: str, canonical_stem: str, info: dict) -> None
     )
 
 
-def sync_drive_mirror(repo_root: Path, cli_drive_dir: str | None) -> int:
+def sync_drive_mirror(repo_root: Path, cli_drive_dir: str | None, if_exists: bool = False) -> int:
     """Sync 5-file plain-text AI context mirror into Google Drive _AI_CONTEXT folder."""
-    raw = cli_drive_dir or os.environ.get("CAPSTONE_DRIVE_CONTEXT_DIR") or r"e:\Kuliah\Capstone Mete\_AI_CONTEXT"
+    env_dir = os.environ.get("CAPSTONE_DRIVE_CONTEXT_DIR", "")
+    raw = cli_drive_dir or env_dir or r"e:\Kuliah\Capstone Mete\_AI_CONTEXT"
     drive_dir = Path(raw).expanduser()
+    if if_exists and not cli_drive_dir and not env_dir and not drive_dir.parent.exists():
+        return 0
     drive_dir.mkdir(parents=True, exist_ok=True)
     stamp = dt.datetime.now().strftime("%Y-%m-%d %H:%M WIB")
 
@@ -582,6 +585,7 @@ def main() -> int:
     parser.add_argument("--ci-snapshots-only", action="store_true", help="Headless CI audit on committed snapshots/")
     parser.add_argument("--bundle-for-audit", action="store_true", help="Generate single .md bundle for Lane 3 web audit")
     parser.add_argument("--sync-drive", action="store_true", help="Sync 5-file plain-text AI mirror into Google Drive _AI_CONTEXT folder")
+    parser.add_argument("--if-exists", action="store_true", help="Skip --sync-drive silently if target Drive folder does not exist")
     parser.add_argument("--drive-dir", type=str, default=None, help="Override CAPSTONE_DRIVE_CONTEXT_DIR")
     parser.add_argument("--list-open-word", action="store_true", help="List all documents currently open in Desktop Word")
     parser.add_argument("--from-open-word", action="store_true", help="Read live WordOpenXML directly from open Desktop Word")
@@ -596,7 +600,7 @@ def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent
     load_dotenv(repo_root)
     if args.sync_drive:
-        return sync_drive_mirror(repo_root, args.drive_dir)
+        return sync_drive_mirror(repo_root, args.drive_dir, if_exists=args.if_exists)
     params = yaml.safe_load((repo_root / "config" / "design_params.yaml").read_text(encoding="utf-8"))
     snapshots_dir = repo_root / "snapshots"
     snapshots_dir.mkdir(exist_ok=True)
@@ -686,6 +690,7 @@ def main() -> int:
             }
             manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
             print(f"[SNAPSHOT SAVED] {snap_file}")
+            sync_drive_mirror(repo_root, args.drive_dir, if_exists=True)
 
     else:
         onedrive_dir = resolve_onedrive_dir(repo_root, args.onedrive_dir)
@@ -753,6 +758,7 @@ def main() -> int:
 
         if args.baseline or not all_blockers:
             manifest_path.write_text(json.dumps(new_manifest, indent=2) + "\n", encoding="utf-8")
+            sync_drive_mirror(repo_root, args.drive_dir, if_exists=True)
 
     for w in all_warnings:
         print(f"[WARN] {w}")

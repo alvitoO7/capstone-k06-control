@@ -35,7 +35,7 @@ When `Capstone_K06/` is synced locally with **"Always keep on this device"** and
 | Task | Exact Command |
 | :--- | :--- |
 | **Generate 1-file bundle for Gemini / NotebookLM / Claude Web** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --bundle-for-audit` |
-| **Sync 5-file AI mirror to Google Drive (`_AI_CONTEXT\`)** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --sync-drive` |
+| **Sync 5-file AI mirror to Google Drive (`_AI_CONTEXT\`)** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --sync-drive` *(also runs automatically on every `git commit` via `githooks/post-commit` and every snapshot save)* |
 | **Run headless CI check on committed `snapshots/*.txt`** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --ci-snapshots-only` |
 | **Strict CI check (fails on `PENDING_LOCK` warnings too)** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --ci-snapshots-only --strict` |
 
