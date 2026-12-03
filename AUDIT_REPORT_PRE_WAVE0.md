@@ -254,3 +254,88 @@ Cards are **read-only findings**: no `.docx` is edited during this audit. Source
 **Status:** `IN_REVIEW`. Blocked from `--strict` PASS by 1 trivial typo (`JADWAL PELAKSAAN`); WBS `Tabel 1` fix and Wave 0 concept/RAB lock needed before finalization.
 
 ---
+
+## Card 05 — `05_T5_Seleksi_Konsep` (Seleksi Konsep)
+
+| Field | Value |
+| :--- | :--- |
+| **Audited** | 2026-12-03 16:27 WIB · Alvito / Claude Code (task handover: the snapshot was captured by Alvito in PowerShell; Claude Code verified it and audited) |
+| **Source** | `Kelompok 06_Nahlayla Punta_Tugas 5.docx`, personal OneDrive `ドキュメント` folder (d.docs.live.net) |
+| **Doc state** | 26 pages · 12 tables · saved · Track Changes OFF · lastModifiedBy Muhammad Alvito · 2026-12-03T09:25Z · Pengesahan dated 19 Mei 2026 |
+| **Snapshot** | `snapshots/05_T5_Seleksi_Konsep.txt` · sha256 `0750cca992c02943cc2883526b8611bf7914a66e7ec1adff778160b89eadab68` (✅ re-hashed, matches manifest) |
+| **Handover check** | `--from-open-word --as 05_T5_Seleksi_Konsep --preflight` → `[PREFLIGHT CLEAN]` (exit 0): live doc = snapshot |
+| **Gate result** | Baseline console output was not passed in the handover. From the manifest x-ray plus a manual blacklist/title scan: **blockers=0**, warnings=11 (3 PENDING_LOCK + Pengesahan image + 7 low-DPI) |
+
+**Locked-param check (vs `config/design_params.yaml`)**
+- ✅ Title matches `project_title` exactly (cover + Lembar Pengesahan). The Pengesahan header correctly says "Tugas 5". No legacy titles, no "semi-otomatis", and no blacklist strings were found.
+- ✅ Supervisor name and NIP match (`197101192000121006`). All 3 team members and NIMs match.
+- ✅ DRO targets restated where relevant: WKR ≥70%, ≥8 kg/4 jam, hand–blade ≥15 cm (Konsep B only), ≤450 VA (lines 64, 93, 114, 131, 163, 218).
+- ⚠️ `contact_material: AISI 304L` is **never mentioned**: no "stainless" or "304" anywhere, including the Y-blade rows of Tabel 1/2. Concept A's frame is "Rangka Baja Siku" (fine for the frame; the blade/contact material is unspecified).
+- ℹ️ `80×60×100 cm` and `≤60 kg` are only referred to generically ("Dimensi dan massa sesuai DRO"), which is acceptable at concept stage.
+
+**Blockers (0)**
+
+**Warnings (11)**
+- 3 × `PENDING_LOCK` (global).
+- An embedded image in Lembar Pengesahan: **possible signature** (same as T1–T4).
+- 7 images below 300 DPI: image7.png / image8.png **210**, image1/2/3/6 at 220, image9.jpeg 224. Gambar 1–3 (concept sketches) are likely among them.
+- No open tracked changes or comments.
+
+**Citations**
+- `CSL_CITATION=0`, `MENDELEY_CITATION=0`, and **no Daftar Pustaka at all**. This is allowed (T5 is not in `citation_required_chapters`). Neutral evidence for `plugin_lock`.
+- ℹ️ Claims rely on T2 (HoQ Technical Importance Score) and T3 without cross-referencing them. Consider adding "(lihat Tugas 2, Tabel 5)" style pointers.
+
+**MADM arithmetic: ✅ fully verified**
+- Weights 20+18+16+10+8+8+6+6+4+4 = **100** ✅
+- Weighted totals: A = **452**, B = **408**, C = **390** ✅. Raw sums 47 / 41 / 35 ✅. Final scores 4.52 / 4.08 / 3.90 ✅
+- Line 291: "safety + manufacturing + maintenance + power + dimensions = 40% of the weight" → 16+8+6+6+4 = **40** ✅
+
+**Selected concept: what the document actually says**
+- ✅ **T5 explicitly selects Konsep A** (lines 279, 290, 294): *"Konsep A … press tuas pengungkit dengan hopper gravitasi dan pisau berbentuk Y ditetapkan sebagai konsep terpilih."*
+- ⚠️ **But the earlier half of T5 argues for Konsep B**, which is the "narrative conflict" noted in `design_params.yaml`:
+  - Line 163: *"Konsep B menunjukkan korespondensi paling langsung dan menyeluruh terhadap seluruh butir DRO"*. Line 165 repeats it almost verbatim.
+  - Tabel 5 rates Kesesuaian DRO as B **Sangat Tinggi** vs A **Tinggi**. Lines 141, 143, 202 and 204 call B the "keseimbangan terbaik".
+  - A reader gets "B best fits the DRO" → "A wins MADM" with no bridge sentence explaining the reversal.
+
+**Internal consistency defects (qualitative tables vs MADM scores)**
+| # | Where | Defect |
+| :- | :--- | :--- |
+| 1 | Tabel 4/5 vs Tabel 9, **Keselamatan** | Qualitative: A Baik, B Baik, C **Sangat Baik**. Scores: A **5**, B 3, C 4. A gets the top score although rated equal to B and below C. This criterion carries 16% and decides 32 of the 44-point A–B gap. |
+| 2 | Tabel 4 vs Tabel 9, **Kapasitas** | Tabel 4 rates A **Rendah–Sedang**, line 152 says capacity "bergantung pada kinerja operator", yet Tabel 9 gives A **4** ("memenuhi target DRO dengan margin yang memadai"). Lines 284/292 assert that ≥8 kg/4 jam is reachable "melalui optimasi panjang lengan tuas" **with no calculation** (cycle time × kernels/kg). |
+| 3 | Tabel 5 vs Tabel 9, **Kemudahan Operasi** | Tabel 5: C **Sedang**, B Mudah. Tabel 9: C **5**, B 4. |
+| 4 | Tabel 4 vs Tabel 9, **Ergonomi** | Tabel 4: A **Sedang**. Tabel 9: A **4** (Baik). |
+| 5 | Line 283 (B vs A trade-off) | Says A beats B on **five** criteria and lists them, but Tabel 9 shows **six**: *Kesesuaian Daya Listrik* (5 vs 4) is missing. |
+| 6 | Line 288 (B vs C trade-off) | Says B beats C on almost everything "kecuali kapasitas produksi dan ergonomi". Per Tabel 9, B and C **tie** on kapasitas (5/5), ergonomi (5/5) and kinerja (4/4), while **C beats B** on keselamatan (4 vs 3) and kemudahan operasi (5 vs 4). The sentence is wrong. |
+| 7 | Line 67 | "**Konsep 1** merupakan…" should be "Konsep A". |
+| 8 | Daftar Isi vs Daftar Tabel/Gambar | Page numbers disagree (e.g. section A.1 = p.1 but Gambar 1 = p.7, Tabel 1 = p.6; section C.4 = p.16 but Tabel 9 = p.20). One of the field sets is stale: run *Update Field → Entire table* on all three. |
+| 9 | Line 286 | The last sentence is a fragment: *"Bobot dan dimensi alat yang lebih besar, biaya investasi awal paling tinggi, serta ketergantungan … ."* It has no verb. |
+| 10 | Lines 208, 223 | Missing space after the period: "ditetapkan.Tabel 6", "100%.Tabel 7". |
+
+**Engineering & cross-chapter consistency**
+- ⚠️ **Concept A has no hand–blade 15 cm mechanism.** Only Konsep B claims ≥15 cm (via cam indexer, line 163). Konsep A relies on the hopper "membatasi akses" (line 156) but never shows the 15 cm DRO is met. This is a Demand in T2 and should be addressed in T6 embodiment.
+- ⚠️ **If Konsep A is locked, upstream chapters conflict:**
+  - T1 Tabel 2: 0.5–1 HP motor, Rp5.5 M
+  - T2 Tabel 4 DRO: "putaran motor"
+  - T3: "semi-otomatis … motor ≤450 VA" throughout
+  - T4: "semi otomatis" prose; RAB **Rp1.427.000 (Manual)** would apply
+- ⚠️ **If Konsep B is locked instead**, T5 §C.7 must be rewritten and the MADM scoring (defects 1–2) re-justified. Picking B over a documented 4.52 vs 4.08 result without re-scoring would be indefensible in assessment.
+- ℹ️ **Recommendation for the Wave 0 decision (team's call):** the document as written supports **Konsep A**. Locking A means fixing defects 1–6 so the scores are defensible, adding a capacity calculation for A, and cascading "manual" through T1–T4. Locking B means re-running MADM with justified scores.
+- ℹ️ Line 294 commits to "v-guide berpegas yang mengakomodasi variasi ukuran kacang mete lokal" (adjustable for size variation), which agrees with T3 but sits in tension with T4 line 118's exclusion of multi-size configurations (Card 04).
+- ℹ️ The Lampiran "Brainstorming Konsep" heading has no text (likely image-only); confirm it isn't empty.
+
+**Required actions**
+| # | Action | Owner | Agent-doable? |
+| :- | :--- | :--- | :--- |
+| 1 | **Wave 0:** lock `selected_concept_t5` (the document supports A) and record it in `design_params.yaml` | Team → Alvito | No: team decision (rule 3) |
+| 2 | Reconcile Tabel 4/5 qualitative ratings with Tabel 9 scores (keselamatan, kapasitas, operasi, ergonomi), or justify each score in a sentence | Nahlayla | Partly: after the lock and Gate A "Go" |
+| 3 | Add a capacity estimate for Konsep A (strokes/min × nuts/stroke × kernel mass → kg/4 h ≥ 8) | Nahlayla / Adib | No: engineering input needed (Gate D) |
+| 4 | Add a bridge sentence after Tabel 5 explaining why B "fits the DRO best" qualitatively but loses on weighted criteria, or soften lines 163/165 | Nahlayla | Partly: wording via `word_live_*` after "Go" |
+| 5 | Fix line 283 (five → six criteria, add Kesesuaian Daya Listrik) and rewrite line 288 to match Tabel 9 | Claude Code / Antigravity (`word_live_*`) | Yes: tracked edits after Gate A "Go" |
+| 6 | Fix "Konsep 1" → "Konsep A", the line 286 fragment, and the missing spaces at lines 208/223 | Claude Code / Antigravity (`word_live_*`) | Yes: tracked edits after Gate A "Go" |
+| 7 | Update all Daftar Isi / Tabel / Gambar fields | Human in Word (F9) | No: field update is safer by hand |
+| 8 | State the blade/contact material (`AISI 304L`) for the Y-blade in Tabel 1 (Konsep A) | Nahlayla | Yes: tracked edit after "Go" |
+| 9 | Pengesahan image check (same as T1–T4) and re-export 7 figures ≥ 300 DPI | Alvito / Figure owner | No |
+
+**Status:** `BLOCKED_WAVE0`. No gate blockers. The MADM math is correct, but the narrative and score justification must be fixed, and the concept lock gates every other chapter.
+
+---

@@ -117,5 +117,31 @@
         "image3.jpeg: 220 DPI (<300)"
       ]
     }
+  },
+  "05_T5_Seleksi_Konsep.docx": {
+    "snapshot_sha256": "0750cca992c02943cc2883526b8611bf7914a66e7ec1adff778160b89eadab68",
+    "original_name": "Kelompok 06_Nahlayla Punta_Tugas 5.docx",
+    "source_path": "https://d.docs.live.net/A43DC5D6839CEC18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 5.docx",
+    "last_modified_by": "Muhammad Alvito",
+    "modified_at": "2026-12-03T09:25:00Z",
+    "xray": {
+      "pages": 26,
+      "tables": 12,
+      "csl_citation_count": 0,
+      "mendeley_cite_count": 0,
+      "open_ins": 0,
+      "open_del": 0,
+      "comments": 0,
+      "pengesahan_has_image": true,
+      "low_dpi": [
+        "image1.png: 220 DPI (<300)",
+        "image6.jpeg: 220 DPI (<300)",
+        "image7.png: 210 DPI (<300)",
+        "image8.png: 210 DPI (<300)",
+        "image9.jpeg: 224 DPI (<300)",
+        "image2.jpeg: 220 DPI (<300)",
+        "image3.jpeg: 220 DPI (<300)"
+      ]
+    }
   }
 }
