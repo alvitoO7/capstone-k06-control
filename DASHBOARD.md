@@ -1,16 +1,16 @@
 # CAPSTONE K06 — CONTROL TOWER DASHBOARD
 
 ## Live Handoff State (Update Every Beat 4)
-- **Last Updated:** 2026-12-03 13:32 WIB
-- **Last Operator & Agent:** Alvito / Claude Code — T1 baseline + Audit Card 01 done
-- **Active Document:** `01_T1_Identifikasi` (read-only audit done; no edits made) — Step 2 Pre-Wave-0 Read-Only Audit in progress (1/6)
-- **Open Redlines in Word:** T1: 1 pre-existing tracked deletion (ins=0, del=1), not made by an agent; awaiting a human decision
-- **Next Exact Action:** Open Tugas 2 in Desktop Word and run: uv run scripts/check_docx_gate.py --from-open-word --as 02_T2_Kebutuhan --baseline (confirm the stem name first), then append Card 02 to `AUDIT_REPORT_PRE_WAVE0.md`.
+- **Last Updated:** 2026-12-03 15:55 WIB
+- **Last Operator & Agent:** Alvito / Antigravity — Card 01 cross-checked + ROT & exit-0 baseline fixes committed
+- **Active Document:** `01_T1_Identifikasi` (done, 1/6) — Ready to capture T2–T6 snapshots
+- **Open Redlines in Word:** T1: 1 pre-existing tracked deletion (ins=0, del=1), awaiting human review
+- **Next Exact Action:** Open T2–T6 one-by-one in Desktop Word, run --from-open-word --as 0X_TX --baseline, then run --bundle-for-audit for Claude Project full audit.
 
 ## Milestone Status (CD1 -> CD2 -> TA)
 | Doc | Topic | Status | Citation Fields | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `01_T1` | Identifikasi Masalah | `IN_REVIEW` | Required | Baselined 12-03 (gate FAIL: 2 blockers). Fix ref [6] (off-topic, blacklisted); grading absent from T1 (scope looks aligned, confirm). See Audit Card 01 |
+| `01_T1` | Identifikasi Masalah | `IN_REVIEW` | Required | Baselined 12-03. Ref [6] blocker + Tabel 2 motor/VA/RAB & AISI 304L conflicts (Card 01) |
 | `02_T2` | Kebutuhan & DRO | `IN_REVIEW` | Optional | Fix typo `meDnggunakan` |
 | `03_T3` | Kajian Literatur | `IN_REVIEW` | Required | Recover editable `.docx` master with live citations |
 | `04_T4` | Perencanaan & RAB | `BLOCKED_WAVE0` | Optional | Fix Pengesahan header (`Tugas 3`) & lock RAB total |

@@ -176,39 +176,87 @@ def load_parts_from_zip(docx_path: Path) -> dict[str, bytes]:
         return {name: zf.read(name) for name in zf.namelist()}
 
 
-def _get_word_app():
+def _collect_open_word_docs() -> tuple[list, list[str], str]:
+    """Scan GetActiveObject AND Windows Running Object Table (ROT) across all WINWORD instances."""
     if sys.platform != "win32":
         print("[ERROR] --from-open-word and --list-open-word are only supported on Windows.", file=sys.stderr)
         sys.exit(2)
-    import win32com.client  # lazy import so Linux CI never imports pywin32
+    import pythoncom  # lazy import so Linux CI never imports pywin32
+    import win32com.client
+
+    docs_by_full: dict[str, object] = {}
+    protected_views: list[str] = []
+    active_full = ""
+    apps_seen = 0
+
+    def harvest_app(app) -> None:
+        nonlocal active_full, apps_seen
+        apps_seen += 1
+        try:
+            if not active_full and int(app.Documents.Count) > 0:
+                active_full = str(app.ActiveDocument.FullName)
+        except Exception:
+            pass
+        try:
+            for i in range(1, int(app.Documents.Count) + 1):
+                doc = app.Documents.Item(i)
+                docs_by_full.setdefault(str(doc.FullName), doc)
+        except Exception:
+            pass
+        try:
+            for i in range(1, int(app.ProtectedViewWindows.Count) + 1):
+                pv = app.ProtectedViewWindows.Item(i)
+                label = str(getattr(pv, "SourceName", "") or getattr(pv, "Caption", "Unknown"))
+                if label not in protected_views:
+                    protected_views.append(label)
+        except Exception:
+            pass
 
     try:
-        return win32com.client.GetActiveObject("Word.Application")
-    except Exception as exc:
+        harvest_app(win32com.client.GetActiveObject("Word.Application"))
+    except Exception:
+        pass
+
+    try:
+        rot = pythoncom.GetRunningObjectTable()
+        ctx = pythoncom.CreateBindCtx(0)
+        for moniker in rot:
+            try:
+                disp_name = moniker.GetDisplayName(ctx, None)
+                if not any(k in disp_name.lower() for k in (".doc", "word", "docs.live.net", "sharepoint")):
+                    continue
+                unk = rot.GetObject(moniker)
+                disp = win32com.client.Dispatch(unk.QueryInterface(pythoncom.IID_IDispatch))
+                app = getattr(disp, "Application", None)
+                if app is not None and "word" in str(getattr(app, "Name", "")).lower():
+                    harvest_app(app)
+            except Exception:
+                continue
+    except Exception:
+        pass
+
+    if apps_seen == 0:
         print(
-            f"[ERROR] Could not attach to a running Microsoft Word instance ({exc}). "
+            "[ERROR] No running Microsoft Word instance found. "
             "Open Desktop Word with a document loaded (and close any modal dialog) first.",
             file=sys.stderr,
         )
         sys.exit(2)
 
+    return list(docs_by_full.values()), protected_views, active_full
+
 
 def list_open_word_docs() -> int:
-    app = _get_word_app()
-    count = int(app.Documents.Count)
-    if count == 0:
-        print("[OPEN WORD] Word is running, but 0 documents are open.")
+    docs, protected_views, active_full = _collect_open_word_docs()
+    for pv_name in protected_views:
+        print(f"[PROTECTED VIEW] Click 'Enable Editing' in Word for: {pv_name}")
+    if not docs:
+        print("[OPEN WORD] Word is running, but 0 editable documents are open.")
         return 0
-    active_name = ""
-    try:
-        active_name = str(app.ActiveDocument.FullName)
-    except Exception:
-        pass
-    print(f"[OPEN WORD] {count} open document(s):")
-    for idx in range(1, count + 1):
-        doc = app.Documents.Item(idx)
+    print(f"[OPEN WORD] {len(docs)} open document(s):")
+    for idx, doc in enumerate(docs, 1):
         full_name = str(doc.FullName)
-        marker = " (ACTIVE)" if full_name == active_name else ""
+        marker = " (ACTIVE)" if full_name == active_full else ""
         try:
             pages = int(doc.ComputeStatistics(2))
         except Exception:
@@ -222,17 +270,17 @@ def list_open_word_docs() -> int:
 
 
 def extract_from_open_word(doc_query: str | None) -> tuple[str, str, dict[str, bytes], dict]:
-    app = _get_word_app()
-    count = int(app.Documents.Count)
-    if count == 0:
-        print("[ERROR] Word is running, but no documents are open.", file=sys.stderr)
+    docs, protected_views, active_full = _collect_open_word_docs()
+    for pv_name in protected_views:
+        print(f"[PROTECTED VIEW] Click 'Enable Editing' in Word for: {pv_name}")
+    if not docs:
+        print("[ERROR] Word is running, but 0 editable documents are open.", file=sys.stderr)
         sys.exit(2)
 
     target_doc = None
     if doc_query:
         q = doc_query.lower()
-        for idx in range(1, count + 1):
-            cand = app.Documents.Item(idx)
+        for cand in docs:
             if q in str(cand.Name).lower() or q in str(cand.FullName).lower():
                 target_doc = cand
                 break
@@ -240,7 +288,12 @@ def extract_from_open_word(doc_query: str | None) -> tuple[str, str, dict[str, b
             print(f"[ERROR] No open Word document matching '{doc_query}'. Run --list-open-word.", file=sys.stderr)
             sys.exit(2)
     else:
-        target_doc = app.ActiveDocument
+        for cand in docs:
+            if str(cand.FullName) == active_full:
+                target_doc = cand
+                break
+        if target_doc is None:
+            target_doc = docs[0]
 
     doc_name = str(target_doc.Name)
     source_path = str(target_doc.FullName)
@@ -369,6 +422,20 @@ def analyze_ooxml_parts(parts: dict[str, bytes], extra_meta: dict | None = None)
     return snapshot_text, info
 
 
+def build_xray_dict(info: dict) -> dict:
+    return {
+        "pages": info.get("pages"),
+        "tables": info.get("tables"),
+        "csl_citation_count": info["csl_citation_count"],
+        "mendeley_cite_count": info["mendeley_cite_count"],
+        "open_ins": info["open_ins"],
+        "open_del": info["open_del"],
+        "comments": info["comments"],
+        "pengesahan_has_image": info["pengesahan_has_image"],
+        "low_dpi": info["low_dpi"],
+    }
+
+
 def audit_text(text: str, stem: str, params: dict, info: dict | None) -> tuple[list[str], list[str]]:
     blockers: list[str] = []
     warnings: list[str] = []
@@ -442,7 +509,7 @@ def print_open_word_xray(doc_name: str, canonical_stem: str, info: dict) -> None
 def main() -> int:
     parser = argparse.ArgumentParser(description="Capstone K06 OOXML Gate & Live WordOpenXML X-Ray")
     parser.add_argument("--preflight", action="store_true", help="Beat 1 Drift Gate without modifying snapshots")
-    parser.add_argument("--baseline", action="store_true", help="Force-update snapshots from target .docx")
+    parser.add_argument("--baseline", action="store_true", help="Save snapshots and exit 0 after printing findings")
     parser.add_argument("--strict", action="store_true", help="Promote warnings to fatal blockers (exit 1)")
     parser.add_argument("--ci-snapshots-only", action="store_true", help="Headless CI audit on committed snapshots/")
     parser.add_argument("--bundle-for-audit", action="store_true", help="Generate single .md bundle for Lane 3 web audit")
@@ -471,6 +538,11 @@ def main() -> int:
             "## DASHBOARD.md\n```markdown\n" + (repo_root / "DASHBOARD.md").read_text(encoding="utf-8") + "\n```\n",
             "## config/design_params.yaml\n```yaml\n" + (repo_root / "config" / "design_params.yaml").read_text(encoding="utf-8") + "\n```\n",
         ]
+        if manifest_path.exists():
+            parts.append("## snapshots/manifest.json (OOXML X-Ray)\n```json\n" + manifest_path.read_text(encoding="utf-8") + "\n```\n")
+        audit_report = repo_root / "AUDIT_REPORT_PRE_WAVE0.md"
+        if audit_report.exists():
+            parts.append("## AUDIT_REPORT_PRE_WAVE0.md\n```markdown\n" + audit_report.read_text(encoding="utf-8") + "\n```\n")
         for snap in sorted(snapshots_dir.glob("*.txt")):
             parts.append(f"## {snap.name}\n```text\n{snap.read_text(encoding='utf-8')}\n```\n")
         out_path.write_text("\n".join(parts), encoding="utf-8")
@@ -538,6 +610,7 @@ def main() -> int:
                 "source_path": source_path,
                 "last_modified_by": info["last_modified_by"],
                 "modified_at": info["modified_at"],
+                "xray": build_xray_dict(info),
             }
             manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
             print(f"[SNAPSHOT SAVED] {snap_file}")
@@ -594,6 +667,7 @@ def main() -> int:
                 "snapshot_sha256": text_digest,
                 "last_modified_by": info["last_modified_by"],
                 "modified_at": info["modified_at"],
+                "xray": build_xray_dict(info),
             }
             if args.baseline or not all_blockers:
                 snap_file.write_text(snap_text, encoding="utf-8", newline="\n")
@@ -612,6 +686,10 @@ def main() -> int:
         print(f"[WARN] {w}")
     for b in all_blockers:
         print(f"[BLOCKER] {b}")
+
+    if args.baseline:
+        print(f"\n[BASELINE SAVED] audit_blockers={len(all_blockers)}, audit_warnings={len(all_warnings)} (exit 0 for baseline)")
+        return 0
 
     if all_blockers or (args.strict and all_warnings):
         print(f"\n[FAIL] blockers={len(all_blockers)}, warnings={len(all_warnings)}, strict={args.strict}")
