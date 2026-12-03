@@ -1,0 +1,106 @@
+--- [word/document.xml] ---
+PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS
+Disusun oleh:
+Adib Farhan ‘Arifin | I0423009
+Muhammad Alvito Zaidan Ismail | I0423088
+Nahlayla Punta | I0423102
+PROGRAM STUDI TEKNIK MESIN
+FAKULTAS TEKNIK
+UNIVERSITAS SEBELAS MARET
+SURAKARTA
+2026
+LEMBAR PENGESAHAN
+Capstone Design 1 dengan judul “PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS” ini telah diperiksa, disetujui, dan disahkan sebagai salah satu syarat untuk memenuhi mata kuliah pada Program Studi Teknik Mesin. Proyek ini disusun oleh mahasiswa dengan nama yang tercantum di bawah ini dan telah melalui proses bimbingan serta evaluasi oleh dosen pembimbing. Oleh karena itu, laporan ini dinyatakan layak untuk diajukan dan dipertanggungjawabkan.
+Surakarta, 22 Maret 2026
+Disusun oleh :
+Anggota 1 Adib Farhan ‘Arifin NIM I0423009 | Anggota 2 Muhammad Alvito Zaidan Ismail NIM I0423088 | Ketua Kelompok Nahlayla Punta NIM I0423102
+Disetujui Oleh :
+Dosen Pembimbing
+Dr. Ir. Rendy Adhi Rachmanto S.T., M.T.
+NIP 197101192000121006
+DAFTAR ISI
+LEMBAR PENGESAHAN	2
+DAFTAR ISI	3
+DAFTAR TABEL	4
+A.	TOPIK	5
+B.	LATAR BELAKANG	6
+C.	TUJUAN DAN RUANG LINGKUP	7
+D.	STUDI KELAYAKAN AWAL	8
+1.	Kelayakan Teknis	8
+2.	Kelayakan Ekonomi	8
+3.	Kelayakan Operasional	9
+4.	Kelayakan Lingkungan dan Regulasi	10
+E.	RUMUSAN MASALAH DAN SOLUSI	11
+F.	KESIMPULAN	11
+DAFTAR PUSTAKA	12
+LAMPIRAN	14
+DAFTAR TABEL
+Tabel 1 Produk Existing Alat Pengupas Mete	5
+Tabel 2 Rencana Anggaran Biaya	9
+TOPIK
+Alat yang dirancang merupakan mesin pengupas kacang mete dengan sistem press, yaitu mekanisme yang memberikan gaya tekan secara terkontrol untuk memisahkan kacang mete tanpa merusak biji di dalamnya. Prinsip kerja ini dipilih karena gaya tekan dan kedalaman penekanan dapat diatur agar sesuai dengan kondisi cangkang, sehingga tidak hanya bergantung pada tenaga dan feeling operator seperti pada alat manual tradisional. Operator hanya perlu memposisikan kacang mete pada zona pengupasan dan mengoperasikan mekanisme pengupas, tanpa harus bersentuhan langsung dengan cangkang. Dengan demikian, alat ini diharapkan mampu meningkatkan konsistensi hasil kupasan serta keselamatan kerja operator selama proses pengupasan berlangsung.
+Pengembangan alat ini menjadi penting karena proses pengupasan kacang mete secara manual masih memiliki produktivitas rendah dan ketergantungan tinggi terhadap tenaga kerja, serta berisiko menyebabkan gangguan kesehatan akibat pekerjaan berulang [1]. Selain itu, cangkang kacang mete mengandung cashew nut shell liquid (CNSL) yang bersifat toksik dan dapat membahayakan operator jika terjadi kontak langsung [2]. Variasi ukuran kacang juga menjadi penyebab utama tingginya persentase kerusakan inti kacang, sehingga diperlukan mekanisme pengupasan yang mampu mengatur gaya tekan secara lebih presisi. Oleh karena itu, pengembangan alat pengupas yang mampu meningkatkan efisiensi, kualitas hasil, dan keselamatan kerja menjadi kebutuhan mendesak bagi pelaku UMKM pengolahan kacang mete [3].
+Tabel 1 Produk Existing Alat Pengupas Mete
+No | Nama Produk | Gambar | Kelebihan | Kekurangan
+1. | Pengupas Mete Manual |  | Hemat listrik Biaya pembuatan murah Perawatan mudah Fleksibel | Produktivitas rendah Konsistensi hasil rendah Ergonomi buruk
+2. | Pengupas Mete Semi Otomatis |  | Produktivitas tinggi Tekanan stabil Mengurangi tenaga kerja Lebih ergonomis Potensi integrasi sistem lain | Membutuhkan Listrik Biaya lebih tinggi Perawatan kompleks Perlu operator
+LATAR BELAKANG
+Desa Kudi yang terletak di Kecamatan Batuwarno, Kabupaten Wonogiri, Provinsi Jawa Tengah, memiliki kondisi geografis berupa wilayah perbukitan dengan kemiringan lereng yang cukup tinggi sehingga berpotensi mengalami keterbatasan sumber air dan risiko longsor. Kondisi lingkungan seperti ini umum ditemukan pada wilayah dengan karakteristik geologi kompleks yang dapat mempengaruhi ketersediaan sumber daya alam dan aktivitas pertanian masyarakat. Meskipun demikian, sebagian besar penduduk tetap bergantung pada sektor pertanian dan perkebunan, termasuk komoditas kacang mete yang memiliki potensi ekonomi tinggi sebagai produk ekspor dan olahan bernilai tambah [4].
+Pengelolaan mete di Desa Kudi saat ini masih dilakukan secara konvensional oleh kelompok tani, dengan produksi yang belum optimal dibandingkan potensi yang ada. Rendahnya efisiensi ini umumnya disebabkan oleh keterbatasan teknologi pengolahan serta masih digunakannya metode manual dalam proses pengupasan, yang terbukti memiliki produktivitas rendah dan ketergantungan tinggi terhadap tenaga kerja [1].
+Dari sisi ekonomi, sebagian besar petani masih menjual mete dalam bentuk mentah dengan harga yang jauh lebih rendah dibandingkan produk olahan. Pengolahan mete dapat meningkatkan nilai jual secara signifikan melalui proses penambahan nilai (value-added processing), sehingga memberikan peluang peningkatan pendapatan bagi petani [4]. Namun, proses manual tidak hanya tidak efisien tetapi juga berisiko terhadap kesehatan, karena cangkang mete mengandung cashew nut shell liquid (CNSL) yang bersifat iritan dan berpotensi menyebabkan gangguan kulit [2].
+Kondisi ini mencerminkan adanya kesenjangan antara kebutuhan petani terhadap teknologi pengolahan dengan ketersediaan alat yang sesuai. Keterbatasan akses terhadap teknologi tepat guna menyebabkan petani belum mampu mengoptimalkan potensi ekonomi komoditas mete, meskipun permintaan pasar relatif tinggi [4]. Oleh karena itu, diperlukan pengembangan alat pengolahan yang sederhana, efisien, dan sesuai dengan kondisi pedesaan, baik dari segi operasional, perawatan, maupun keselamatan kerja. Dengan pendekatan tersebut, teknologi diharapkan dapat meningkatkan efisiensi produksi, nilai tambah produk, serta kesejahteraan masyarakat secara berkelanjutan.
+TUJUAN DAN RUANG LINGKUP
+Proyek ini bertujuan untuk merancang mesin pengupas kacang mete yang mampu meningkatkan kecepatan dan efisiensi proses pengolahan dibandingkan metode manual. Penggunaan mesin mekanis dalam pengolahan hasil pertanian terbukti dapat meningkatkan produktivitas serta mengurangi ketergantungan terhadap tenaga kerja manual [5]. Mesin ini dirancang agar mampu mengolah kacang mete dengan berbagai ukuran secara lebih cepat, aman, dan dengan tingkat kerusakan yang lebih rendah.
+Secara spesifik, alat ini ditargetkan memiliki kapasitas produksi yang lebih tinggi serta mampu menghasilkan kualitas kupasan yang lebih konsisten. Penelitian menunjukkan bahwa mekanisasi proses pengupasan dapat meningkatkan kualitas produk serta mengurangi kerusakan inti kacang secara signifikan dibandingkan metode tradisional. Dengan demikian, penggunaan mesin ini diharapkan dapat meningkatkan nilai jual produk melalui peningkatan kualitas hasil.
+Alat yang dirancang harus mampu menghasilkan gaya tekan yang terkontrol untuk memecahkan cangkang kacang mete tanpa merusak biji di dalamnya, mengingat karakteristik cangkang yang keras namun biji yang rapuh terhadap tekanan berlebih. Pendekatan ini penting karena variasi ukuran dan kekuatan bahan baku diketahui berpengaruh terhadap efektivitas proses dan tingkat kerusakan produk [2]. Dengan pengendalian gaya tekan yang lebih presisi, proses pengupasan diharapkan menjadi lebih optimal dan risiko kerusakan biji dapat diminimalkan.
+Dalam proses perancangan, beberapa tantangan utama meliputi pemilihan komponen yang mudah diperoleh, desain yang sederhana dan mudah dioperasikan, serta konstruksi yang cukup kuat untuk penggunaan berulang. Selain itu, aspek biaya juga menjadi pertimbangan penting agar alat dapat dikategorikan sebagai teknologi tepat guna yang terjangkau bagi masyarakat [5]. Faktor keselamatan kerja dan kemudahan perawatan juga menjadi bagian penting dalam desain.
+Perancangan ini didasarkan pada beberapa asumsi, seperti penggunaan kacang mete kering dengan ukuran bervariasi, pengoperasian oleh 1–2 orang, serta penggunaan alat pada skala rumah tangga atau kelompok tani dengan fasilitas terbatas. Kriteria keberhasilan proyek ditentukan berdasarkan kemampuan mesin dalam meningkatkan kapasitas produksi, menjaga kualitas hasil, serta mengurangi kerusakan dibandingkan metode manual. Secara keseluruhan, alat ini diharapkan dapat memberikan nilai tambah ekonomi dan meningkatkan efisiensi proses pengolahan kacang mete [3].
+STUDI KELAYAKAN AWAL
+Kelayakan Teknis
+Tantangan utama dalam perancangan alat pengupas mete adalah menghasilkan mekanisme yang mampu memecahkan kulit keras tanpa merusak inti, mengingat cangkang mete bersifat keras serta mengandung cashew nut shell liquid (CNSL) yang dapat menyebabkan iritasi sehingga diperlukan desain yang aman bagi operator [2]. Selain itu, variasi ukuran biji mete menuntut adanya mekanisme yang mampu menyesuaikan gaya tekan dan kedalaman penekanan, sehingga risiko kerusakan inti dapat diminimalkan. Teknologi pengupasan berbasis gaya tekan (press) dinilai lebih sesuai karena gaya dan kedalaman penekanan dapat dikendalikan secara lebih presisi dibandingkan mekanisme benturan (impak), sehingga berpotensi meningkatkan efisiensi kerja [6].
+Material yang digunakan harus memiliki kekuatan mekanik tinggi dan ketahanan terhadap beban kerja, seperti baja karbon untuk rangka dan baja yang dikeraskan untuk mata kacip, dengan proses manufaktur sederhana seperti pengelasan dan pembubutan agar dapat diproduksi di bengkel lokal. Tingkat kompleksitas alat tergolong sederhana hingga menengah karena mengintegrasikan mekanisme penekan, pemandu bahan, dan sistem pengeluaran hasil, namun tetap termasuk teknologi tepat guna yang mudah dioperasikan, dirawat, serta mampu meningkatkan produktivitas tanpa biaya tinggi [3].
+Kelayakan Ekonomi
+Estimasi biaya pengembangan prototipe alat pengupas kacang mete meliputi pengadaan material, komponen standar, dan biaya manufaktur. Material utama berupa baja struktural untuk rangka, pelat baja tahan karat untuk komponen pisau dan pemandu bahan (v-guide), serta baja tahan aus untuk mata pisau, sedangkan komponen standar meliputi motor penggerak, pulley, V-belt, dan bearing. Proses manufaktur dilakukan melalui pemotongan, pengelasan, dan perakitan di bengkel lokal sehingga mendukung konsep teknologi tepat guna yang ekonomis dan mudah direplikasi oleh masyarakat.
+Tabel 2 Rencana Anggaran Biaya
+No | Komponen | Estimasi Biaya
+1. | Material rangka (baja hollow & pelat) | Rp 1.300.000
+2. | Mata kacip (baja keras) | Rp 300.000
+3. | Motor listrik (0.5–1 HP) | Rp 1.500.000
+4. | Sistem transmisi (pulley, V-belt, poros) | Rp 700.000
+5. | Bearing (bantalan) | Rp 400.000
+6. | Pisau dan pemandu bahan (v-guide) | Rp 500.000
+7. | Feeding & output | Rp 500.000
+8. | Aksesoris (baut, mur, dll) | Rp 300.000
+Total | Rp 5.500.000
+Dari sisi ekonomi, pengolahan kacang mete menggunakan alat pengupas mete terbukti meningkatkan keuntungan secara signifikan dibandingkan penjualan dalam bentuk mentah [4]. Penggunaan alat ini juga meningkatkan jumlah inti utuh dibandingkan metode manual [5]. Meskipun terdapat risiko finansial seperti pembengkakan biaya saat uji coba serta biaya perawatan komponen, risiko tersebut dapat diminimalkan melalui perancangan yang matang, pemilihan material yang tepat, dan penerapan SOP perawatan.
+Kelayakan Operasional
+Alat pengupas kacang mete berbasis sistem press yang dirancang memiliki tingkat kemudahan penggunaan yang baik karena gaya tekan dapat dikendalikan secara konsisten melalui mekanisme penekan, sehingga operator hanya perlu memposisikan bahan dan mengoperasikan mekanisme pengupas tanpa harus mengandalkan feeling seperti pada alat manual tradisional. Pengupasan kacang mete secara manual bersifat labour intensive dan berbahaya, sehingga pengembangan alat berbasis mekanis bertujuan untuk meningkatkan efisiensi kerja dan mengurangi beban operator. Dari sisi ketersediaan sumber daya, teknologi yang digunakan dalam mesin pengupas kacang mete umumnya berbasis prinsip sederhana seperti kompresi dan geser (compression and shear), sehingga komponen dan materialnya relatif mudah diperoleh dan diimplementasikan secara lokal.
+Kebutuhan tenaga kerja dalam pengoperasian alat ini juga relatif rendah karena sebagian besar proses telah dilakukan secara mekanis, sehingga tidak memerlukan keahlian khusus dan pelatihan yang kompleks. Selain itu, mekanisasi proses pengupasan dapat mengurangi risiko kerja akibat paparan cairan cangkang kacang mete (CNSL) yang bersifat korosif dan berbahaya bagi operator. Namun, terdapat beberapa hambatan implementasi, seperti variasi ukuran kacang yang dapat mempengaruhi efektivitas pengupasan serta perlunya perawatan rutin pada komponen mekanis agar kinerja alat tetap optimal. Oleh karena itu, meskipun alat ini secara operasional layak digunakan, diperlukan desain yang adaptif dan mudah dirawat agar dapat diterapkan secara efektif pada skala industri kecil maupun menengah [7].
+Kelayakan Lingkungan dan Regulasi
+Perancangan alat pengupas kacang mete berbasis sistem press memiliki dampak lingkungan yang relatif dapat dikendalikan, namun tetap perlu diperhatikan terutama terkait limbah cangkang dan kandungan cashew nut shell liquid (CNSL). Penelitian terbaru menunjukkan bahwa CNSL merupakan senyawa fenolik yang bersifat toksik dan dapat mencemari lingkungan apabila tidak dikelola dengan baik [8]. Meskipun demikian, limbah cangkang kacang mete juga memiliki potensi untuk dimanfaatkan kembali, misalnya sebagai bahan bakar biomassa atau produk bernilai tambah melalui proses ekstraksi dan konversi limbah, sehingga dapat mengurangi dampak lingkungan [3].
+Dari aspek keselamatan, penggunaan alat mekanis dapat mengurangi kontak langsung operator dengan cangkang kacang mete yang mengandung CNSL yang bersifat iritan dan berpotensi berbahaya bagi kesehatan. Studi ekotoksikologi menunjukkan bahwa senyawa turunan CNSL memiliki tingkat toksisitas tertentu terhadap organisme hidup, sehingga paparan langsung harus diminimalkan melalui desain alat yang aman dan penggunaan pelindung [9]. Oleh karena itu, penerapan sistem mekanis, pelindung komponen bergerak, serta prosedur keselamatan kerja menjadi hal penting dalam pengoperasian alat.
+Dari sisi regulasi, perancangan alat perlu mengacu pada standar keselamatan mesin dan lingkungan, seperti prinsip desain aman pada mesin serta pengelolaan limbah industri. Selain itu, tren penelitian terbaru menunjukkan bahwa pemanfaatan limbah cangkang mete sebagai sumber energi atau material ramah lingkungan dapat mendukung konsep keberlanjutan dan pengurangan emisi, sehingga selaras dengan prinsip industri hijau dan regulasi lingkungan modern [10]. Dengan demikian, alat yang dirancang tidak hanya layak secara operasional, tetapi juga memenuhi aspek lingkungan dan keselamatan apabila dirancang dengan mempertimbangkan pengelolaan limbah serta standar keselamatan yang berlaku.
+RUMUSAN MASALAH DAN SOLUSI
+Pengolahan kacang mete pada skala usaha kecil dan menengah masih banyak dilakukan secara manual menggunakan alat sederhana seperti kacip atau alat pemecah manual. Metode ini memiliki beberapa kelemahan, di antaranya produktivitas yang rendah, tingkat kelelahan operator yang tinggi, serta risiko kerusakan inti kacang yang cukup besar akibat gaya tekan yang tidak seragam. Selain itu, tangan operator umumnya masih bersentuhan langsung dengan pisau pembelah maupun getah kacang mete (CNSL) yang bersifat korosif, sehingga menimbulkan risiko keselamatan dan kesehatan kerja. Oleh karena itu, diperlukan suatu rancangan alat yang mampu meningkatkan efisiensi proses pengupasan sekaligus menjaga keselamatan operator secara lebih efektif.
+Berdasarkan permasalahan tersebut, maka rumusan masalah dalam penelitian ini dapat dinyatakan dalam bentuk pertanyaan teknik sebagai berikut:
+Bagaimana merancang alat pengupas kacang mete (KACIP) dengan sistem press yang mampu meningkatkan efisiensi proses pengupasan dibandingkan metode manual?
+Bagaimana merancang sistem pengupas berbasis gaya tekan (press) yang mampu menjaga jarak aman antara tangan operator dan pisau pembelah, sekaligus meminimalkan risiko paparan getah kacang mete (CNSL)?
+Bagaimana merancang sistem mekanisme pengupasan yang mampu meminimalkan kerusakan inti kacang mete selama proses pengupasan?
+KESIMPULAN
+Berdasarkan hasil analisis, proses pengupasan kacang mete secara manual masih memiliki keterbatasan berupa rendahnya produktivitas, ketidakkonsistenan hasil, serta tingginya risiko kerusakan inti kacang. Selain itu, alat existing belum mampu memenuhi kebutuhan efisiensi dan kemudahan operasional, sehingga terdapat kesenjangan antara kebutuhan pengguna dan solusi yang tersedia.
+Dari hasil studi kelayakan, perancangan alat pengupas kacang mete dengan sistem press dinilai layak untuk dikembangkan. Hal ini didukung oleh ketersediaan teknologi dan komponen, kemudahan operasional, serta potensi peningkatan produktivitas dan kualitas hasil. Oleh karena itu, proyek ini layak untuk dilanjutkan ke tahap perancangan berikutnya.
+Pengembangan selanjutnya disarankan untuk fokus pada perancangan mekanisme utama, analisis teknis (gaya, torsi, dan daya), serta pengujian prototipe guna memastikan kinerja alat sesuai dengan target efisiensi dan kualitas hasil.
+DAFTAR PUSTAKA
+[1]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” Int. J. Environ. Clim. Chang., vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
+[2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Clean. Waste Syst., vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
+[3]	S. Pathaveerat, P. Pruengam, and N. Lekrungroenggid, “The potential of cashew nut shell waste in charcoal briquettes after producing cashew nut shell liquid through cold extraction,” Results Eng., vol. 23, 2024, doi: 10.1016/j.rineng.2024.102579.
+[4]	A. V. Eze, I. Macharia, and L. Ngare, “Economic viability of value-added cashew products processed in Southeast zone, Nigeria,” Heliyon, vol. 9, no. 1, 2023, doi: 10.1016/j.heliyon.2022.e12791.
+[5]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Front. Sustain. Food Syst., vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
+[6]	A. Bukuromo, “Investigating the Sensitivity of Terrestrial Laser Scanning Model to Control Coordinates in Deformation Monitoring,” Int. J. Res. Sci. Innov., vol. XII, no. II, pp. 1029–1047, 2025, doi: 10.51244/ijrsi.2025.12020082.
+[7]	R. K. Jain and S. Kumar, “Development of a Cashew Nut Sheller,” J. Food Eng., vol. 32, no. 3, pp. 339–345, 1997, doi: 10.1016/S0260-8774(97)00020-4.
+[8]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discov. Appl. Sci., vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
+[9]	M. R. Jorge et al., “Ecotoxicological Evaluation of Products Obtained from Technical Cashew Nutshell Liquid (tCNSL) Proposed as Larvicide to Control Aedes aegypti (Diptera: Culicidae),” Ecologies, vol. 3, no. 2, pp. 161–174, 2022, doi: 10.3390/ecologies3020013.
+[10]	S. K. Kyei, K. Nkrumah, B. T. S. Donkor, E. S. Agorku, and O. Akaranta, “Cashew nutshell liquid derivatives as a sustainable route to alkyd-free surface coatings,” Sci. Rep., vol. 16, no. 1, pp. 1–14, 2026, doi: 10.1038/s41598-026-35993-6.
+LAMPIRAN
+--- [word/footer1.xml] ---
+2

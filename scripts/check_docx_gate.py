@@ -622,4 +622,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    # Windows consoles default to cp1252; OneDrive paths/titles may contain non-ASCII (e.g. ドキュメント).
+    for _stream in (sys.stdout, sys.stderr):
+        if hasattr(_stream, "reconfigure"):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     raise SystemExit(main())
