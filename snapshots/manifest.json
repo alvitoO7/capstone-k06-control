@@ -143,5 +143,40 @@
         "image3.jpeg: 220 DPI (<300)"
       ]
     }
+  },
+  "06_T6_Embodiment.docx": {
+    "snapshot_sha256": "5a7ea1982f15cf949ab19fd277ae0751758909014a243598e980c8142c34f01d",
+    "original_name": "Kelompok 06_Nahlayla Punta_Tugas 6.docx",
+    "source_path": "https://d.docs.live.net/A43DC5D6839CEC18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 6.docx",
+    "last_modified_by": "Muhammad Alvito",
+    "modified_at": "2026-12-03T09:34:00Z",
+    "xray": {
+      "pages": 28,
+      "tables": 8,
+      "csl_citation_count": 6,
+      "mendeley_cite_count": 0,
+      "open_ins": 0,
+      "open_del": 0,
+      "comments": 0,
+      "pengesahan_has_image": true,
+      "low_dpi": [
+        "image1.png: 220 DPI (<300)",
+        "image6.png: 220 DPI (<300)",
+        "image7.png: 220 DPI (<300)",
+        "image8.png: 220 DPI (<300)",
+        "image9.png: 220 DPI (<300)",
+        "image10.png: 200 DPI (<300)",
+        "image11.png: 255 DPI (<300)",
+        "image12.png: 264 DPI (<300)",
+        "image13.png: 244 DPI (<300)",
+        "image14.png: 220 DPI (<300)",
+        "image15.png: 220 DPI (<300)",
+        "image16.png: 150 DPI (<300)",
+        "image22.png: 150 DPI (<300)",
+        "image24.png: 125 DPI (<300)",
+        "image2.jpeg: 220 DPI (<300)",
+        "image3.jpeg: 220 DPI (<300)"
+      ]
+    }
   }
 }

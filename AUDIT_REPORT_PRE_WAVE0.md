@@ -339,3 +339,81 @@ Cards are **read-only findings**: no `.docx` is edited during this audit. Source
 **Status:** `BLOCKED_WAVE0`. No gate blockers. The MADM math is correct, but the narrative and score justification must be fixed, and the concept lock gates every other chapter.
 
 ---
+
+
+## Card 06 — `06_T6_Embodiment` (Embodiment Design)
+
+| Field | Value |
+| :--- | :--- |
+| **Audited** | 2026-12-03 16:40 WIB · Alvito / Antigravity (snapshot + live WordOpenXML/COM equation verification) |
+| **Source** | `Kelompok 06_Nahlayla Punta_Tugas 6.docx`, personal OneDrive `ドキュメント` folder (d.docs.live.net) |
+| **Doc state** | 28 pages · 8 tables · saved · Track Changes OFF · lastModifiedBy Muhammad Alvito · 2026-07-06/12-03T09:34Z · Pengesahan dated 20 Juni 2026 |
+| **Snapshot** | `snapshots/06_T6_Embodiment.txt` · sha256 `5a7ea1982f15cf949ab19fd277ae0751758909014a243598e980c8142c34f01d` *(note: `<m:oMath>` equations verified directly from open Word; `check_docx_gate.py` upgraded to include `<m:t>` on next refresh)* |
+| **Gate result** | `--baseline` → `exit 0` (**0 script string blockers**, **20 warnings**; **4 CRITICAL engineering/completeness blockers below**) |
+
+**Locked-param check (vs `config/design_params.yaml`)**
+- ✅ Official title (`project_title`), supervisor name/NIP (`197101192000121006`), Pengesahan header (`Tugas 6`), and all 3 team members/NIMs match; zero blacklisted strings.
+- ✅ **Concept Selection Confirmed:** T6 **100% embodies Konsep A (Manual Lever Press + Gravity Hopper + Spring V-Guide + Y-Blade)** (line 143).
+- DRO Verification:
+  - `wkr_min_percent: 70` → `≥70%` via spring v-guide + Y-blade ✅
+  - `capacity_min_kg_per_4h: 8` → computed `6,83 kg/jam` (`27,3 kg/4 jam ≥ 8 kg/4 jam` at `t = 2 s`, `η = 70%`, `m = 5,42 g`) ✅ *(fills Card 05's missing capacity calc; even `t = 6 s` still yields `9,1 kg/4 jam`)*
+  - `hand_blade_distance_min_cm: 15` → guaranteed geometrically **`≥ 222 mm` (`22,2 cm > 15 cm`)** via top hopper guard ✅ *(fills Card 05's 15 cm safety gap for Konsep A)*
+  - `feeding_height_cm: "65-100"` → `680 mm` (`68 cm`, seated posture) ✅
+  - `dimensions_cm: "80 x 60 x 100"` → `400 × 333 × 680 mm` frame (+ `650 mm` lever) ✅
+  - `max_mass_kg: 60` → ⚠️ **Total mass never summed/verified** against `≤ 60 kg` DRO.
+  - `power_max_va: 450` → Manual human power (`0 VA` electricity; `F_op = 120 N`) — aligns with Konsep A, conflicts with T1/T3 motor specs.
+  - `contact_material: AISI 304L` → ⚠️ Hopper, Y-blade, v-guide, and output chute are `AISI 304L` in `Tabel 3`, **but `Plat penekan` (row 4, crushes shell directly) is painted carbon steel (`Baja Karbon dilapisi cat`)**, and line 79 calls the output tray `pelat besi`.
+
+**Critical Engineering & Completeness Blockers (4 — Must Fix Before Sidang)**
+1. **Missing `DAFTAR PUSTAKA` (and `KESIMPULAN`):** Body cites `[1]`–`[6]` (`CSL_CITATION=6`), **but document ends abruptly at D.7 (`Elemen Mesin Umum`) with NO `Daftar Pustaka` at all.**
+2. **Inverted Kinematics Formula (`ω = r · V` instead of `ω = V / r`):** In D.3 (`Kinematika`), `ω_OA = r_OA · V_A = 0,31 m · 0,2 m/s = 0,062 rad/s` — dimensionally wrong (`m²/s`) and `10,4×` too small; must be **`ω_OA = V_A / r_OA = 0,2 / 0,31 = 0,645 rad/s`**.
+3. **Under-Designed Shelling Force (`220 N` Lower Bound + Unreachable `MA = 7,5` Claim):**
+   - D.2 states steamed fracture force is `220–830 N` (line 93 cites longitudinal mean `390,50 N`), **yet all force, torque, and frame calculations use only the `F_kupas = 220 N` minimum.**
+   - D.2 computes `MA_min = 220 / 120 = 1,83` and writes *"Dibulatkan ke atas menjadi `MA = 7,5`"*, **but actual CAD linkage geometry (`L_op = 600 mm`, `r_OA = 310 mm`, `d_perp = 275 mm`) only yields `MA_actual ≈ 1,92` (`τ_op = 72 Nm` vs `τ_reaksi = 68,75 Nm` at `220 N`)!** At `F_op = 120 N`, the lever stalls above **`~230 N`** — unable to crack an average Gunung Kidul nut (`390,50 N`) or peak nut (`830 N`) unless crank `OA` is shortened from `310 mm` to `~85–120 mm`.
+4. **Unfinished `D.6 Mekanika Kekuatan Bahan` & `D.7 Elemen Mesin Umum`:** D.6 has only 1 intro paragraph with **zero stress/deflection/safety-factor equations or numbers**; D.7 asserts `M10` pin safety without calculating double-shear stress (`τ = F / 2A`) and conflicts with `Tabel 3` row 9 (`Poros Ø10 mm AISI 1045`).
+
+**Warnings (20)**
+- 3 × `PENDING_LOCK` (global).
+- 1 × embedded image in Lembar Pengesahan (`pengesahan_has_image=true`: verify if signature).
+- 16 × images below 300 DPI: `image24.png` (**125 DPI**), `image16.png` & `image22.png` (**150 DPI**), `image10.png` (200 DPI), `image1/2/3/6/7/8/9/14/15` (220 DPI), `image13.png` (244 DPI), `image11.png` (255 DPI), `image12.png` (264 DPI).
+- Zero open tracked changes or comments (`ins=0, del=0, comments=0`).
+
+**Citations**
+- `CSL_CITATION=6`, `MENDELEY_CITATION=0`: **5th citation-bearing chapter confirming `plugin_lock: csl_citation` (unanimous 5/5).**
+- ❌ **Missing `DAFTAR PUSTAKA` block** — insert Mendeley Bibliography at the end of T6 so `[1]`–`[6]` resolve.
+
+**Engineering & internal consistency defects**
+- **Broken Figure & Table Cross-References + Stale Lists:** Inserting 3D CAD `Gambar 2–5` (lines 138–141) shifted kinematics/statics figures to `Gambar 6–18`, leaving body references (`Gambar 3` on lines 185/206, `Gambar 5` on line 208, `Gambar 2` on line 234) pointing to the wrong figures, while `Daftar Gambar` stops at `Gambar 10` and `Daftar Tabel` stops at `Tabel 3` (omitting `Tabel 4–6`).
+- **Statics Equilibrium Issues (`Tabel 4` & `Tabel 6`):** `Tabel 4` shifts operator moment arm from `600 mm` (`72 Nm`) to `640 mm` (`76,8 Nm`) and assigns a `−8,6 Nm` reaction moment `M_O` to pin/hinge `O` (a pin cannot carry moment); `Tabel 6` omits the `120 N` horizontal guide force (`R_QH = 0`). Line 234 says *"center of **buoyancy**/support"* instead of *base of support / center of gravity*.
+- **Component Spec Mismatches:** Frame `baja siku` (line 71) vs `besi hollow 30×30×2 mm` (line 106 & `Tabel 3`); output tray `pelat besi` (line 79) vs `AISI 304L` (`Tabel 3` row 7); lever pipe `Ø26 mm` (`Tabel 2`) vs `25 mm` (`Tabel 3`); v-guide `130 mm` (`Tabel 2`) vs `100×40×40 mm` (`Tabel 3`).
+
+**Required actions**
+| # | Action | Owner | Agent-doable? |
+| :- | :--- | :--- | :--- |
+| 1 | Resolve lever crank `OA` (`310 mm` → `~85–120 mm`) or design force justification so `F_op ≤ 120 N` handles `390,50 N` / `830 N` steamed fracture force | Nahlayla / Alvito | No: engineering/CAD decision |
+| 2 | Fix `ω_OA = V_A / r_OA = 0,645 rad/s`, fix `Tabel 4` moment arm (`600 mm`) & pin moment `M_O`, fix `Tabel 6` `R_QH`, and replace *"center of buoyancy"* | Alvito → Antigravity (`word_live_*`) | Partly: math verified by human, applied via `word_live_*` |
+| 3 | Complete `D.6` stress/deflection/SF calculations, `D.7` double-shear `M10` check, and total mass sum (`≤ 60 kg`) | Alvito / Nahlayla | No: engineering calculations needed (Gate D) |
+| 4 | Insert `DAFTAR PUSTAKA` (Mendeley Bibliography) and `KESIMPULAN`, and verify `[1]`–`[6]` | Adib / Alvito | No: Mendeley insert in Word |
+| 5 | Upgrade `Plat penekan` (`Tabel 3` row 4) to `AISI 304L` (or justify non-contact) and fix line 79 `pelat besi` → `AISI 304L` | Nahlayla → Antigravity (`word_live_*`) | Yes: tracked edit after Wave 0 lock |
+| 6 | Fix broken `Gambar` cross-references (`Gambar 2/3/5`), harmonize frame/pipe/v-guide dimensions (`Tabel 2` vs `Tabel 3`), and run `F9` update on `Daftar Gambar`/`Daftar Tabel` | Nahlayla / Antigravity | Partly: prose via `word_live_*`, TOC via `F9` |
+| 7 | Pengesahan image check (same as T1–T5) and re-export 16 figures at ≥ 300 DPI (`image24` 125 DPI, `image16/22` 150 DPI) | Alvito / Figure owner | No |
+
+**Status:** `IN_REVIEW`. **Embodies Konsep A (`T5` winner),** but **4 critical engineering/completeness gaps** (`Daftar Pustaka`, `ω = r·V`, `220 N` / `MA = 1,92` stall risk, and unfinished `D.6/D.7`) must be resolved before Sidang CD1.
+
+---
+
+## Wave 0 Executive Decision Matrix & Wave 1 Priority Roadmap (T1–T6 Master Synthesis)
+
+| # | Decision / Lock | Recommended Lock | Evidence Across T1–T6 | Cascade Impact |
+| :- | :--- | :--- | :--- | :--- |
+| 1 | `selected_concept_t5` | **`KONSEP_A_MANUAL_LEVER`** | Selected in T5 §C.7 (`4.52 vs 4.08`), **100% embodied in T6 CAD/math**, budgeted in T4 `Tabel 6` (`Rp1.427.000`). *(Choosing B requires rebuilding all of T6 from scratch.)* | Remove leftover motor/`semi-otomatis` lines in T1 `Tabel 2`, T2 `Tabel 4` (*"putaran motor"*), T3 (`≤450 VA` motor), and T4 prose; fix T5 §A–B + MADM justification. |
+| 2 | `rab_total_idr` | **`Rp1.427.000`** *(if Konsep A)* | T4 `Tabel 6` Manual = `Rp1.427.000`; T4 `Tabel 7` Semi-Otomatis = `Rp7.143.500`; T1 `Tabel 2` = `Rp5.500.000`. *(Old `Rp10.671.500` note in `design_params.yaml` is obsolete.)* | Update `design_params.yaml` and harmonize T1 `Tabel 2` + T6 `Tabel 3` BOM prices. |
+| 3 | `citation_config.plugin_lock` | **`csl_citation`** *(unanimous 5/5)* | `CSL_CITATION`: T1=`22`, T2=`3`, T3=`69`, T4=`5`, T6=`6` (`MENDELEY_CITATION=0` everywhere). | All 3 teammates must use **Legacy Mendeley Desktop / Zotero** — **never** open these `.docx` files in modern *Mendeley Cite* (one-way conversion). |
+| 4 | T6 Force & Linkage | **Shorten crank `OA` (`310 mm` → `~85–120 mm`)** | Current T6 CAD gives `MA_actual ≈ 1,92` (`230 N` max at `F_op=120 N`), stalling below `390,50 N` mean / `830 N` peak steamed force. | Fix `OA`, `ω = V/r = 0,645 rad/s`, `D.6` stress/SF, `D.7` pin shear, `≤ 60 kg` mass sum, and insert `Daftar Pustaka`. |
+| 5 | Food-Contact Material | **`Stainless Steel AISI 304L`** | T1 *mata kacip* (`baja keras`), T2 DRO (missing `304L`), T5 `Tabel 1` (missing), T6 `Plat penekan` (`Baja Karbon dicat`). | Standardize all food/CNSL contact parts to `AISI 304L` across T1, T2, T5, T6. |
+| 6 | OneDrive & Signatures | **UNS `@student.uns.ac.id` OneDrive + Offline `TTD`** | All 6 files currently sit on Personal OneDrive (`d.docs.live.net`, 25-version cap) and have `pengesahan_has_image=true` (T1–T6). | Migrate masters to UNS OneDrive (500 versions), scrub signatures from *Lembar Pengesahan*, move `TTD.png` to `E:\Private\Capstone_TTD\`. |
+
+### Prioritized Wave 1 Execution Queue
+- **P0 (Engineering & Citations — Human/Team First):** Lock Wave 0 items #1–#6; fix T6 `OA` linkage + `D.6/D.7` + `Daftar Pustaka`; replace T1 ref `[6]` (`Bukuromo`); fix T3's 6 mis-cited refs + 10 garbled Mendeley records; reconcile T5 MADM scores/narrative.
+- **P1 (Fast Tracked Edits via Antigravity `word_live_*`, `track_changes=True`):** Purge `JADWAL PELAKSAAN` (T4); fix T4 `Tabel 1` WBS (`T7`/`T9`/`T11`) + missing `"Ketiga"`; delete T3's duplicate paragraph + duplicate Lampiran table + inverted WKR wording; fix T5 trade-off lines `283`/`288` + typos; update T1–T4 to match Konsep A.
+- **P2 (Visuals — Before Sidang CD1):** Re-export **66 total low-DPI images** across T1 (`8`), T2 (`14`), T3 (`10`, worst `72 DPI`), T4 (`11`), T5 (`7`), and T6 (`16`, worst `125 DPI`) at `≥ 300 DPI`.

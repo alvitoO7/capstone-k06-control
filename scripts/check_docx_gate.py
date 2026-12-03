@@ -29,6 +29,7 @@ import yaml
 from PIL import Image
 
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+M_NS = "http://schemas.openxmlformats.org/officeDocument/2006/math"
 WP_NS = "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
 A_NS = "http://schemas.openxmlformats.org/drawingml/2006/main"
 R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
@@ -91,7 +92,7 @@ def collect_para_text(elem: ET.Element) -> str:
         tag = node.tag
         if tag in (w_tag("del"), w_tag("moveFrom"), w_tag("instrText"), w_tag("delText")):
             return
-        if tag == w_tag("t"):
+        if tag in (w_tag("t"), f"{{{M_NS}}}t"):
             if node.text:
                 parts.append(node.text)
             return
