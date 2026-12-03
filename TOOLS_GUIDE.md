@@ -35,6 +35,7 @@ When `Capstone_K06/` is synced locally with **"Always keep on this device"** and
 | Task | Exact Command |
 | :--- | :--- |
 | **Generate 1-file bundle for Gemini / NotebookLM / Claude Web** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --bundle-for-audit` |
+| **Sync 5-file AI mirror to Google Drive (`_AI_CONTEXT\`)** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --sync-drive` |
 | **Run headless CI check on committed `snapshots/*.txt`** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --ci-snapshots-only` |
 | **Strict CI check (fails on `PENDING_LOCK` warnings too)** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --ci-snapshots-only --strict` |
 
@@ -53,6 +54,7 @@ Extracts rulebooks (`KAK`, `Buku Panduan`, `PETUNJUK TUGAS 1–6`) or journal PD
 | Task | Exact Command |
 | :--- | :--- |
 | **Extract to `references/<Name>.md`** | `uv run "E:\Dev\capstone-k06-control\scripts\extract_pdf_to_md.py" "e:\Kuliah\Capstone Mete\Buku Panduan Capstone Design 2025.pdf"` |
+| **Force fast text mode (auto for >25 pages)** | `uv run "E:\Dev\capstone-k06-control\scripts\extract_pdf_to_md.py" "<file>.pdf" --fast` |
 | **Extract to custom output path** | `uv run "E:\Dev\capstone-k06-control\scripts\extract_pdf_to_md.py" "e:\Kuliah\Capstone Mete\PETUNJUK TUGAS 1.pdf" -o "E:\Dev\capstone-k06-control\references\PETUNJUK_TUGAS_1.md"` |
 | **Quick standalone alternative** | `uvx "markitdown[pdf]" "<file>.pdf" > output.md` |
 

@@ -509,6 +509,71 @@ def print_open_word_xray(doc_name: str, canonical_stem: str, info: dict) -> None
     )
 
 
+def sync_drive_mirror(repo_root: Path, cli_drive_dir: str | None) -> int:
+    """Sync 5-file plain-text AI context mirror into Google Drive _AI_CONTEXT folder."""
+    raw = cli_drive_dir or os.environ.get("CAPSTONE_DRIVE_CONTEXT_DIR") or r"e:\Kuliah\Capstone Mete\_AI_CONTEXT"
+    drive_dir = Path(raw).expanduser()
+    drive_dir.mkdir(parents=True, exist_ok=True)
+    stamp = dt.datetime.now().strftime("%Y-%m-%d %H:%M WIB")
+
+    def read_opt(rel: str) -> str:
+        p = repo_root / rel
+        return p.read_text(encoding="utf-8").strip() if p.exists() else f"_(Missing: {rel})_"
+
+    # 1. 00_WEB_AGENT_GUIDE.md
+    (drive_dir / "00_WEB_AGENT_GUIDE.md").write_text(
+        read_opt("WEB_AGENT_GUIDE.md") + "\n", encoding="utf-8", newline="\n"
+    )
+
+    # 2. 01_PROJECT_STATE_AND_AUDIT.md
+    state_parts = [
+        f"# CAPSTONE K06 — PROJECT STATE, RULES & AUDIT REPORT\n_Synced: {stamp}_\n",
+        "---\n\n# 1. AGENTS.md\n\n" + read_opt("AGENTS.md"),
+        "---\n\n# 2. DASHBOARD.md\n\n" + read_opt("DASHBOARD.md"),
+        "---\n\n# 3. config/design_params.yaml\n\n```yaml\n" + read_opt("config/design_params.yaml") + "\n```",
+        "---\n\n# 4. AUDIT_REPORT_PRE_WAVE0.md\n\n" + read_opt("AUDIT_REPORT_PRE_WAVE0.md"),
+        "---\n\n# 5. TOOLS_GUIDE.md\n\n" + read_opt("TOOLS_GUIDE.md"),
+    ]
+    (drive_dir / "01_PROJECT_STATE_AND_AUDIT.md").write_text(
+        "\n\n".join(state_parts).rstrip() + "\n", encoding="utf-8", newline="\n"
+    )
+
+    # 3. 02_SNAPSHOTS_T1_TO_T6.txt
+    snap_parts = [
+        f"CAPSTONE K06 — LATEST SNAPSHOTS & OOXML X-RAY\nSynced: {stamp}\n",
+        "=== [snapshots/manifest.json] ===\n" + read_opt("snapshots/manifest.json"),
+    ]
+    for snap in sorted((repo_root / "snapshots").glob("*.txt")):
+        snap_parts.append(f"=== [snapshots/{snap.name}] ===\n" + snap.read_text(encoding="utf-8").strip())
+    (drive_dir / "02_SNAPSHOTS_T1_TO_T6.txt").write_text(
+        "\n\n".join(snap_parts).rstrip() + "\n", encoding="utf-8", newline="\n"
+    )
+
+    # 4. 03_KAK_AND_PETUNJUK_T1_T6.md
+    refs_dir = repo_root / "references"
+    kak_parts = [f"# CAPSTONE K06 — KAK & PETUNJUK TUGAS 1–6\n_Synced: {stamp}_"]
+    for name in [
+        "KAK_Capstone_Design_2025B.md",
+        *[f"PETUNJUK_TUGAS_{i}.md" for i in range(1, 7)],
+    ]:
+        p = refs_dir / name
+        if p.exists():
+            kak_parts.append(p.read_text(encoding="utf-8").strip())
+    (drive_dir / "03_KAK_AND_PETUNJUK_T1_T6.md").write_text(
+        "\n\n---\n\n".join(kak_parts).rstrip() + "\n", encoding="utf-8", newline="\n"
+    )
+
+    # 5. 04_BUKU_PANDUAN_UNS_2025.md
+    bp = refs_dir / "Buku_Panduan_Capstone_Design_2025.md"
+    bp_text = bp.read_text(encoding="utf-8").strip() if bp.exists() else "_(Buku Panduan not extracted yet)_"
+    (drive_dir / "04_BUKU_PANDUAN_UNS_2025.md").write_text(
+        bp_text + "\n", encoding="utf-8", newline="\n"
+    )
+
+    print(f"[OK] Synced 5 AI context files -> {drive_dir}")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Capstone K06 OOXML Gate & Live WordOpenXML X-Ray")
     parser.add_argument("--preflight", action="store_true", help="Beat 1 Drift Gate without modifying snapshots")
@@ -516,6 +581,8 @@ def main() -> int:
     parser.add_argument("--strict", action="store_true", help="Promote warnings to fatal blockers (exit 1)")
     parser.add_argument("--ci-snapshots-only", action="store_true", help="Headless CI audit on committed snapshots/")
     parser.add_argument("--bundle-for-audit", action="store_true", help="Generate single .md bundle for Lane 3 web audit")
+    parser.add_argument("--sync-drive", action="store_true", help="Sync 5-file plain-text AI mirror into Google Drive _AI_CONTEXT folder")
+    parser.add_argument("--drive-dir", type=str, default=None, help="Override CAPSTONE_DRIVE_CONTEXT_DIR")
     parser.add_argument("--list-open-word", action="store_true", help="List all documents currently open in Desktop Word")
     parser.add_argument("--from-open-word", action="store_true", help="Read live WordOpenXML directly from open Desktop Word")
     parser.add_argument("--doc", type=str, default=None, help="Document name/URL substring for --from-open-word")
@@ -528,6 +595,8 @@ def main() -> int:
 
     repo_root = Path(__file__).resolve().parent.parent
     load_dotenv(repo_root)
+    if args.sync_drive:
+        return sync_drive_mirror(repo_root, args.drive_dir)
     params = yaml.safe_load((repo_root / "config" / "design_params.yaml").read_text(encoding="utf-8"))
     snapshots_dir = repo_root / "snapshots"
     snapshots_dir.mkdir(exist_ok=True)
