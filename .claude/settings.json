@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "mcp__word__word_live_*",
+      "Bash(uv run scripts/check_docx_gate.py)",
       "Bash(uv run scripts/check_docx_gate.py *)"
     ],
     "deny": [

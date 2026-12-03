@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pyyaml>=6.0", "pillow>=10.0"]
+# dependencies = [
+#   "pyyaml>=6.0",
+#   "pillow>=10.0",
+#   "pywin32>=306; sys_platform == 'win32'",
+# ]
 # ///
-"""Deterministic OOXML Drift Gate, Snapshot Exporter, DPI Checker & Audit Bundler for Capstone K06."""
+"""Deterministic OOXML Drift Gate, Live WordOpenXML X-Ray, Snapshot Exporter & Audit Bundler."""
 
 from __future__ import annotations
 
 import argparse
+import base64
 import datetime as dt
 import difflib
 import hashlib
@@ -29,8 +34,8 @@ A_NS = "http://schemas.openxmlformats.org/drawingml/2006/main"
 R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 REL_NS = "http://schemas.openxmlformats.org/package/2006/relationships"
 CP_NS = "http://schemas.openxmlformats.org/package/2006/metadata/core-properties"
-DC_NS = "http://purl.org/dc/elements/1.1/"
 DCTERMS_NS = "http://purl.org/dc/terms/"
+PKG_NS = "http://schemas.microsoft.com/office/2006/xmlPackage"
 
 BROKEN_FIELD_STRINGS = (
     "Error! Reference source not found.",
@@ -72,6 +77,10 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: f.read(65536), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def sha256_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def collect_para_text(elem: ET.Element) -> str:
@@ -131,94 +140,233 @@ def extract_xml_blocks(xml_bytes: bytes) -> list[str]:
     return lines
 
 
-def extract_docx_snapshot(docx_path: Path) -> tuple[str, dict]:
+def detect_pengesahan_image(doc_root: ET.Element) -> bool:
+    """Detect embedded images inside the Lembar Pengesahan section prior to final export."""
+    body = doc_root.find(w_tag("body"))
+    if body is None:
+        return False
+    in_pengesahan = False
+    for child in body:
+        if child.tag == w_tag("p"):
+            txt = collect_para_text(child).upper()
+            if "PENGESAHAN" in txt:
+                in_pengesahan = True
+            elif in_pengesahan and (
+                txt.startswith("BAB ") or txt.startswith("DAFTAR ") or txt.startswith("KATA PENGANTAR")
+            ):
+                break
+            if in_pengesahan:
+                if child.findall(f".//{{{A_NS}}}blip"):
+                    return True
+                for br in child.findall(f".//{w_tag('br')}"):
+                    if br.attrib.get(w_tag("type")) == "page":
+                        return False
+                if child.find(f"./{w_tag('pPr')}/{w_tag('sectPr')}") is not None:
+                    return False
+        elif child.tag == w_tag("tbl") and in_pengesahan:
+            if child.findall(f".//{{{A_NS}}}blip"):
+                return True
+        elif child.tag == w_tag("sectPr") and in_pengesahan:
+            break
+    return False
+
+
+def load_parts_from_zip(docx_path: Path) -> dict[str, bytes]:
     with zipfile.ZipFile(docx_path) as zf:
-        names = set(zf.namelist())
-        sections: list[str] = []
+        return {name: zf.read(name) for name in zf.namelist()}
 
-        headers = sorted(n for n in names if re.fullmatch(r"word/header\d*\.xml", n))
-        footers = sorted(n for n in names if re.fullmatch(r"word/footer\d*\.xml", n))
 
-        for h in headers:
-            h_lines = extract_xml_blocks(zf.read(h))
-            if h_lines:
-                sections.append(f"--- [{h}] ---")
-                sections.extend(h_lines)
+def _get_word_app():
+    if sys.platform != "win32":
+        print("[ERROR] --from-open-word and --list-open-word are only supported on Windows.", file=sys.stderr)
+        sys.exit(2)
+    import win32com.client  # lazy import so Linux CI never imports pywin32
 
-        doc_xml = zf.read("word/document.xml")
-        sections.append("--- [word/document.xml] ---")
-        sections.extend(extract_xml_blocks(doc_xml))
+    try:
+        return win32com.client.GetActiveObject("Word.Application")
+    except Exception as exc:
+        print(
+            f"[ERROR] Could not attach to a running Microsoft Word instance ({exc}). "
+            "Open Desktop Word with a document loaded (and close any modal dialog) first.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
 
-        for ftr in footers:
-            f_lines = extract_xml_blocks(zf.read(ftr))
-            if f_lines:
-                sections.append(f"--- [{ftr}] ---")
-                sections.extend(f_lines)
 
-        last_mod_by, modified_at = "unknown", "unknown"
-        if "docProps/core.xml" in names:
-            core = ET.fromstring(zf.read("docProps/core.xml"))
-            by_el = core.find(f"{{{CP_NS}}}lastModifiedBy")
-            mod_el = core.find(f"{{{DCTERMS_NS}}}modified")
-            if by_el is not None and by_el.text:
-                last_mod_by = by_el.text
-            if mod_el is not None and mod_el.text:
-                modified_at = mod_el.text
+def list_open_word_docs() -> int:
+    app = _get_word_app()
+    count = int(app.Documents.Count)
+    if count == 0:
+        print("[OPEN WORD] Word is running, but 0 documents are open.")
+        return 0
+    active_name = ""
+    try:
+        active_name = str(app.ActiveDocument.FullName)
+    except Exception:
+        pass
+    print(f"[OPEN WORD] {count} open document(s):")
+    for idx in range(1, count + 1):
+        doc = app.Documents.Item(idx)
+        full_name = str(doc.FullName)
+        marker = " (ACTIVE)" if full_name == active_name else ""
+        try:
+            pages = int(doc.ComputeStatistics(2))
+        except Exception:
+            pages = -1
+        tables = int(doc.Tables.Count)
+        print(
+            f"  [{idx}]{marker} {doc.Name} | pages={pages} | tables={tables} | "
+            f"saved={bool(doc.Saved)} | track_changes={bool(doc.TrackRevisions)} | {full_name}"
+        )
+    return 0
 
-        doc_root = ET.fromstring(doc_xml)
-        ins_count = len(doc_root.findall(f".//{w_tag('ins')}"))
-        del_count = len(doc_root.findall(f".//{w_tag('del')}"))
-        comments_count = 0
-        if "word/comments.xml" in names:
-            c_root = ET.fromstring(zf.read("word/comments.xml"))
-            comments_count = len(c_root.findall(f".//{w_tag('comment')}"))
 
-        doc_str = doc_xml.decode("utf-8", errors="ignore")
-        csl_count = len(re.findall(r"CSL_CITATION", doc_str))
-        mendeley_cite_count = len(re.findall(r"MENDELEY_CITATION", doc_str))
+def extract_from_open_word(doc_query: str | None) -> tuple[str, str, dict[str, bytes], dict]:
+    app = _get_word_app()
+    count = int(app.Documents.Count)
+    if count == 0:
+        print("[ERROR] Word is running, but no documents are open.", file=sys.stderr)
+        sys.exit(2)
 
-        low_dpi_warnings: list[str] = []
-        rels_map: dict[str, str] = {}
-        if "word/_rels/document.xml.rels" in names:
-            rels_root = ET.fromstring(zf.read("word/_rels/document.xml.rels"))
-            for rel in rels_root.findall(f"{{{REL_NS}}}Relationship"):
-                rid = rel.attrib.get("Id", "")
-                target = rel.attrib.get("Target", "")
-                if rid and target:
-                    rels_map[rid] = f"word/{target.lstrip('/')}" if not target.startswith("word/") else target
+    target_doc = None
+    if doc_query:
+        q = doc_query.lower()
+        for idx in range(1, count + 1):
+            cand = app.Documents.Item(idx)
+            if q in str(cand.Name).lower() or q in str(cand.FullName).lower():
+                target_doc = cand
+                break
+        if target_doc is None:
+            print(f"[ERROR] No open Word document matching '{doc_query}'. Run --list-open-word.", file=sys.stderr)
+            sys.exit(2)
+    else:
+        target_doc = app.ActiveDocument
 
-        for inline in doc_root.findall(f".//{{{WP_NS}}}inline") + doc_root.findall(f".//{{{WP_NS}}}anchor"):
-            extent = inline.find(f"{{{WP_NS}}}extent")
-            blip = inline.find(f".//{{{A_NS}}}blip")
-            if extent is None or blip is None:
+    doc_name = str(target_doc.Name)
+    source_path = str(target_doc.FullName)
+    try:
+        pages = int(target_doc.ComputeStatistics(2))
+    except Exception:
+        pages = -1
+
+    com_meta = {
+        "source_path": source_path,
+        "pages": pages,
+        "tables": int(target_doc.Tables.Count),
+        "saved": bool(target_doc.Saved),
+        "track_revisions": bool(target_doc.TrackRevisions),
+        "com_revisions": int(target_doc.Revisions.Count),
+        "com_comments": int(target_doc.Comments.Count),
+    }
+
+    flat_xml = target_doc.WordOpenXML
+    pkg_root = ET.fromstring(flat_xml)
+    parts: dict[str, bytes] = {}
+    for part in pkg_root.findall(f"{{{PKG_NS}}}part"):
+        pname = (part.attrib.get(f"{{{PKG_NS}}}name") or part.attrib.get("name") or "").lstrip("/")
+        if not pname:
+            continue
+        xml_data = part.find(f"{{{PKG_NS}}}xmlData")
+        if xml_data is not None and len(xml_data) > 0:
+            parts[pname] = ET.tostring(xml_data[0], encoding="utf-8")
+            continue
+        bin_data = part.find(f"{{{PKG_NS}}}binaryData")
+        if bin_data is not None and bin_data.text:
+            parts[pname] = base64.b64decode("".join(bin_data.text.split()))
+
+    return doc_name, source_path, parts, com_meta
+
+
+def analyze_ooxml_parts(parts: dict[str, bytes], extra_meta: dict | None = None) -> tuple[str, dict]:
+    names = set(parts.keys())
+    sections: list[str] = []
+
+    headers = sorted(n for n in names if re.fullmatch(r"word/header\d*\.xml", n))
+    footers = sorted(n for n in names if re.fullmatch(r"word/footer\d*\.xml", n))
+
+    for h in headers:
+        h_lines = extract_xml_blocks(parts[h])
+        if h_lines:
+            sections.append(f"--- [{h}] ---")
+            sections.extend(h_lines)
+
+    doc_xml = parts["word/document.xml"]
+    sections.append("--- [word/document.xml] ---")
+    sections.extend(extract_xml_blocks(doc_xml))
+
+    for ftr in footers:
+        f_lines = extract_xml_blocks(parts[ftr])
+        if f_lines:
+            sections.append(f"--- [{ftr}] ---")
+            sections.extend(f_lines)
+
+    last_mod_by, modified_at = "unknown", "unknown"
+    if "docProps/core.xml" in names:
+        core = ET.fromstring(parts["docProps/core.xml"])
+        by_el = core.find(f"{{{CP_NS}}}lastModifiedBy")
+        mod_el = core.find(f"{{{DCTERMS_NS}}}modified")
+        if by_el is not None and by_el.text:
+            last_mod_by = by_el.text
+        if mod_el is not None and mod_el.text:
+            modified_at = mod_el.text
+
+    doc_root = ET.fromstring(doc_xml)
+    ins_count = len(doc_root.findall(f".//{w_tag('ins')}"))
+    del_count = len(doc_root.findall(f".//{w_tag('del')}"))
+    comments_count = 0
+    if "word/comments.xml" in names:
+        c_root = ET.fromstring(parts["word/comments.xml"])
+        comments_count = len(c_root.findall(f".//{w_tag('comment')}"))
+
+    doc_str = doc_xml.decode("utf-8", errors="ignore")
+    csl_count = len(re.findall(r"CSL_CITATION", doc_str))
+    mendeley_cite_count = len(re.findall(r"MENDELEY_CITATION", doc_str))
+
+    low_dpi_warnings: list[str] = []
+    rels_map: dict[str, str] = {}
+    if "word/_rels/document.xml.rels" in names:
+        rels_root = ET.fromstring(parts["word/_rels/document.xml.rels"])
+        for rel in rels_root.findall(f"{{{REL_NS}}}Relationship"):
+            rid = rel.attrib.get("Id", "")
+            target = rel.attrib.get("Target", "").lstrip("/")
+            if rid and target:
+                rels_map[rid] = target if target.startswith("word/") else f"word/{target}"
+
+    for inline in doc_root.findall(f".//{{{WP_NS}}}inline") + doc_root.findall(f".//{{{WP_NS}}}anchor"):
+        extent = inline.find(f"{{{WP_NS}}}extent")
+        blip = inline.find(f".//{{{A_NS}}}blip")
+        if extent is None or blip is None:
+            continue
+        cx = int(extent.attrib.get("cx", "0"))
+        rid = blip.attrib.get(f"{{{R_NS}}}embed", "")
+        media_path = rels_map.get(rid, "")
+        if cx > 0 and media_path in names:
+            width_in = cx / 914400.0
+            if width_in < 0.8:
                 continue
-            cx = int(extent.attrib.get("cx", "0"))
-            rid = blip.attrib.get(f"{{{R_NS}}}embed", "")
-            media_path = rels_map.get(rid, "")
-            if cx > 0 and media_path in names:
-                width_in = cx / 914400.0
-                if width_in < 0.8:
-                    continue
-                try:
-                    with Image.open(io.BytesIO(zf.read(media_path))) as img:
-                        eff_dpi = img.width / width_in
-                        if eff_dpi < 295.0:
-                            low_dpi_warnings.append(f"{Path(media_path).name}: {eff_dpi:.0f} DPI (<300)")
-                except Exception:
-                    pass
+            try:
+                with Image.open(io.BytesIO(parts[media_path])) as img:
+                    eff_dpi = img.width / width_in
+                    if eff_dpi < 295.0:
+                        low_dpi_warnings.append(f"{Path(media_path).name}: {eff_dpi:.0f} DPI (<300)")
+            except Exception:
+                pass
 
-        snapshot_text = "\n".join(sections).rstrip() + "\n"
-        info = {
-            "last_modified_by": last_mod_by,
-            "modified_at": modified_at,
-            "open_ins": ins_count,
-            "open_del": del_count,
-            "comments": comments_count,
-            "csl_citation_count": csl_count,
-            "mendeley_cite_count": mendeley_cite_count,
-            "low_dpi": low_dpi_warnings,
-        }
-        return snapshot_text, info
+    snapshot_text = "\n".join(sections).rstrip() + "\n"
+    info = {
+        "last_modified_by": last_mod_by,
+        "modified_at": modified_at,
+        "open_ins": ins_count,
+        "open_del": del_count,
+        "comments": comments_count,
+        "csl_citation_count": csl_count,
+        "mendeley_cite_count": mendeley_cite_count,
+        "low_dpi": low_dpi_warnings,
+        "pengesahan_has_image": detect_pengesahan_image(doc_root),
+    }
+    if extra_meta:
+        info.update(extra_meta)
+    return snapshot_text, info
 
 
 def audit_text(text: str, stem: str, params: dict, info: dict | None) -> tuple[list[str], list[str]]:
@@ -241,6 +389,8 @@ def audit_text(text: str, stem: str, params: dict, info: dict | None) -> tuple[l
     if info is not None:
         if info["open_ins"] or info["open_del"]:
             warnings.append(f"{stem}: Unaccepted tracked changes (ins={info['open_ins']}, del={info['open_del']})")
+        if info.get("pengesahan_has_image"):
+            warnings.append(f"{stem}: Embedded image detected in Lembar Pengesahan (possible signature in working doc)")
         for dpi_msg in info["low_dpi"]:
             warnings.append(f"{stem}: Low image resolution {dpi_msg}")
 
@@ -269,15 +419,42 @@ def check_pending_locks(params: dict) -> list[str]:
     return warnings
 
 
+def print_open_word_xray(doc_name: str, canonical_stem: str, info: dict) -> None:
+    print("[OPEN WORD X-RAY]")
+    print(f"  Document       : {doc_name} (canonical: {canonical_stem})")
+    print(f"  Source         : {info.get('source_path', 'unknown')}")
+    print(
+        f"  Layout         : pages={info.get('pages', '?')} | tables={info.get('tables', '?')} | "
+        f"saved={info.get('saved', '?')} | track_changes_on={info.get('track_revisions', '?')}"
+    )
+    print(f"  Metadata       : lastModifiedBy={info['last_modified_by']} | modified={info['modified_at']}")
+    print(
+        f"  Citations XML  : CSL_CITATION={info['csl_citation_count']} | "
+        f"MENDELEY_CITATION={info['mendeley_cite_count']}"
+    )
+    print(
+        f"  Open Redlines  : ins={info['open_ins']} | del={info['open_del']} | "
+        f"comments={info['comments']} | pengesahan_img={info['pengesahan_has_image']} | "
+        f"low_dpi={len(info['low_dpi'])}"
+    )
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Capstone K06 OOXML Gate & Drift Checker")
+    parser = argparse.ArgumentParser(description="Capstone K06 OOXML Gate & Live WordOpenXML X-Ray")
     parser.add_argument("--preflight", action="store_true", help="Beat 1 Drift Gate without modifying snapshots")
-    parser.add_argument("--baseline", action="store_true", help="Force-update snapshots from current OneDrive .docx")
+    parser.add_argument("--baseline", action="store_true", help="Force-update snapshots from target .docx")
     parser.add_argument("--strict", action="store_true", help="Promote warnings to fatal blockers (exit 1)")
     parser.add_argument("--ci-snapshots-only", action="store_true", help="Headless CI audit on committed snapshots/")
     parser.add_argument("--bundle-for-audit", action="store_true", help="Generate single .md bundle for Lane 3 web audit")
+    parser.add_argument("--list-open-word", action="store_true", help="List all documents currently open in Desktop Word")
+    parser.add_argument("--from-open-word", action="store_true", help="Read live WordOpenXML directly from open Desktop Word")
+    parser.add_argument("--doc", type=str, default=None, help="Document name/URL substring for --from-open-word")
+    parser.add_argument("--as", dest="as_stem", type=str, default=None, help="Canonical snapshot stem (e.g. 01_T1_Identifikasi)")
     parser.add_argument("--onedrive-dir", type=str, default=None, help="Override CAPSTONE_ONEDRIVE_DIR")
     args = parser.parse_args()
+
+    if args.list_open_word:
+        return list_open_word_docs()
 
     repo_root = Path(__file__).resolve().parent.parent
     load_dotenv(repo_root)
@@ -311,6 +488,60 @@ def main() -> int:
             b, w = audit_text(snap.read_text(encoding="utf-8"), snap.stem, params, None)
             all_blockers.extend(b)
             all_warnings.extend(w)
+
+    elif args.from_open_word:
+        doc_name, source_path, parts, com_meta = extract_from_open_word(args.doc)
+        canonical_stem = args.as_stem or Path(doc_name).stem
+        manifest_key = f"{canonical_stem}.docx"
+        snap_text, info = analyze_ooxml_parts(parts, com_meta)
+        print_open_word_xray(doc_name, canonical_stem, info)
+
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+        snap_file = snapshots_dir / f"{canonical_stem}.txt"
+        text_digest = sha256_text(snap_text)
+
+        if args.preflight:
+            prev_entry = manifest.get(manifest_key, {})
+            prev_digest = prev_entry.get("snapshot_sha256")
+            if prev_digest != text_digest:
+                print(f"\n[DRIFT DETECTED] {manifest_key} | lastModifiedBy={info['last_modified_by']}")
+                if snap_file.exists():
+                    diff = list(
+                        difflib.unified_diff(
+                            snap_file.read_text(encoding="utf-8").splitlines(),
+                            snap_text.splitlines(),
+                            fromfile=f"snapshots/{snap_file.name}",
+                            tofile=doc_name,
+                            lineterm="",
+                            n=2,
+                        )
+                    )
+                    for line in diff[:40]:
+                        print(f"  {line}")
+                    if len(diff) > 40:
+                        print(f"  ... ({len(diff) - 40} more diff lines)")
+                else:
+                    print("  (No prior snapshot; run --from-open-word --baseline to initialize.)")
+                return 1
+            print("\n[PREFLIGHT CLEAN] Open Word document text matches snapshots/manifest.json.")
+            return 0
+
+        b, w = audit_text(snap_text, canonical_stem, params, info)
+        all_blockers.extend(b)
+        all_warnings.extend(w)
+
+        if args.baseline or not all_blockers:
+            snap_file.write_text(snap_text, encoding="utf-8", newline="\n")
+            manifest[manifest_key] = {
+                "snapshot_sha256": text_digest,
+                "original_name": doc_name,
+                "source_path": source_path,
+                "last_modified_by": info["last_modified_by"],
+                "modified_at": info["modified_at"],
+            }
+            manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+            print(f"[SNAPSHOT SAVED] {snap_file}")
+
     else:
         onedrive_dir = resolve_onedrive_dir(repo_root, args.onedrive_dir)
         docx_files = sorted(
@@ -325,8 +556,9 @@ def main() -> int:
         new_manifest: dict[str, dict] = {}
 
         for docx in docx_files:
-            snap_text, info = extract_docx_snapshot(docx)
+            snap_text, info = analyze_ooxml_parts(load_parts_from_zip(docx))
             digest = sha256_file(docx)
+            text_digest = sha256_text(snap_text)
             snap_file = snapshots_dir / f"{docx.stem}.txt"
 
             if args.preflight:
@@ -359,6 +591,7 @@ def main() -> int:
             all_warnings.extend(w)
             new_manifest[docx.name] = {
                 "sha256": digest,
+                "snapshot_sha256": text_digest,
                 "last_modified_by": info["last_modified_by"],
                 "modified_at": info["modified_at"],
             }
