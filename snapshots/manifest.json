@@ -25,5 +25,38 @@
         "image9.jpeg: 254 DPI (<300)"
       ]
     }
+  },
+  "02_T2_Kebutuhan_DRO.docx": {
+    "snapshot_sha256": "734cd31d7e5c39498680ef0d0ca3ad29d324b5a735ed3576cfa4d21bce66185f",
+    "original_name": "Kelompok 06_Nahlayla Punta_Tugas 2.docx",
+    "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 2.docx",
+    "last_modified_by": "Muhammad Alvito",
+    "modified_at": "2026-12-03T09:01:00Z",
+    "xray": {
+      "pages": 21,
+      "tables": 10,
+      "csl_citation_count": 3,
+      "mendeley_cite_count": 0,
+      "open_ins": 0,
+      "open_del": 0,
+      "comments": 0,
+      "pengesahan_has_image": true,
+      "low_dpi": [
+        "image1.png: 220 DPI (<300)",
+        "image8.jpeg: 278 DPI (<300)",
+        "image9.jpeg: 220 DPI (<300)",
+        "image10.jpeg: 220 DPI (<300)",
+        "image11.jpeg: 220 DPI (<300)",
+        "image12.jpeg: 220 DPI (<300)",
+        "image13.jpeg: 220 DPI (<300)",
+        "image14.png: 150 DPI (<300)",
+        "image15.jpeg: 220 DPI (<300)",
+        "image16.jpeg: 220 DPI (<300)",
+        "image17.jpeg: 220 DPI (<300)",
+        "image18.jpeg: 220 DPI (<300)",
+        "image2.jpeg: 220 DPI (<300)",
+        "image3.jpeg: 220 DPI (<300)"
+      ]
+    }
   }
 }

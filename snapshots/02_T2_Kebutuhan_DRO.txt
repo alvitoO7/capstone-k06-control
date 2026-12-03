@@ -1,0 +1,169 @@
+--- [word/document.xml] ---
+PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS
+Disusun oleh:
+Adib Farhan ‘Arifin | I0423009
+Muhammad Alvito Zaidan Ismail | I0423088
+Nahlayla Punta | I0423102
+PROGRAM STUDI TEKNIK MESIN
+FAKULTAS TEKNIK
+UNIVERSITAS SEBELAS MARET
+SURAKARTA
+2026
+LEMBAR PENGESAHAN
+Tugas 2 Capstone Design 1 dengan judul “PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS” ini telah diperiksa, disetujui, dan disahkan sebagai salah satu syarat untuk memenuhi mata kuliah pada Program Studi Teknik Mesin, Fakultas Teknik, Universitas Sebelas Maret.  Proyek ini disusun oleh mahasiswa dengan nama yang tercantum di bawah ini dan telah melalui proses bimbingan serta evaluasi oleh dosen pembimbing. Oleh karena itu, laporan ini dinyatakan layak untuk diajukan dan dipertanggungjawabkan.
+Surakarta, 10 April 2026
+Disusun oleh :
+Anggota 1 Adib Farhan ‘Arifin NIM I0423009 | Anggota 2 Muhammad Alvito Zaidan Ismail NIM I0423088 | Ketua Kelompok Nahlayla Punta NIM I0423102
+Disetujui Oleh :
+Dosen Pembimbing
+Dr. Ir. Rendy Adhi Rachmanto S.T., M.T.
+NIP 197101192000121006
+DAFTAR ISI
+LEMBAR PENGESAHAN	ii
+DAFTAR ISI	iii
+DAFTAR TABEL	iv
+DAFTAR GAMBAR	v
+A.	ANALISIS KEBUTUHAN PENGGUNA	1
+B.	HOUSE OF QUALITY	5
+C.	DESIGN REQUIREMENTS AND OBJECTIVES	7
+D.	PRIORITAS DESAIN DAN SPESIFIKASI TEKNIS	8
+DAFTAR PUSTAKA	11
+LAMPIRAN	12
+DAFTAR TABEL
+Tabel 1 Hasil Wawancara	2
+Tabel 2 Kebutuhan Pengguna	3
+Tabel 3 Matriks Perbandingan Alat Pengupas Kacang Mete	4
+Tabel 4 Design Requirements and Objectives	7
+Tabel 5 Prioritas Persyaratan Desain	9
+Tabel 6 Spesifikasi Teknis	9
+DAFTAR GAMBAR
+Gambar 1 House of Quality	6
+ANALISIS KEBUTUHAN PENGGUNA
+Pada proses pengolahan kacang mete, terdapat tahapan pengupasan oleh para pelaku usaha yang masih dilakukan dengan cara manual atau menggunakan alat sederhana. Metode pengupasan manual dinilai tidak efisien karena membutuhkan usaha fisik yang besar, proses yang lambat, serta menimbulkan bahaya kesehatan bagi pekerja akibat sifat korosif dari cairan cangkang mete (CNSL) yang dapat merusak kulit manusia [1], [2], [3]. Selain itu, saat proses pengupasan juga terdapat kacang mete yang rusak atau pecah. Hal tersebut akan menyebabkan kualitas dan nilai jual produk menurun. Paparan getah mete dapat menyebabkan iritasi kulit bahkan bisa terasa seperti terbakar sehingga meningkatkan risiko kesehatan kerja. Keluhan fisik ketika melakukan pengupasan dalam waktu yang cukup lama seperti nyeri pada tangan dan punggung juga akan meningkatkan risiko kesehatan kerja.
+Alat pengupas mete sederhana pada umumnya digunakan oleh pelaku usaha kecil dengan keterbatasan ruang dan fasilitas. Selain itu, variasi ukuran kacang mete dan belum adanya sistem penyortiran yang optimal turut mempengaruhi efektivitas proses pengupasan. Di sisi lain, ketersediaan listrik yang tidak selalu stabil di beberapa lokasi juga menjadi pertimbangan dalam penggunaan alat berbasis mesin.
+Pengguna utama dari alat pengupas kacang mete adalah para pelaku usaha pengolahan mete, khususnya pekerja atau operator yang secara langsung melakukan proses pengupasan setiap harinya. Pengguna ini umumnya berasal dari skala industri rumahan hingga usaha kecil menengah (UMKM) yang mengandalkan proses produksi secara manual atau semi mekanis.
+Selain pengguna utama, pihak lain yang berkepentingan terhadap penggunaan alat ini yaitu konsumen yang mengharapkan kualitas biji mete utuh, serta distributor atau pengepul yang membutuhkan produk dengan standar tertentu. Tidak kalah penting, pihak perancang atau pengembang alat juga memiliki kepentingan dalam memastikan alat yang dibuat sesuai dengan kebutuhan pengguna, mudah digunakan, serta mampu meningkatkan efisiensi dan produktivitas proses pengolahan kacang mete.
+Berdasarkan kegiatan observasi dan wawancara yang dilakukan pada hari Sabtu, 4 April 2026 di Desa Kudi, Batuwarno, Wonogiri, Jawa Tengah diperoleh informasi terkait proses pengupasan kacang mete, kendala yang dihadapi, serta kondisi penggunaan alat di lapangan sebagai berikut.
+Tabel 1 Hasil Wawancara
+No. | Aspek | Pertanyaan | Jawaban
+1. | Proses produksi | Alat yang digunakan | Manual tradisional dan manual press.
+ |  | Kapasitas produksi | Dapat mengupas 6-8 kg mete dalam waktu 4 jam.
+ |  | Kualitas hasil | Sekitar 30% pecah/rusak.
+ |  | Sistem penyortiran (grading) | Belum ada karena ukuran mete sebelum dikupas relatif sama.
+2. | Keselamatan dan Kesehatan Kerja | Efek getah | Paparan getah mete (CNSL) menyebabkan iritasi kulit dan rasa panas seperti terbakar.
+ |  | Pencegahan | Menggunakan sarung tangan atau bubuk kapur.
+ |  | Posisi kerja | Duduk.
+ |  | Keluhan fisik | Nyeri pada tangan dan punggung akibat gerakan berulang dan posisi duduk dalam waktu lama.
+3. | Kebutuhan Sistem | Preferensi alat | berharap dapat beralih ke mesin yang lebih efisien dibandingkan alat manual untuk meningkatkan produktivitas.
+ |  | Luas area kerja | Area yang digunakan untuk pengupasan tidak terlalu luas.
+ |  | Kebutuhan grading | Belum terlalu membutuhkan karena ukuran mete sebelum dikupas relatif sama.
+ |  | Kebutuhan Pemisahan | Menginginkan agar cangkang dan kacang langsung terpisah sempurna saat proses pengupasan selesai.  Terkadang cangkang hanya terpisah sebagian dan bagian lainnya masih menempel pada kacang mete.
+4. | Operasional | Perawatan alat yang sudah ada | Alat yang digunakan saat ini tidak memerlukan perawatan rutin, sehingga mereka juga mengharapkan alat baru yang memiliki kemudahan perawatan.
+ |  | Ketersediaan listrik | Kondisi ketersediaan listrik di lokasi pengolahan kurang memadai atau tidak stabil, sehingga alat yang dirancang harus hemat energi dan andal.
+ |  | Pemanfaatan limbah | Saat ini limbah cangkang mete tidak dimanfaatkan dan hanya dibuang begitu saja.
+5. | Harapan | Fitur dan inovasi | Pengguna membutuhkan inovasi berupa alat yang lebih cepat, memiliki sistem pemisahan otomatis antara cangkang dan kacang mete, serta fitur pelindung keselamatan untuk menghilangkan kekhawatiran risiko tangan terjepit.
+Hal ini menunjukkan bahwa proses pengupasan masih belum efisien dan berpotensi menurunkan kualitas produk serta kenyamanan kerja. Alat yang digunakan juga berpotensi menyebabkan kerusakan pada kacang mete (pecah) sehingga menurunkan kualitas dan nilai jual. Dari sisi ergonomi, aktivitas pengupasan yang dilakukan secara berulang dalam waktu lama juga menimbulkan ketidaknyamanan bagi pengguna. Hal tersebut menunjukkan bahwa masih perlu inovasi agar proses pengupasan berjalan lebih efektif, efisien, dan aman bagi pengguna.
+Dari hasil observasi dan wawancara tersebut, dapat disimpulkan beberapa kebutuhan pengguna terkait alat pengupas kacang mete. Kebutuhan ini kemudian dirangkum dalam bentuk tabel berikut.
+Tabel 2 Kebutuhan Pengguna
+No. | Pernyataan | Kebutuhan | Aspek
+1. | Banyak kacang pecah | Kualitas hasil kupasan tinggi | Hasil produk
+2. | Kacang masih menyatu dengan sebagian cangkang |  | 
+3. | Kekhawatiran risiko tangan terjepit | Keselamatan dan kesehatan pengguna serta kenyamanan posisi kerja | Pengguna
+4. | Risiko kesehatan kerja akibat getah kacang mete (CNSL) |  | 
+5. | Keluhan nyeri punggung |  | 
+6. | Pemeliharaan alat | Kemudahan perawatan | Alat
+7. | Efisiensi waktu pengupasan | Kapasitas dan kecepatan produksi tinggi | 
+8. | Area terbatas | Desain kompak/ringkas | 
+9. | Ketersediaan sumber listrik yang terbatas | Alat yang hemat energi | 
+Berdasarkan hasil observasi lapangan pada kelompok tani kacang mete, terdapat tiga jenis alat pengupas yang saat ini digunakan dalam proses produksi. Ketiga alat tersebut memiliki mekanisme kerja yang berbeda, mulai dari manual hingga semi-otomatis.
+Untuk menentukan parameter rancangan alat yang baru, dilakukan analisis perbandingan (komparasi) terhadap ketiga alat tersebut. Fokus perbandingan dititikberatkan pada mekanisme kerja, efisiensi pengupasan, serta identifikasi kekurangan yang akan menjadi batasan masalah pada rancangan mesin baru. Detail komparasi dapat dilihat pada tabel berikut.
+Tabel 3 Matriks Perbandingan Alat Pengupas Kacang Mete
+No. | Alat | Mekanisme | Kelebihan | Kekurangan
+1. | Pengupas mete tradisional | Bekerja murni menggunakan tenaga manusia dengan prinsip tuas (pengungkit) sederhana. Pisau ditekan secara perlahan membelah cangkang. | Persentase biji kacang mete (kernel) utuh sangat tinggi. Gaya potong dan kedalaman pisau dapat dikontrol langsung oleh feeling operator. | Waktu siklus pengupasan sangat lambat. Tangan operator memegang mete secara langsung sehingga terpapar getah mete (CNSL).
+2. | Pengupas mete manual press | Menggunakan gaya tekan mekanis. Tenaga manusia disalurkan melalui tuas tarik atau engkol untuk menekan pisau ke arah cangkang mete. | Beban kerja fisik (gaya tekan) yang dikeluarkan operator relatif lebih ringan dibandingkan menggunakan kacip tradisional. | Risiko iritasi kulit parah akibat paparan zat korosif dari getah CNSL secara terus-menerus.
+3. | Pengupas mete semi-otomatis | Tenaga putar dari motor listrik diubah menjadi gerak translasi naik-turun pada mekanisme pisau pembelah. | Kecepatan penekanan stabil dan meminimalisir kelelahan tenaga manusia. Potensi kapasitas produksi lebih tinggi. | Jarak langkah pisau kurang fleksible, sehingga kurang dapat menyesuaikan ukuran mete. Hal ini menyebabkan kacang pecah hampir 30%.
+Dari Tabel 3 di atas, dapat ditarik kesimpulan bahwa belum ada alat yang sepenuhnya optimal. Alat 1 unggul di kualitas namun sangat tidak efisien dan tidak aman dari getah. Alat 2 lebih ringan dioperasikan namun merusak produk hingga 30%. Alat 3 menang di sumber tenaga penggerak, namun memiliki desain sistem feeding yang sangat berbahaya bagi operator. Oleh karena itu, rancangan alat pemecah mete yang baru dituntut untuk mampu menyatukan keunggulan dari ketiga sistem tersebut sekaligus mengeliminasi cacat mekanis dan risiko keselamatannya.
+Berdasarkan hasil analisis kebutuhan tersebut, dapat disimpulkan bahwa pengguna membutuhkan alat dengan desain yang ergonomis guna mengantisipasi keluhan nyeri punggung akibat posisi kerja yang kurang ideal. Dari sisi keselamatan, diharapkan alat ini memiliki fitur pelindung untuk meminimalisir risiko tangan terjepit serta kontak langsung dengan getah mete. Untuk aspek kemudahan penggunaan, desain alat diharapkan mampu mengintegrasikan sistem pemisahan langsung antara cangkang dan biji. Kapasitas hasil biji utuh sangat dipengaruhi oleh proses pra-pengolahan, di mana penguapan (steaming) pada suhu 100 °C selama 30 hingga 60 menit terbukti efektif meningkatkan kerapuhan cangkang sehingga memudahkan pelepasan inti kacang secara utuh selama pengupasan [4]. Terakhir, kondisi operasi alat akan disesuaikan dengan realitas lapangan memastikan sistem penggeraknya tetap andal meskipun ketersediaan listrik di lokasi kurang memadai.
+HOUSE OF QUALITY
+Penyusunan House of Quality (HoQ) merupakan tahapan krusial dalam metode Quality Function Deployment (QFD) yang berfungsi sebagai jembatan sistematis antara "apa yang dibutuhkan pengguna" (Voice of Customer) dengan "bagaimana kebutuhan tersebut diterjemahkan menjadi parameter teknik" (Functional Requirements). Berdasarkan data observasi dan wawancara di Desa Kudi, pelaku usaha mete menghadapi tantangan nyata berupa rendahnya produktivitas manual, persentase kacang pecah yang mencapai 30%, serta risiko kesehatan akibat paparan getah mete (CNSL).
+Melalui matriks HoQ, aspirasi pengguna tersebut dikonversi menjadi karakteristik teknik yang terukur, seperti Mekanisme Kupas, Kecepatan Produksi, dan Safety System, untuk memastikan bahwa proses perancangan tidak didasarkan pada ide subjektif, melainkan pada kebutuhan riil di lapangan. Selain itu, matriks ini mengintegrasikan bobot kepentingan serta analisis perbandingan (benchmarking) terhadap alat eksisting seperti kacip tradisional dan alat manual press guna menentukan prioritas pengembangan dan posisi desain yang diusulkan dalam mencapai target spesifikasi yang lebih unggul. Analisis HoQ ini selanjutnya menjadi dasar utama dalam perumusan Design Requirements and Objectives (DRO) yang bersifat kuantitatif dan terukur.
+Gambar 1 House of Quality
+Berdasarkan data pada matriks House of Quality (HoQ), perbandingan antara keempat alat pengupas mete menunjukkan perbedaan mekanisme dari manual hingga otomatis dengan kelebihan dan kekurangan masing-masing. Kacip tradisional bekerja dengan prinsip tuas manual yang memberikan keunggulan pada keutuhan biji mete karena kontrol penuh operator, namun prosesnya sangat lambat dan berisiko tinggi menyebabkan iritasi kulit parah akibat paparan langsung cairan getah mete (CNSL). Sebagai pengembangan, alat manual press hadir untuk meringankan beban fisik operator melalui gaya tekan mekanis, tetapi alat ini memiliki kelemahan pada langkah pisau yang kaku sehingga menyebabkan persentase kacang pecah tetap tinggi mencapai 30% serta berisiko menimbulkan gangguan otot rangka akibat gerakan repetitif. Hasil analisis ergonomi menunjukkan bahwa pekerja pengupasan mete sering terpapar risiko kesehatan kerja yang tinggi akibat lingkungan kerja yang buruk dan postur kerja yang canggung (awkward posture), di mana beban kerja pengupasan secara manual diklasifikasikan dalam kategori moderat hingga berat berdasarkan denyut jantung rata-rata pekerja yang mencapai 112 bpm [5].
+Sementara itu, alat semi-otomatis eksisting telah memanfaatkan tenaga motor listrik untuk mencapai kapasitas produksi yang lebih tinggi dan stabil, namun sistem pengumpanannya (feeding) dinilai sangat berbahaya karena tangan operator harus berada sangat dekat dengan pisau yang bergerak otomatis. Untuk menjawab tantangan tersebut, alat yang dirancang dalam proyek ini mengintegrasikan sistem pengupasan berbasis mekanisme press yang dimodifikasi untuk mengoptimalkan kapasitas produksi, dilengkapi dengan modifikasi desain hopper yang berfungsi ganda, yaitu sebagai jalur pengarah kacang mete sekaligus sebagai safety guard yang membatasi kontak langsung operator dengan area pengupasan.
+Modifikasi hopper ini dirancang untuk meminimalkan paparan cairan CNSL (Cashew Nut Shell Liquid) yang bersifat korosif terhadap kulit operator selama proses pengupasan berlangsung. Dengan demikian, rancangan alat baru ini ditargetkan mampu menyatukan keunggulan kualitas kupasan tinggi dari metode manual dengan kemudahan dan konsistensi gaya tekan dari mekanisme press, sekaligus mengeliminasi risiko kecelakaan kerja dan paparan zat korosif yang ada pada ketiga alat sebelumnya.
+Analisis roof matrix pada House of Quality (HoQ) dalam perancangan Mesin Pengupas Kacang Mete mengidentifikasi interaksi krusial antar persyaratan fungsional. Hasil pemetaan menunjukkan adanya korelasi positif (+) yang dominan pada parameter Mekanisme Kupas, di mana penyempurnaannya menjadi kunci utama yang saling mendukung dengan seluruh parameter teknis lainnya. Keterkaitan positif juga terlihat pada penggunaan material tahan CNSL dan desain ergonomis yang secara langsung mendukung peningkatan kapasitas produksi serta sistem keselamatan. Meski demikian, perancangan ini harus mengakomodasi sejumlah trade-off atau korelasi negatif (-). Peningkatan kecepatan produksi seringkali berbanding terbalik dengan efektivitas keselamatan, sementara penambahan perlindungan keamanan dan penggunaan material khusus penahan CNSL cenderung membatasi fleksibilitas rancangan ergonomis mesin.
+Lebih lanjut, upaya mengakomodasi desain yang lebih ergonomis juga berisiko menurunkan efisiensi daya akibat potensi penambahan komponen atau fitur pembantu. Di luar interaksi tersebut, terdapat beberapa parameter yang bersifat independen atau netral, di mana parameter Efisiensi Daya tidak memiliki keterikatan langsung terhadap kecepatan dan kapasitas produksi, sistem keselamatan, maupun pemilihan material tahan CNSL. Identifikasi komprehensif terhadap korelasi ini menjadi landasan penting untuk menentukan kompromi (trade-off) rancangan agar performa mesin dapat dioptimalkan secara holistik.
+DESIGN REQUIREMENTS AND OBJECTIVES
+Berdasarkan analisis terhadap matriks House of Quality (HoQ) yang telah dilakukan, dapat diperoleh persyaratan dan tujuan desain atau Design Requirements and Objectives (DRO). Berikut kami jabarkan klasifikasi dari DRO pada tabel 4 berikut
+Tabel 4 Design Requirements and Objectives
+Aspek | Design Requirements and Objectives | Demand (D) Wish (W)
+Fungsionalitas | Persentase biji kacang mete yang utuh setelah dikupas minimal mencapai ≥70% | D
+ | Terdapat sistem saluran masuk (hopper) yang dapat mengurangi kontak tangan operator dengan getah mete saat meletakkan pada area pisau. | W
+Operasi | Kapasitas produksi pengupasan minimal mencapai ≥8 kg/4jam | D
+ | Alat dapat bekerja pada kondisi listrik yang terbatas. | D
+Rangka /Struktur | Dimensi keseluruhan alat (Panjang x Lebar x Tinggi) kurang lebih 80 cm x 60 cm x 100 cm agar muat di area kerja yang terbatas. | D
+ | Rangka utama mampu menahan getaran dari putaran motor tanpa mengalami pergeseran posisi alat saat dioperasikan. | D
+Keselamatan | Terdapat sistem pelindung (safety guard) untuk meminimalisir kontak tangan dengan getah mete. | D
+ | Desain sistem umpan (feeding) memastikan jarak antara tangan operator dengan pisau yang bergerak minimal 15 cm. | D
+Produksi / Manufaktur | Komponen pisau pembelah terbuat dari material baja tahan karat (Stainless Steel) untuk mencegah korosi akibat getah mete (CNSL) yang tajam. | D
+Instalasi | Massa total alat tidak melebihi 60 kg, agar masih bisa diangkat atau digeser oleh dua orang dewasa. | D
+Pemeliharaan | Sebagian besar komponen mudah dijangkau dan dibongkar pasang serta menggunakan suku cadang standar pabrik yang banyak dijual di pasaran. | W
+ | Alat mudah dibersihkan dari getah mete untuk memudahkan pemeliharaan. | W
+Ergonomi | Ketinggian titik masuk bahan (feeding) berada pada jarak 65 cm - 100 cm dari lantai, menyesuaikan postur kerja operator yang melakukan pengupasan. | D
+PRIORITAS DESAIN DAN SPESIFIKASI TEKNIS
+Setelah diperoleh VoC, HoQ, dan DRO, maka langkah selanjutnya yaitu menentukan prioritas persyaratan desain dan target spesifikasi. Berikut adalah prioritas desain dan spesifikasi teknis untuk alat pengupas mete.
+Prioritas Persyaratan Desain
+Penentuan prioritas ini didasarkan pada Technical Importance Score dalam matriks HoQ serta klasifikasi Demand (D) dalam Design Requirements and Objectives (DRO)
+Tabel 5 Prioritas Persyaratan Desain
+No. | Persyaratan Desain | Skor | Alasan Teknis dan Kebutuhan Pengguna
+1. | Kualitas dan mekanisme pengupasan | 5 | Merupakan parameter teknis kritis dengan skor tertinggi (63) di HoQ untuk menurunkan angka kerusakan biji yang saat ini mencapai 30%.
+2. | Kapasitas dan kecepatan produksi | 5 | Menempati peringkat pertama (Rank 1) di HoQ untuk mengatasi masalah efisiensi produksi manual yang sangat lambat (6-8 kg/4 jam).
+3. | Keselamatan kerja dan safety system | 4 | Menjawab kekhawatiran utama pengguna terkait risiko tangan terjepit dan paparan getah mete (CNSL) yang bersifat korosif.
+4. | Desain ergonomis | 3 | Memiliki bobot penting untuk mengatasi keluhan nyeri punggung operator akibat posisi kerja duduk yang terlalu lama.
+5. | Efisiensi daya dan energi | 3 | Krusial karena kondisi listrik di lokasi (Desa Kudi) kurang memadai, sehingga alat harus tetap andal tanpa daya atau pada daya yang rendah.
+6. | Dimensi dan kemudahan instalasi | 2 | Menyesuaikan dengan area kerja UMKM yang terbatas.
+Penjelasan skor yang digunakan dalam penilaian adalah sebagai berikut.
+Skor 1: Sangat Rendah
+Skor 2: Rendah
+Skor 3: Cukup
+Skor 4: Tinggi
+Skor 5: Sangat Tinggi
+Skala penilaian ini diterapkan pada beberapa parameter penting dalam proses perancangan alat pengupas mete, di antaranya:
+Customer Importance Rating: Digunakan untuk menentukan seberapa penting suatu kebutuhan bagi pengguna (petani/pelaku usaha mete).
+Competitive Evaluation: Digunakan untuk membandingkan performa alat yang akan dirancang dengan produk eksisting.
+Target Spesifikasi Teknis Utama
+Target ini merupakan parameter kuantitatif yang menjadi acuan utama (DRO) untuk tahap pengembangan konsep dan validasi prototipe.
+Tabel 6 Spesifikasi Teknis
+No. | Aspek Teknis | Spesifikasi Target
+1. | Kualitas Hasil | Persentase biji kacang mete utuh minimal ≥70%.
+2. | Kapasitas Produksi | Output minimal mencapai ≥8 kg dalam waktu 4 jam.
+3. | Kebutuhan Energi | Alat dapat beroperasi baik tanpa atau dengan sedikit daya listrik.
+4. | Dimensi Alat | Memiliki dimensi kurang lebih 80×60×100 cm agar sesuai dengan area kerja UMKM yang terbatas.
+5. | Keamanan Kerja | Dilengkapi penutup pelindung (safety guard).
+6. | Ketahanan Material | Area kontak menggunakan Stainless Steel karena sifat CNSL yang sangat korosif dan toksik bagi kulit dan logam biasa.
+7. | Ergonomi | Ketinggian kerja disesuaikan dengan kenyamanan pengguna (sekitar 65-100 cm).
+8. | Perawatan | Mudah dibersihkan dan tidak memerlukan pelumas khusus.
+DAFTAR PUSTAKA
+[1]	J. B. Matitu, W. L. Infante, M. A. Capitulo, M. Galang, E. J. Quiambao, and N. T. Florencodia, “Design and Fabrication of Cashew Nut De-Shelling Machine,” Int. J. Res. Sci. Innov., vol. XII, no. II, pp. 1010–1024, 2025, doi: 10.51244/ijrsi.2025.12020080.
+[2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Clean. Waste Syst., vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
+[3]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discov. Appl. Sci., vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
+[4]	M. T. Diallo, M. Madoumier, J. Bassama, L. Ollier, A. Chapuis, and A. Collignan, “Individual and combined impacts of water immersion, steaming at 100 °C and hot air drying on the cashew nut shelling process,” J. Food Sci. Technol., 2025, doi: 10.1007/s13197-025-06344-6.
+[5]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” Int. J. Environ. Clim. Chang., vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
+[6]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Front. Sustain. Food Syst., vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
+LAMPIRAN
+Wawancara
+Link Kuesioner Kebutuhan Pengguna Mesin
+https://docs.google.com/forms/d/e/1FAIpQLSdRsHmo_pTNk20VmphUc957T6-zG1CbK8zIe2BgKQgakEuSBA/viewform
+Link Hasil Kuisioner
+https://docs.google.com/spreadsheets/d/1lUSnAKUT3kbkffkbKiFryf5JkNSLguCj1gGNhYHVjxU/edit?usp=sharing
+Daftar Pertanyaan yang ditanyakan langsung
+Aspek | Pertanyaan
+Proses Produksi | 1. Alat yang digunakan seperti apa? Manual atau menggunakan mesin 2.	Dengan alat tersebut dalam sehari bisa mengupas berapa kilogram mete? 3.	Saat mengupas apakah terdapat beberapa kacang mete yang hancur? 4.	Sebelum dikupas, apakah disortir terlebih dahulu ukuran kacangnya? Atau ukurannya relatif sama? Jika iya bagaimana caranya?
+Keselamatan dan Kesehatan Kerja | 1.	Apa yang dirasakan ketika terkena getahnya? Cara pencegahannya bagaimana? 2.	Keluhan fisik apa (seperti nyeri punggung atau tangan) yang paling sering dirasakan saat melakukan pekerjaan pengupasan secara berulang dalam waktu lama? Lebih nyaman berdiri atau duduk?
+Kebutuhan Sistem | 1.	Menurut bapak, lebih suka menggunakan alat manual atau yang menggunakan mesin seperti motor Listrik? 2.	Apakah tempat yang digunakan untuk pengupasan kacang mete cukup luas? 3.	Apakah perlu system penyortiran ukuran kacang mete yang belum dikupas? Atau apakah perlu sistem penyortiran kacang dengan cangkangnya setelah dikupas?
+Operasional dan Lingkungan | 1.	Di mana Bapak/Ibu biasanya membuang limbah cangkang mete, dan apakah ada keinginan untuk mengolah limbah tersebut lebih lanjut? 2.	Bagaimana ketersediaan dan kestabilan daya listrik di lokasi pengolahan mete Bapak/Ibu?
+Harapan | 1.	Sebenarnya fitur atau inovasi apa yang bapak butuhkan pada alat pengupas mete yang digunakan sekarang? 2.	Apakah alat tersebut memerlukan perawatan rutin?
+Observasi
+Uji Similaritas
+--- [word/footer3.xml] ---
+2
