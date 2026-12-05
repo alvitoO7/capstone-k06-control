@@ -58,15 +58,15 @@ Perancangan ini didasarkan pada beberapa asumsi, seperti penggunaan kacang mete 
 STUDI KELAYAKAN AWAL
 Kelayakan Teknis
 Tantangan utama dalam perancangan alat pengupas mete adalah menghasilkan mekanisme yang mampu memecahkan kulit keras tanpa merusak inti, mengingat cangkang mete bersifat keras serta mengandung cashew nut shell liquid (CNSL) yang dapat menyebabkan iritasi sehingga diperlukan desain yang aman bagi operator [2]. Selain itu, variasi ukuran biji mete menuntut adanya mekanisme yang mampu menyesuaikan gaya tekan dan kedalaman penekanan, sehingga risiko kerusakan inti dapat diminimalkan. Teknologi pengupasan berbasis gaya tekan (press) dinilai lebih sesuai karena gaya dan kedalaman penekanan dapat dikendalikan secara lebih presisi dibandingkan mekanisme benturan (impak), sehingga berpotensi meningkatkan efisiensi kerja [6].
-Material yang digunakan harus memiliki kekuatan mekanik tinggi dan ketahanan terhadap beban kerja, seperti baja karbon untuk rangka dan baja yang dikeraskan untuk mata kacip, dengan proses manufaktur sederhana seperti pengelasan dan pembubutan agar dapat diproduksi di bengkel lokal. Tingkat kompleksitas alat tergolong sederhana hingga menengah karena mengintegrasikan mekanisme penekan, pemandu bahan, dan sistem pengeluaran hasil, namun tetap termasuk teknologi tepat guna yang mudah dioperasikan, dirawat, serta mampu meningkatkan produktivitas tanpa biaya tinggi [3].
+Material yang digunakan harus memiliki kekuatan mekanik tinggi dan ketahanan terhadap beban kerja, seperti baja struktural untuk rangka dan baja tahan karat AISI 304L untuk mata pisau pembelah, dengan proses manufaktur sederhana seperti pengelasan dan pembubutan agar dapat diproduksi di bengkel lokal. Tingkat kompleksitas alat tergolong sederhana hingga menengah karena mengintegrasikan mekanisme penekan, pemandu bahan, dan sistem pengeluaran hasil, namun tetap termasuk teknologi tepat guna yang mudah dioperasikan, dirawat, serta mampu meningkatkan produktivitas tanpa biaya tinggi [3].
 Kelayakan Ekonomi
-Estimasi biaya pengembangan prototipe alat pengupas kacang mete meliputi pengadaan material, komponen standar, dan biaya manufaktur. Material utama berupa baja struktural untuk rangka, pelat baja tahan karat untuk komponen pisau dan pemandu bahan (v-guide), serta baja tahan aus untuk mata pisau, sedangkan komponen standar meliputi motor penggerak, pulley, V-belt, dan bearing. Proses manufaktur dilakukan melalui pemotongan, pengelasan, dan perakitan di bengkel lokal sehingga mendukung konsep teknologi tepat guna yang ekonomis dan mudah direplikasi oleh masyarakat.
+Estimasi biaya pengembangan prototipe alat pengupas kacang mete meliputi pengadaan material, komponen standar, dan biaya manufaktur. Material utama berupa baja struktural untuk rangka, pelat baja tahan karat untuk komponen pisau dan pemandu bahan (v-guide), serta baja tahan karat AISI 304L untuk mata pisau, sedangkan komponen standar meliputi mekanisme penggerak, transmisi rantai-sproket, poros, dan bearing. Proses manufaktur dilakukan melalui pemotongan, pengelasan, dan perakitan di bengkel lokal sehingga mendukung konsep teknologi tepat guna yang ekonomis dan mudah direplikasi oleh masyarakat.
 Tabel 2 Rencana Anggaran Biaya
 No | Komponen | Estimasi Biaya
 1. | Material rangka (baja hollow & pelat) | Rp 1.300.000
-2. | Mata kacip (baja keras) | Rp 300.000
-3. | Motor listrik (0.5–1 HP) | Rp 1.500.000
-4. | Sistem transmisi (pulley, V-belt, poros) | Rp 700.000
+2. | Unit pisau pembelah (Stainless AISI 304L) | Rp 300.000
+3. | Sistem penggerak (mekanis pedal / motor ≤450 VA) | Rp 1.500.000
+4. | Sistem transmisi (rantai, sproket, poros) | Rp 700.000
 5. | Bearing (bantalan) | Rp 400.000
 6. | Pisau dan pemandu bahan (v-guide) | Rp 500.000
 7. | Feeding & output | Rp 500.000
@@ -91,16 +91,16 @@ Berdasarkan hasil analisis, proses pengupasan kacang mete secara manual masih me
 Dari hasil studi kelayakan, perancangan alat pengupas kacang mete dengan sistem press dinilai layak untuk dikembangkan. Hal ini didukung oleh ketersediaan teknologi dan komponen, kemudahan operasional, serta potensi peningkatan produktivitas dan kualitas hasil. Oleh karena itu, proyek ini layak untuk dilanjutkan ke tahap perancangan berikutnya.
 Pengembangan selanjutnya disarankan untuk fokus pada perancangan mekanisme utama, analisis teknis (gaya, torsi, dan daya), serta pengujian prototipe guna memastikan kinerja alat sesuai dengan target efisiensi dan kualitas hasil.
 DAFTAR PUSTAKA
-[1]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” Int. J. Environ. Clim. Chang., vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
-[2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Clean. Waste Syst., vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
-[3]	S. Pathaveerat, P. Pruengam, and N. Lekrungroenggid, “The potential of cashew nut shell waste in charcoal briquettes after producing cashew nut shell liquid through cold extraction,” Results Eng., vol. 23, 2024, doi: 10.1016/j.rineng.2024.102579.
+[1]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” International Journal of Environment and Climate Change, vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
+[2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Cleaner Waste Systems, vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
+[3]	S. Pathaveerat, P. Pruengam, and N. Lekrungroenggid, “The potential of cashew nut shell waste in charcoal briquettes after producing cashew nut shell liquid through cold extraction,” Results in Engineering, vol. 23, 2024, doi: 10.1016/j.rineng.2024.102579.
 [4]	A. V. Eze, I. Macharia, and L. Ngare, “Economic viability of value-added cashew products processed in Southeast zone, Nigeria,” Heliyon, vol. 9, no. 1, 2023, doi: 10.1016/j.heliyon.2022.e12791.
-[5]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Front. Sustain. Food Syst., vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
-[6]	A. Bukuromo, “Investigating the Sensitivity of Terrestrial Laser Scanning Model to Control Coordinates in Deformation Monitoring,” Int. J. Res. Sci. Innov., vol. XII, no. II, pp. 1029–1047, 2025, doi: 10.51244/ijrsi.2025.12020082.
-[7]	R. K. Jain and S. Kumar, “Development of a Cashew Nut Sheller,” J. Food Eng., vol. 32, no. 3, pp. 339–345, 1997, doi: 10.1016/S0260-8774(97)00020-4.
-[8]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discov. Appl. Sci., vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
+[5]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Frontiers in Sustainable Food Systems, vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
+[6]	A. Bukuromo, “Investigating the Sensitivity of Terrestrial Laser Scanning Model to Control Coordinates in Deformation Monitoring,” International Journal of Research and Scientific Innovation, vol. XII, no. II, pp. 1029–1047, 2025, doi: 10.51244/ijrsi.2025.12020082.
+[7]	R. K. Jain and S. Kumar, “Development of a Cashew Nut Sheller,” Journal of Food Engineering, vol. 32, no. 3, pp. 339–345, 1997, doi: 10.1016/S0260-8774(97)00020-4.
+[8]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discover Applied Sciences, vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
 [9]	M. R. Jorge et al., “Ecotoxicological Evaluation of Products Obtained from Technical Cashew Nutshell Liquid (tCNSL) Proposed as Larvicide to Control Aedes aegypti (Diptera: Culicidae),” Ecologies, vol. 3, no. 2, pp. 161–174, 2022, doi: 10.3390/ecologies3020013.
-[10]	S. K. Kyei, K. Nkrumah, B. T. S. Donkor, E. S. Agorku, and O. Akaranta, “Cashew nutshell liquid derivatives as a sustainable route to alkyd-free surface coatings,” Sci. Rep., vol. 16, no. 1, pp. 1–14, 2026, doi: 10.1038/s41598-026-35993-6.
+[10]	S. K. Kyei, K. Nkrumah, B. T. S. Donkor, E. S. Agorku, and O. Akaranta, “Cashew nutshell liquid derivatives as a sustainable route to alkyd-free surface coatings,” Scientific Reports, vol. 16, no. 1, pp. 1–14, 2026, doi: 10.1038/s41598-026-35993-6.
 LAMPIRAN
 --- [word/footer1.xml] ---
 2

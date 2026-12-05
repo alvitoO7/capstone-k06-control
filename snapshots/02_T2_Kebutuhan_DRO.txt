@@ -81,7 +81,7 @@ Tabel 3 Matriks Perbandingan Alat Pengupas Kacang Mete
 No. | Alat | Mekanisme | Kelebihan | Kekurangan
 1. | Pengupas mete tradisional | Bekerja murni menggunakan tenaga manusia dengan prinsip tuas (pengungkit) sederhana. Pisau ditekan secara perlahan membelah cangkang. | Persentase biji kacang mete (kernel) utuh sangat tinggi. Gaya potong dan kedalaman pisau dapat dikontrol langsung oleh feeling operator. | Waktu siklus pengupasan sangat lambat. Tangan operator memegang mete secara langsung sehingga terpapar getah mete (CNSL).
 2. | Pengupas mete manual press | Menggunakan gaya tekan mekanis. Tenaga manusia disalurkan melalui tuas tarik atau engkol untuk menekan pisau ke arah cangkang mete. | Beban kerja fisik (gaya tekan) yang dikeluarkan operator relatif lebih ringan dibandingkan menggunakan kacip tradisional. | Risiko iritasi kulit parah akibat paparan zat korosif dari getah CNSL secara terus-menerus.
-3. | Pengupas mete semi-otomatis | Tenaga putar dari motor listrik diubah menjadi gerak translasi naik-turun pada mekanisme pisau pembelah. | Kecepatan penekanan stabil dan meminimalisir kelelahan tenaga manusia. Potensi kapasitas produksi lebih tinggi. | Jarak langkah pisau kurang fleksible, sehingga kurang dapat menyesuaikan ukuran mete. Hal ini menyebabkan kacang pecah hampir 30%.
+3. | Pengupas mete semi-otomatis | Tenaga putar dari motor listrik diubah menjadi gerak translasi naik-turun pada mekanisme pisau pembelah. | Kecepatan penekanan stabil dan meminimalisir kelelahan tenaga manusia. Potensi kapasitas produksi lebih tinggi. | Jarak langkah pisau kurang fleksibel, sehingga kurang dapat menyesuaikan ukuran mete. Hal ini menyebabkan kacang pecah hampir 30%.
 Dari Tabel 3 di atas, dapat ditarik kesimpulan bahwa belum ada alat yang sepenuhnya optimal. Alat 1 unggul di kualitas namun sangat tidak efisien dan tidak aman dari getah. Alat 2 lebih ringan dioperasikan namun merusak produk hingga 30%. Alat 3 menang di sumber tenaga penggerak, namun memiliki desain sistem feeding yang sangat berbahaya bagi operator. Oleh karena itu, rancangan alat pemecah mete yang baru dituntut untuk mampu menyatukan keunggulan dari ketiga sistem tersebut sekaligus mengeliminasi cacat mekanis dan risiko keselamatannya.
 Berdasarkan hasil analisis kebutuhan tersebut, dapat disimpulkan bahwa pengguna membutuhkan alat dengan desain yang ergonomis guna mengantisipasi keluhan nyeri punggung akibat posisi kerja yang kurang ideal. Dari sisi keselamatan, diharapkan alat ini memiliki fitur pelindung untuk meminimalisir risiko tangan terjepit serta kontak langsung dengan getah mete. Untuk aspek kemudahan penggunaan, desain alat diharapkan mampu mengintegrasikan sistem pemisahan langsung antara cangkang dan biji. Kapasitas hasil biji utuh sangat dipengaruhi oleh proses pra-pengolahan, di mana penguapan (steaming) pada suhu 100 °C selama 30 hingga 60 menit terbukti efektif meningkatkan kerapuhan cangkang sehingga memudahkan pelepasan inti kacang secara utuh selama pengupasan [4]. Terakhir, kondisi operasi alat akan disesuaikan dengan realitas lapangan memastikan sistem penggeraknya tetap andal meskipun ketersediaan listrik di lokasi kurang memadai.
 HOUSE OF QUALITY
@@ -100,12 +100,12 @@ Aspek | Design Requirements and Objectives | Demand (D) Wish (W)
 Fungsionalitas | Persentase biji kacang mete yang utuh setelah dikupas minimal mencapai ≥70% | D
  | Terdapat sistem saluran masuk (hopper) yang dapat mengurangi kontak tangan operator dengan getah mete saat meletakkan pada area pisau. | W
 Operasi | Kapasitas produksi pengupasan minimal mencapai ≥8 kg/4jam | D
- | Alat dapat bekerja pada kondisi listrik yang terbatas. | D
+ | Alat dapat bekerja tanpa listrik atau pada kondisi daya listrik terbatas (maksimal ≤450 VA). | D
 Rangka /Struktur | Dimensi keseluruhan alat (Panjang x Lebar x Tinggi) kurang lebih 80 cm x 60 cm x 100 cm agar muat di area kerja yang terbatas. | D
- | Rangka utama mampu menahan getaran dari putaran motor tanpa mengalami pergeseran posisi alat saat dioperasikan. | D
+ | Rangka utama mampu menahan beban dinamis dan getaran mekanisme penggerak tanpa mengalami pergeseran atau guling saat dioperasikan. | D
 Keselamatan | Terdapat sistem pelindung (safety guard) untuk meminimalisir kontak tangan dengan getah mete. | D
  | Desain sistem umpan (feeding) memastikan jarak antara tangan operator dengan pisau yang bergerak minimal 15 cm. | D
-Produksi / Manufaktur | Komponen pisau pembelah terbuat dari material baja tahan karat (Stainless Steel) untuk mencegah korosi akibat getah mete (CNSL) yang tajam. | D
+Produksi / Manufaktur | Komponen area kontak dan pisau pembelah terbuat dari material baja tahan karat (Stainless Steel AISI 304L) untuk mencegah korosi akibat getah mete (CNSL) yang tajam. | D
 Instalasi | Massa total alat tidak melebihi 60 kg, agar masih bisa diangkat atau digeser oleh dua orang dewasa. | D
 Pemeliharaan | Sebagian besar komponen mudah dijangkau dan dibongkar pasang serta menggunakan suku cadang standar pabrik yang banyak dijual di pasaran. | W
  | Alat mudah dibersihkan dari getah mete untuk memudahkan pemeliharaan. | W
@@ -137,19 +137,18 @@ Tabel 6 Spesifikasi Teknis
 No. | Aspek Teknis | Spesifikasi Target
 1. | Kualitas Hasil | Persentase biji kacang mete utuh minimal ≥70%.
 2. | Kapasitas Produksi | Output minimal mencapai ≥8 kg dalam waktu 4 jam.
-3. | Kebutuhan Energi | Alat dapat beroperasi baik tanpa atau dengan sedikit daya listrik.
+3. | Kebutuhan Energi | Alat dapat beroperasi baik tanpa daya listrik maupun pada daya rendah (≤450 VA).
 4. | Dimensi Alat | Memiliki dimensi kurang lebih 80×60×100 cm agar sesuai dengan area kerja UMKM yang terbatas.
 5. | Keamanan Kerja | Dilengkapi penutup pelindung (safety guard).
-6. | Ketahanan Material | Area kontak menggunakan Stainless Steel karena sifat CNSL yang sangat korosif dan toksik bagi kulit dan logam biasa.
+6. | Ketahanan Material | Area kontak menggunakan Stainless Steel AISI 304L karena sifat CNSL yang sangat korosif dan toksik bagi kulit dan logam biasa.
 7. | Ergonomi | Ketinggian kerja disesuaikan dengan kenyamanan pengguna (sekitar 65-100 cm).
 8. | Perawatan | Mudah dibersihkan dan tidak memerlukan pelumas khusus.
 DAFTAR PUSTAKA
-[1]	J. B. Matitu, W. L. Infante, M. A. Capitulo, M. Galang, E. J. Quiambao, and N. T. Florencodia, “Design and Fabrication of Cashew Nut De-Shelling Machine,” Int. J. Res. Sci. Innov., vol. XII, no. II, pp. 1010–1024, 2025, doi: 10.51244/ijrsi.2025.12020080.
-[2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Clean. Waste Syst., vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
-[3]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discov. Appl. Sci., vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
-[4]	M. T. Diallo, M. Madoumier, J. Bassama, L. Ollier, A. Chapuis, and A. Collignan, “Individual and combined impacts of water immersion, steaming at 100 °C and hot air drying on the cashew nut shelling process,” J. Food Sci. Technol., 2025, doi: 10.1007/s13197-025-06344-6.
-[5]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” Int. J. Environ. Clim. Chang., vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
-[6]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Front. Sustain. Food Syst., vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
+[1]	J. B. Matitu, W. L. Infante, M. A. Capitulo, M. Galang, E. J. Quiambao, and N. T. Florencodia, “Design and Fabrication of Cashew Nut De-Shelling Machine,” International Journal of Research and Scientific Innovation, vol. XII, no. II, pp. 1010–1024, 2025, doi: 10.51244/ijrsi.2025.12020080.
+[2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Cleaner Waste Systems, vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
+[3]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discover Applied Sciences, vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
+[4]	M. T. Diallo, M. Madoumier, J. Bassama, L. Ollier, A. Chapuis, and A. Collignan, “Individual and combined impacts of water immersion, steaming at 100 °C and hot air drying on the cashew nut shelling process,” Journal of Food Science and Technology, 2025, doi: 10.1007/s13197-025-06344-6.
+[5]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” International Journal of Environment and Climate Change, vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
 LAMPIRAN
 Wawancara
 Link Kuesioner Kebutuhan Pengguna Mesin

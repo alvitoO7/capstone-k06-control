@@ -1,44 +1,44 @@
 {
   "01_T1_Identifikasi.docx": {
-    "snapshot_sha256": "1953ea0aaad03338e24aa58713773b68ab4fb784f7a04ca0554dc0da8e1ee371",
+    "snapshot_sha256": "15f16da79bb92b2e183e725ede47530e67e00c0ea0ad0a6e135eec5b486cc41e",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 1.docx",
     "source_path": "https://d.docs.live.net/A43DC5D6839CEC18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 1.docx",
     "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-03T06:24:00Z",
+    "modified_at": "2026-12-05T06:35:00Z",
     "xray": {
-      "pages": 14,
+      "pages": 16,
       "tables": 4,
-      "csl_citation_count": 22,
-      "mendeley_cite_count": 0,
-      "open_ins": 0,
-      "open_del": 1,
+      "csl_citation_count": 0,
+      "mendeley_cite_count": 22,
+      "open_ins": 5,
+      "open_del": 6,
       "comments": 0,
       "pengesahan_has_image": true,
       "low_dpi": [
-        "image1.png: 219 DPI (<300)",
-        "image2.png: 219 DPI (<300)",
-        "image3.png: 219 DPI (<300)",
+        "image1.png: 220 DPI (<300)",
         "image5.png: 164 DPI (<300)",
-        "image6.png: 220 DPI (<300)",
-        "image7.png: 220 DPI (<300)",
+        "image6.png: 219 DPI (<300)",
+        "image7.png: 219 DPI (<300)",
         "image8.png: 220 DPI (<300)",
-        "image9.jpeg: 254 DPI (<300)"
+        "image9.jpeg: 254 DPI (<300)",
+        "image2.jpeg: 220 DPI (<300)",
+        "image3.jpeg: 220 DPI (<300)"
       ]
     }
   },
   "02_T2_Kebutuhan_DRO.docx": {
-    "snapshot_sha256": "734cd31d7e5c39498680ef0d0ca3ad29d324b5a735ed3576cfa4d21bce66185f",
+    "snapshot_sha256": "5b65d7b15d93ecf8b21bfb6d3657ae7ba275c6cd7386164db7b7e91c2025233a",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 2.docx",
-    "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 2.docx",
+    "source_path": "https://d.docs.live.net/A43DC5D6839CEC18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 2.docx",
     "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-03T09:01:00Z",
+    "modified_at": "2026-12-05T06:24:00Z",
     "xray": {
       "pages": 21,
       "tables": 10,
-      "csl_citation_count": 3,
-      "mendeley_cite_count": 0,
-      "open_ins": 0,
-      "open_del": 0,
+      "csl_citation_count": 0,
+      "mendeley_cite_count": 3,
+      "open_ins": 6,
+      "open_del": 6,
       "comments": 0,
       "pengesahan_has_image": true,
       "low_dpi": [
@@ -60,18 +60,18 @@
     }
   },
   "03_T3_Literatur.docx": {
-    "snapshot_sha256": "eada2c3baab19943cc00fa550219877da36c24177640543ac35b4199645f76a8",
+    "snapshot_sha256": "ef773607f6c3d70543806e332255f65d8cfed9c39e024e03815dd9a70ba9cdf7",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 3.docx",
     "source_path": "https://d.docs.live.net/A43DC5D6839CEC18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 3.docx",
     "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-05T04:53:00Z",
+    "modified_at": "2026-12-05T06:01:00Z",
     "xray": {
-      "pages": 44,
+      "pages": 46,
       "tables": 5,
       "csl_citation_count": 0,
       "mendeley_cite_count": 69,
-      "open_ins": 0,
-      "open_del": 0,
+      "open_ins": 18,
+      "open_del": 18,
       "comments": 0,
       "pengesahan_has_image": true,
       "low_dpi": [
@@ -89,18 +89,18 @@
     }
   },
   "04_T4_Perencanaan.docx": {
-    "snapshot_sha256": "076aebb87d6a269cc5678ab515ed1ac3284cd2c65dd02b6d078a5502cd743088",
+    "snapshot_sha256": "410732740b971136e29c1ac3ef47ee8074b326005c3ed95815389d87a27820e7",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 4.docx",
     "source_path": "https://d.docs.live.net/A43DC5D6839CEC18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 4.docx",
     "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-05T04:57:00Z",
+    "modified_at": "2026-12-05T06:34:00Z",
     "xray": {
-      "pages": 44,
+      "pages": 45,
       "tables": 13,
       "csl_citation_count": 0,
       "mendeley_cite_count": 5,
-      "open_ins": 0,
-      "open_del": 0,
+      "open_ins": 17,
+      "open_del": 17,
       "comments": 0,
       "pengesahan_has_image": true,
       "low_dpi": [
