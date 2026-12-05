@@ -39,6 +39,17 @@ When `Capstone_K06/` is synced locally with **"Always keep on this device"** and
 | **Run headless CI check on committed `snapshots/*.txt`** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --ci-snapshots-only` |
 | **Strict CI check (fails on `PENDING_LOCK` warnings too)** | `uv run "E:\Dev\capstone-k06-control\scripts\check_docx_gate.py" --ci-snapshots-only --strict` |
 
+### D. Deterministic Live-COM Queue Drainer (`scripts/drain_cloud_queue.py`)
+
+Replaces 40–80 repetitive `word_live_replace_text` / `word_live_format_text` MCP calls with **1 deterministic command** (uses live `Word.Application` COM with `TrackRevisions=True`, auto-resets leaked italics, and re-italicizes `"italic_terms"`).
+
+| Task | Exact Command |
+| :--- | :--- |
+| **Audit pending `DRAFT` + `APPROVED` cards offline vs. `snapshots/`** | `uv run "E:\Dev\capstone-k06-control\scripts\drain_cloud_queue.py" --check-snapshots --include-draft` |
+| **Dry-run live Word matches (no edits, no archiving)** | `uv run "E:\Dev\capstone-k06-control\scripts\drain_cloud_queue.py" --dry-run` |
+| **Drain all `APPROVED` `replace_text` cards in Desktop Word** | `uv run "E:\Dev\capstone-k06-control\scripts\drain_cloud_queue.py"` |
+| **Drain a single specific file** | `uv run "E:\Dev\capstone-k06-control\scripts\drain_cloud_queue.py" --file PATCH_T5_v3.json` |
+
 **What `check_docx_gate.py` inspects automatically:**
 * Full body text, Office Math (`<m:t>`), tables, headers, and footers (skipping `<w:del>` and raw `<w:instrText>`).
 * Live citation XML (`CSL_CITATION` vs `MENDELEY_CITATION` `<w:sdt>`) and broken Word fields (`Error! Reference source not found.`).
@@ -79,15 +90,16 @@ Configured automatically in `.mcp.json` (Claude Code) and Antigravity's global `
 
 ---
 
-## 4. AI Providers & Roles
+## 4. AI Providers & Roles (`v3.4` Middle Ground)
 
 | AI Tool | Best Role | How It Connects | Notes |
 | :--- | :--- | :--- | :--- |
-| **Claude Code** | **Lane 1 Primary** (Live Word edits + repo scripting) | Auto-loads `CLAUDE.md` → `AGENTS.md`, `.mcp.json`, `.claude/settings.json` | Included in Claude Pro/Max sub; hard-blocks unsafe Word tools. |
-| **Antigravity** | **General Manager (GM) & Lane 1 Local Operator** (Live Word edits, queue drain, UNS formatting, repo ops) | Auto-loads `AGENTS.md`, `.agents/hooks.json` WAL + global `word` MCP | Opens sessions with 5-line Live Project Brief; drains `APPROVED` JSON cards. |
-| **Claude Project / Cowork** | **Lane 3 Auditor & `.md` Planner** | Reads `_audit_bundle_*.md` + PDFs + `.xlsx` | Writes audit reports & `.md` edit specs; never rebuilds `.docx`. |
-| **Gemini Web / Gems** | **Lane 3 Auditor & Drafter** | Reads `_audit_bundle_*.md` + `.pdf` + `.xlsx` natively | 1M+ context window; great for full T1–T6 cross-checks & Indonesian prose. |
-| **NotebookLM** | **Lane 3 Grounded Q&A & Citation Check** | Reads `_audit_bundle_*.md` + `.pdf` + `.txt` | Best for Sidang prep & verifying claims against source PDFs. *(Export `.xlsx` to `.pdf`/`.csv` first.)* |
+| **Antigravity** | **Lean General Manager (GM) & Architect** | Auto-loads `AGENTS.md`, `.agents/hooks.json` WAL; reads targeted `snapshots/0X_TX.txt` | Short 3–6 turn waves (`/compact` between waves); issues 1-shot prompts to Gemini Web; audits cards via `drain_cloud_queue.py --check-snapshots`. |
+| **Gemini Web / Gems** | **1-Shot Drafting Factory** (free/1M context) | Reads `_AI_CONTEXT\` (`00`+`01`+`02`) | Executes GM-issued 1-shot prompts to draft full Indonesian prose & `PATCH_TX*.json` (with `"italic_terms"`) in 1 turn—never used for multi-turn state consultation. |
+| **NotebookLM** | **PDF & Citation Fact-Checker** | Reads `_AI_CONTEXT\` + journal PDFs + `.txt` | Best for verifying claims against source PDFs (e.g., `Matitu 2025` for T1 `[6]`) & Sidang Q&A. *(Export `.xlsx` to `.pdf`/`.csv` first.)* |
+| **`scripts/drain_cloud_queue.py`** | **Deterministic Live-COM Executor** | Normal PowerShell or Claude Code (`pywin32` ROT) | Drains 40+ `APPROVED` `replace_text` cards + `"italic_terms"` in 1 call (`~95%` token savings). |
+| **Claude Code** | **Gatekeeper & Complex Layout Operator** | Auto-loads `CLAUDE.md` → `AGENTS.md`, `.mcp.json`, `.claude/settings.json` | Runs `--preflight` → `drain_cloud_queue.py` → `--baseline` → `DASHBOARD.md` → `git push`, plus complex `word_live_*` tables/layouts. |
+| **Claude Project / Cowork** | **Optional Lane 3 Auditor** | Reads `_audit_bundle_*.md` + PDFs + `.xlsx` | Writes audit reports & `.md` edit specs; never rebuilds `.docx`. |
 | **Gemini CLI / Codex CLI** | **Optional Lane 1 CLI** | `.gemini/settings.json` / native `AGENTS.md` | Always verify `track_changes=True` manually when used. |
 
 ---
@@ -112,7 +124,8 @@ Configured automatically in `.mcp.json` (Claude Code) and Antigravity's global `
 | **`BUG-04`** | **`word_live_get_text` 3-Page Truncation & `track_changes: false` Default:** `word_live_get_text` truncates 200+ paragraph docs to the first 3 pages, and all 6 `word_live_*` write tools default to `track_changes: false`. | Read full docs via `--from-open-word` (or `word_live_get_page_text` + `word_live_modify_table(get_info)`), and explicitly pass `track_changes=True` on every `word_live_*` write call. |
 | **`BUG-05`** | **OneDrive AutoSave / Co-Authoring Race & Personal 25-Version Cap:** Rapid COM edits with AutoSave ON or active Word Web co-authors trigger *"Upload Blocked / Merge Conflict"* dialogs; Personal OneDrive (`d.docs.live.net`) caps history at 25 versions. | Confirm 0 active co-authors, toggle AutoSave OFF during MCP windows, save manually via `Ctrl+S`, and migrate masters to UNS `@student.uns.ac.id` OneDrive (500 versions). |
 | **`BUG-06`** | **Mendeley Cite `mendeley_cite` Lock (No Mixing With Legacy Desktop):** Modern **Mendeley Cite** (`<w:sdt>` `MENDELEY_CITATION`) performs a one-way XML conversion of Legacy Mendeley Desktop (`ADDIN CSL_CITATION`) fields. | Team locked `citation_config.plugin_lock: mendeley_cite` in Wave 0; migrate all 5 citation-bearing chapters (`T1`, `T2`, `T3`, `T4`, `T6`) to modern Mendeley Cite and never reopen migrated files in Legacy Mendeley Desktop. |
-| **`BUG-07`** | **Zombie `WINWORD.exe`, Protected View & Windows `cp1252` Console Crash:** Stale background `WINWORD.exe` processes hijack `GetActiveObject`, Protected View banners report `Documents.Count == 0`, and non-ASCII OneDrive paths (`ドキュメント`) crash `cp1252` stdout. | `check_docx_gate.py` scans the Windows Running Object Table (ROT), detects `ProtectedViewWindows`, and reconfigures `stdout`/`stderr` to UTF-8 (`errors="replace"`). |
+| **`BUG-07`** | **Zombie `WINWORD.exe`, Protected View & Windows `cp1252` Console Crash:** Stale background `WINWORD.exe` processes hijack `GetActiveObject`, Protected View banners report `Documents.Count == 0`, and non-ASCII OneDrive paths (`ドキュメント`) crash `cp1252` stdout. | `check_docx_gate.py` and `drain_cloud_queue.py` scan the Windows Running Object Table (ROT), detect `ProtectedViewWindows`, and reconfigure `stdout`/`stderr` to UTF-8 (`errors="replace"`). |
+| **`BUG-08`** | **Word COM `Find.Execute` First-Character Italic Inheritance & 255-Char Limit:** `Find.Execute` fails above `255` chars and copies char-0 formatting across the whole replacement—starting `find_text` on an italic word turns the entire sentence italic, while starting on upright text strips italics from foreign terms. | Keep `find_text`/`replace_text` `< 240` chars, never start `find_text` on an italicized word, include `"italic_terms": [...]` on every card, and drain via `scripts/drain_cloud_queue.py` (auto-resets span to `Italic=False` then re-italicizes `italic_terms`). |
 
 ---
 

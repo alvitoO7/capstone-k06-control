@@ -1,11 +1,13 @@
-# WEB AGENT GUIDE — CAPSTONE K06 (v3.3-JSON)
+# WEB AGENT GUIDE — CAPSTONE K06 (v3.4-JSON)
 
 This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capstone K06 Control Tower (`E:\Dev\capstone-k06-control\`) so any web or mobile AI chat (Gemini App, NotebookLM, ChatGPT, Claude Web) can work on the project without CLI, Git, or Python access.
+
+> **1-Shot Factory Mode (`v3.4`):** Web Agents act as a **1-Shot Drafting Factory & PDF Fact-Checker**—execute GM-issued 1-shot drafting prompts in a single turn (outputting complete prose or `PATCH_TX*.json` cards). Do NOT run multi-turn project-state consultation or `.docx` rebuilding in web chats.
 
 ---
 
 ## 1. Which Files to Attach (`_AI_CONTEXT/`)
-* **Standard Tasks (Drafting, Auditing, Concept/RAB Checks):** Attach `00` + `01` + `02` (+ `03` if checking KAK/Petunjuk Tugas).
+* **Standard Tasks (1-Shot Drafting / Auditing / Concept-RAB Checks):** Attach `00` + `01` + `02` (+ `03` if checking KAK/Petunjuk Tugas).
 * **Deep Formatting / Admin Rules:** Also attach `04_BUKU_PANDUAN_UNS_2025.md`.
 
 | File | Contents |
@@ -18,7 +20,7 @@ This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capston
 
 ---
 
-## 2. `v3.3-json` Cloud Queue Protocol (`E:\Kuliah\Capstone Mete\_CLOUD_QUEUE\`)
+## 2. `v3.4-json` Cloud Queue Protocol (`E:\Kuliah\Capstone Mete\_CLOUD_QUEUE\`)
 
 > **CRITICAL — BUG-01 & BUG-02 CRASH-PROOF MULTI-ACCOUNT RULES:**
 > 1. **Session Start Read:** At the start of every session, read `_AI_CONTEXT/` (`00`–`02`), `AGENT_ACTIVITY.jsonl` (if present), and all pending `*.json` / `TRACE_*.json` files in `_CLOUD_QUEUE/`.
@@ -50,7 +52,7 @@ This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capston
 ### Schema B: `PATCH_TX.json` (Surgical `.docx` Edit Cards, e.g. `PATCH_T4.json`)
 ```json
 {
-  "schema_version": "3.3-json",
+  "schema_version": "3.4-json",
   "queue_type": "docx_patch",
   "target_doc": "04_T4_Perencanaan.docx",
   "canonical_stem": "04_T4_Perencanaan",
@@ -63,6 +65,7 @@ This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capston
       "operation": "replace_text",
       "find_text": "TIMELINE DAN JADWAL PELAKSAAN",
       "replace_text": "TIMELINE DAN JADWAL PELAKSANAAN",
+      "italic_terms": [],
       "reason": "Fix blacklisted typo JADWAL PELAKSAAN.",
       "status": "DRAFT",
       "approved_by": null
@@ -70,6 +73,10 @@ This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capston
   ]
 }
 ```
+> **3 Mandatory `PATCH_TX` Card Rules (`BUG-08`):**
+> 1. Keep `find_text` and `replace_text` **strictly `< 240` characters** (Word COM `Find.Execute` 255-char limit).
+> 2. **NEVER start `find_text` on an italicized foreign word** (always anchor 1 upright Indonesian word before it) — Word copies char-0 formatting across the entire `replace_text`.
+> 3. **NEVER cross `[X]` citation brackets**, and list every foreign/English term inside `replace_text` in **`"italic_terms": [...]`** so `scripts/drain_cloud_queue.py` auto-restores italics cleanly.
 
 ### Schema C: `TRACE_YYYYMMDD_HHMM_<agent>.json` (Crash-Proof Write-As-You-Go Checkpoint)
 ```json

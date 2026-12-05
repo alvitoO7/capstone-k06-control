@@ -525,7 +525,7 @@ def sync_drive_mirror(repo_root: Path, cli_drive_dir: str | None, if_exists: boo
 
     # 1. 00_WEB_AGENT_GUIDE.md
     (drive_dir / "00_WEB_AGENT_GUIDE.md").write_text(
-        f"_Synced: {stamp} | Protocol: v3.3-json (Multi-Account Append-Only + WAL) | Citation Lock: mendeley_cite_\n\n"
+        f"_Synced: {stamp} | Protocol: v3.4-json (Lean GM + 1-Shot Web Factory + Live-COM Drain) | Citation Lock: mendeley_cite_\n\n"
         + read_opt("WEB_AGENT_GUIDE.md")
         + "\n",
         encoding="utf-8",
