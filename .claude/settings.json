@@ -30,5 +30,31 @@
       "mcp__word__word_live_accept_revisions",
       "mcp__word__word_live_reject_revisions"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|Bash|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --offline \"${CLAUDE_PROJECT_DIR}/scripts/log_agent_action.py\" --agent claude-code --event PostToolUse",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --offline \"${CLAUDE_PROJECT_DIR}/scripts/log_agent_action.py\" --agent claude-code --event SessionStart",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }

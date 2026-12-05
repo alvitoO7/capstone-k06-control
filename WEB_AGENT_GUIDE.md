@@ -20,10 +20,12 @@ This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capston
 
 ## 2. `v3.3-json` Cloud Queue Protocol (`E:\Kuliah\Capstone Mete\_CLOUD_QUEUE\`)
 
-> **CRITICAL — BUG-01 & BUG-02 MANDATORY `application/json` RULE:**
-> - **NEVER** upload `.md`, `.txt`, or Google Docs/Sheets into `_CLOUD_QUEUE\`. Google Drive auto-converts `text/plain` / `text/markdown` uploads into unreadable `.gdoc` stubs on Windows, which forces local agents to **HALT**.
-> - **ALWAYS** create/upload valid UTF-8 JSON files with explicit MIME type **`application/json`** and exact `.json` filenames (`WAVE0_DECISIONS_QUEUE.json` or `PATCH_TX.json`).
-> - New cards MUST use `"status": "DRAFT"`. Local agents execute **ONLY** cards marked `"status": "APPROVED"` by Alvito, then move drained `.json` files to `_CLOUD_QUEUE\_APPLIED\`.
+> **CRITICAL — BUG-01 & BUG-02 CRASH-PROOF MULTI-ACCOUNT RULES:**
+> 1. **Session Start Read:** At the start of every session, read `_AI_CONTEXT/` (`00`–`02`), `AGENT_ACTIVITY.jsonl` (if present), and all pending `*.json` / `TRACE_*.json` files in `_CLOUD_QUEUE/`.
+> 2. **Never Overwrite or Delete (Multi-Account Append-Only):** NEVER overwrite or delete existing `.json` files in `_CLOUD_QUEUE/`—always create a new suffixed or timestamped `.json` file (`PATCH_TX_p2.json`, `WAVE0_DECISIONS_p2.json`, `TRACE_YYYYMMDD_HHMM_<agent>.json`) with MIME type **`application/json`**.
+> 3. **Write-As-You-Go Checkpoints:** Write a `TRACE_*.json` checkpoint on the **same turn** any audit finding, decision, or draft is completed (never wait until end-of-session).
+> 4. **Zero `.gdoc` Stubs (`BUG-01`):** NEVER upload `.md`, `.txt`, or Google Docs/Sheets into `_CLOUD_QUEUE/`. Google Drive auto-converts them into unreadable `.gdoc` stubs, forcing local agents to **HALT**.
+> 5. **Approval Gate:** New decision/patch cards MUST use `"status": "DRAFT"`. Local agents execute **ONLY** `"APPROVED"` cards, keep partially drained files with `"DRAFT"` cards in `_CLOUD_QUEUE/`, and move fully drained files + compacted `TRACE_*.json` files to `_CLOUD_QUEUE\_APPLIED\`.
 
 ### Schema A: `WAVE0_DECISIONS_QUEUE.json` (Parameter & Scope Locks)
 ```json
@@ -66,6 +68,21 @@ This folder (`_AI_CONTEXT/`) is a **read-only plain-text mirror** of the Capston
       "approved_by": null
     }
   ]
+}
+```
+
+### Schema C: `TRACE_YYYYMMDD_HHMM_<agent>.json` (Crash-Proof Write-As-You-Go Checkpoint)
+```json
+{
+  "schema_version": "3.3-json",
+  "queue_type": "trace_checkpoint",
+  "timestamp": "2026-12-05T13:00:00+07:00",
+  "agent": "Gemini Web",
+  "account_hint": "acct-p2",
+  "completed": ["Audited T5 MADM Table 9 vs Section A-B prose"],
+  "decisions_or_findings": ["T5 prose favors Konsep B while MADM selects Konsep A (4.52 vs 4.08)"],
+  "files_created": ["PATCH_T5_p2.json"],
+  "next_step": "Review PATCH_T5_p2.json DRAFT cards and approve Wave 0 concept lock"
 }
 ```
 
