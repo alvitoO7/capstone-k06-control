@@ -525,7 +525,11 @@ def sync_drive_mirror(repo_root: Path, cli_drive_dir: str | None, if_exists: boo
 
     # 1. 00_WEB_AGENT_GUIDE.md
     (drive_dir / "00_WEB_AGENT_GUIDE.md").write_text(
-        read_opt("WEB_AGENT_GUIDE.md") + "\n", encoding="utf-8", newline="\n"
+        f"_Synced: {stamp} | Protocol: v3.3-json | Citation Lock: mendeley_cite_\n\n"
+        + read_opt("WEB_AGENT_GUIDE.md")
+        + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
 
     # 2. 01_PROJECT_STATE_AND_AUDIT.md
@@ -574,6 +578,13 @@ def sync_drive_mirror(repo_root: Path, cli_drive_dir: str | None, if_exists: boo
     )
 
     print(f"[OK] Synced 5 AI context files -> {drive_dir}")
+    queue_dir = drive_dir.parent / "_CLOUD_QUEUE"
+    if queue_dir.exists():
+        gdoc_stubs = sorted(p.name for p in queue_dir.glob("*.gdoc"))
+        json_items = sorted(p.name for p in queue_dir.glob("*.json"))
+        if gdoc_stubs:
+            print(f"[WARN][BUG-01] .gdoc stub(s) in {queue_dir}: {gdoc_stubs} — replace with application/json!")
+        print(f"[QUEUE] {queue_dir}: pending_json={len(json_items)} ({json_items})")
     return 0
 
 

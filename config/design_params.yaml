@@ -1,3 +1,4 @@
+workflow_version: "3.3-json"
 project_title: "PERANCANGAN ALAT PENGUPAS KACANG METE (KACIP) DENGAN SISTEM PRESS"
 legacy_forbidden_titles:
   - "SEMI-OTOMATIS DENGAN SISTEM GRADING BERPENGGERAK MOTOR"
@@ -15,11 +16,11 @@ team_members:
   - { name: "Muhammad Alvito Zaidan Ismail", nim: "I0423088", role: "Documentation Lead & Gatekeeper", github_backup: false }
 
 citation_config:
-  # Wave 0 MUST lock ONE plugin for all 3 teammates:
-  # - "csl_citation"  = Legacy Mendeley Desktop or Zotero (ADDIN CSL_CITATION)
-  # - "mendeley_cite" = Modern Mendeley Cite (<w:sdt> MENDELEY_CITATION)
-  # WARNING: Opening a CSL_CITATION doc in modern Mendeley Cite triggers a one-way XML conversion!
-  plugin_lock: PENDING_LOCK
+  # Wave 0 LOCKED to modern Mendeley Cite (<w:sdt> MENDELEY_CITATION):
+  # - Team decided to migrate all 5 citation-bearing chapters (01_T1, 02_T2, 03_T3, 04_T4, 06_T6)
+  #   from legacy ADDIN CSL_CITATION to modern Mendeley Cite in Wave 0.
+  # - WARNING: One-way XML conversion — NEVER reopen migrated docs in Legacy Mendeley Desktop!
+  plugin_lock: mendeley_cite
   citation_required_chapters: ["01_T1", "03_T3", "06_T6"]
 
 uns_format_rules_verified:
