@@ -95,12 +95,12 @@ DAFTAR PUSTAKA
 [2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Cleaner Waste Systems, vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
 [3]	S. Pathaveerat, P. Pruengam, and N. Lekrungroenggid, “The potential of cashew nut shell waste in charcoal briquettes after producing cashew nut shell liquid through cold extraction,” Results in Engineering, vol. 23, 2024, doi: 10.1016/j.rineng.2024.102579.
 [4]	A. V. Eze, I. Macharia, and L. Ngare, “Economic viability of value-added cashew products processed in Southeast zone, Nigeria,” Heliyon, vol. 9, no. 1, 2023, doi: 10.1016/j.heliyon.2022.e12791.
-[5]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Frontiers in Sustainable Food Systems, vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
-[6]	A. Bukuromo, “Investigating the Sensitivity of Terrestrial Laser Scanning Model to Control Coordinates in Deformation Monitoring,” International Journal of Research and Scientific Innovation, vol. XII, no. II, pp. 1029–1047, 2025, doi: 10.51244/ijrsi.2025.12020082.
-[7]	R. K. Jain and S. Kumar, “Development of a Cashew Nut Sheller,” Journal of Food Engineering, vol. 32, no. 3, pp. 339–345, 1997, doi: 10.1016/S0260-8774(97)00020-4.
+[5]	T. Gebiso, M. Ketema, A. Shumetie, and G. L. Feye, “Impact of farm mechanization on crop productivity and economic efficiency in central and southern Oromia, Ethiopia,” Front. Sustain. Food Syst., vol. 8, 2024, doi: 10.3389/fsufs.2024.1414912.
+[6]	J. B. Matitu, W. L. Infante, M. A. Capitulo, M. Galang, E. J. Quiambao, and N. T. Florencodia, “Design and Fabrication of Cashew Nut De-Shelling Machine,” International Journal of Research and Scientific Innovation, vol. XII, no. II, pp. 1010–1024, 2025, doi: 10.51244/ijrsi.2025.12020080.
+[7]	R. K. Jain and S. Kumar, “Development of a Cashew Nut Sheller,” J. Food Eng., vol. 32, no. 3, pp. 339–345, 1997, doi: 10.1016/S0260-8774(97)00020-4.
 [8]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discover Applied Sciences, vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
 [9]	M. R. Jorge et al., “Ecotoxicological Evaluation of Products Obtained from Technical Cashew Nutshell Liquid (tCNSL) Proposed as Larvicide to Control Aedes aegypti (Diptera: Culicidae),” Ecologies, vol. 3, no. 2, pp. 161–174, 2022, doi: 10.3390/ecologies3020013.
-[10]	S. K. Kyei, K. Nkrumah, B. T. S. Donkor, E. S. Agorku, and O. Akaranta, “Cashew nutshell liquid derivatives as a sustainable route to alkyd-free surface coatings,” Scientific Reports, vol. 16, no. 1, pp. 1–14, 2026, doi: 10.1038/s41598-026-35993-6.
+[10]	S. K. Kyei, K. Nkrumah, B. T. S. Donkor, E. S. Agorku, and O. Akaranta, “Cashew nutshell liquid derivatives as a sustainable route to alkyd-free surface coatings,” Sci. Rep., vol. 16, no. 1, pp. 1–14, 2026, doi: 10.1038/s41598-026-35993-6.
 LAMPIRAN
 --- [word/footer1.xml] ---
 2
