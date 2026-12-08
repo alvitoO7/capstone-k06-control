@@ -21,66 +21,65 @@ NIP 197101192000121006
 DAFTAR ISI
 LEMBAR PENGESAHAN	ii
 DAFTAR ISI	iii
-DAFTAR TABEL	iv
-DAFTAR GAMBAR	v
+DAFTAR TABEL	v
+DAFTAR GAMBAR	vi
 A.	ALTERNATIF KONSEP DESAIN	1
-1.	Konsep A : Mekanisme Press Tuas Pengungkit dengan Hopper	1
-2.	Konsep B : Mekanisme Press Eksentrik (Crank-Slider) Bermotor Listrik	2
-3.	Konsep C : Mekanisme Press Multi-Pisau Paralel dengan Transmisi Rantai	4
-4.	Perbedaan Mendasar Antar Konsep	6
-5.	Catatan Pengembangan Konsep	7
-B.	ANALISIS AWAL TIAP KONSEP	7
-1.	Analisis Konsep A : Press Tuas Pengungkit dengan Hopper Gravitasi	7
-2.	Analisis Konsep B : Press Eksentrik (Crank-Slider) Bermotor Listrik	9
-3.	Analisis Konsep C : Press Multi-Pisau Paralel dengan Transmisi Rantai	11
-4.	Tabel Komparatif Analisis Awal Antar Konsep	12
-5.	Implikasi Analisis Awal terhadap Tahap MADM	13
-C.	SELEKSI KONSEP MENGGUNAKAN MADM	13
-1.	Penetapan Kriteria Evaluasi	13
-2.	Penetapan Bobot Kriteria	14
-3.	Skala Penilaian	15
-4.	Matriks Keputusan Berbobot	16
-5.	Perhitungan Nilai Total Tertimbang	17
-6.	Analisis Trade-Off	18
-7.	Penetapan Konsep Terpilih	19
-LAMPIRAN	21
+1.	Konsep A : Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum	1
+2.	Konsep B : Mekanisme Press Eksentrik (Crank-Slider) Bermotor Listrik	3
+3.	Konsep C : Mekanisme Press Multi-Pisau Paralel dengan Transmisi Rantai	5
+4.	Perbedaan Mendasar Antar Konsep	7
+5.	Catatan Pengembangan Konsep	8
+B.	ANALISIS AWAL TIAP KONSEP	8
+1.	Analisis Konsep A : Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum	8
+2.	Analisis Konsep B : Press Eksentrik (Crank-Slider) Bermotor Listrik	10
+3.	Analisis Konsep C : Press Multi-Pisau Paralel dengan Transmisi Rantai	12
+4.	Tabel Komparatif Analisis Awal Antar Konsep	13
+5.	Implikasi Analisis Awal terhadap Tahap MADM	14
+C.	SELEKSI KONSEP MENGGUNAKAN MADM	14
+1.	Penetapan Kriteria Evaluasi	15
+2.	Penetapan Bobot Kriteria	15
+3.	Skala Penilaian	17
+4.	Matriks Keputusan Berbobot	17
+5.	Perhitungan Nilai Total Tertimbang	18
+6.	Analisis Trade-Off	19
+7.	Penetapan Konsep Terpilih	20
+LAMPIRAN	22
 DAFTAR TABEL
-Tabel 1 Komponen Utama dan Fungsi Konsep A	6
-Tabel 2 Komponen Utama dan Fungsi Konsep B	8
-Tabel 3 Komponen Utama dan Fungsi Konsep C	9
-Tabel 4 Perbedaan Mendasar Antar Konsep	11
-Tabel 5 Komparatif Analisis Awal Antar Konsep	17
-Tabel 6 Penetapan Kriteria Evaluasi	18
-Tabel 7 Penetapan Bobot Kriteria	19
-Tabel 8 Skala Penilaian	20
-Tabel 9 Matriks Keputusan Berbobot	20
-Tabel 10 Perhitungan Nilai Total Tertimbang	21
+Tabel 1 Komponen Utama dan Fungsi Konsep A	2
+Tabel 2 Komponen Utama dan Fungsi Konsep B	4
+Tabel 3 Komponen Utama dan Fungsi Konsep C	6
+Tabel 4 Perbedaan Mendasar Antar Konsep	7
+Tabel 5 Komparatif Analisis Awal Antar Konsep	13
+Tabel 6 Penetapan Kriteria Evaluasi	15
+Tabel 7 Penetapan Bobot Kriteria	16
+Tabel 8 Skala Penilaian	17
+Tabel 9 Matriks Keputusan Berbobot	17
+Tabel 10 Perhitungan Nilai Total Tertimbang	18
 DAFTAR GAMBAR
-Gambar 1 Sketsa Konsep A Mekanisme Press Tuas Pengungkit dengan Hopper	7
-Gambar 2 Sketsa Konsep B Mekanisme Press Eksentrik (Crank-Slider) Bermotor Listrik	8
-Gambar 3 Sketsa Konsep C Mekanisme Press Multi-Pisau Paralel dengan Transmisi Rantai (Chain Drive)	10
+Gambar 2 Sketsa Konsep B Mekanisme Press Eksentrik (Crank-Slider) Bermotor Listrik	4
+Gambar 3 Sketsa Konsep C Mekanisme Press Multi-Pisau Paralel dengan Transmisi Rantai (Chain Drive)	6
 ALTERNATIF KONSEP DESAIN
 Pengembangan alternatif konsep dilakukan berdasarkan hasil analisis pada Tugas 2 dan Tugas 3, yang mencakup Voice of Customer (VoC), House of Quality (HoQ), dan Design Requirements and Objectives (DRO). Berdasarkan kebutuhan pengguna, teknologi eksisting, dan kesenjangan yang teridentifikasi, dikembangkan tiga alternatif konsep alat pengupas kacang mete berbasis sistem press. Masing-masing konsep memiliki perbedaan pada prinsip kerja dan konfigurasi mekanis yang digunakan.
 Seluruh konsep dikembangkan dengan mengacu pada prioritas utama hasil HoQ, yaitu kualitas hasil kupasan (≥70% biji utuh), kapasitas produksi minimal 8 kg/4 jam, keselamatan operator, perlindungan terhadap paparan CNSL, serta kesesuaian dengan ketersediaan daya listrik 450 VA pada lokasi mitra.
-Konsep A : Mekanisme Press Tuas Pengungkit dengan Hopper
+Konsep A : Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum
 Prinsip Kerja
-Konsep 1 merupakan pengembangan dari alat press manual yang digunakan oleh mitra, dengan penambahan hopper untuk meningkatkan keselamatan operator. Mekanisme menggunakan tuas pengungkit yang mentransmisikan gaya tekan operator ke plat penekan yang bergerak vertikal menuju pisau statis. Kacang mete dimasukkan melalui hopper yang berfungsi sebagai saluran pengarah sekaligus pelindung zona pisau. Setelah proses pembelahan, biji dan serpihan cangkang jatuh secara gravitasi ke wadah penampung di bawah mekanisme pengupasan.
+Konsep A mengonversi kayuhan kaki operator duduk (50 rpm, 0 VA, gaya injak nominal 81,2 N, daya rata-rata 32,8 W) untuk menggerakkan transmisi rantai-sproket tiga tingkat. Transmisi ANSI 40 (17T–54T) memutar konveyor rantai ganda ANSI 50 (21T–21T, v = 87,46 mm/s) berisi 4 press plate AISI 304L bertumpu pada chain guide UHMW. Rantai ANSI 25 (21T–37T, 8,93 rpm) memutar drum feeder dua kantong secara sinkron (1 kacang/plat) dari hopper ke V-rail 90° dan pemandu pegas dalam. Kacang ditekan melewati Pisau STAY dan Pisau ADJS berpegas ganda (Stainless Steel AISI 304L food-grade), lalu jatuh secara gravitasi ke chute output.
 Sketsa Konsep A
-Gambar 1 Sketsa Konsep A Mekanisme Press Tuas Pengungkit dengan Hopper
+Gambar 1 Sketsa Konsep A Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum
 Komponen Utama dan Fungsinya
 Tabel 1 Komponen Utama dan Fungsi Konsep A
 No | Komponen | Fungsi
-1 | Tuas Pengungkit (Lever Arm) | Memperbesar dan meneruskan gaya tekan operator ke pisau.
-2 | Titik Tumpu (Fulcrum) | Menjadi pusat rotasi tuas saat pengoperasian.
-3 | Pisau Y (Y-Blade) | Membelah cangkang kacang mete dengan meminimalkan kerusakan biji.
-4 | V-Guide Berpegas | Memposisikan kacang dan menyesuaikan variasi ukurannya.
-5 | Hopper Miring (Gravity Hopper) | Menyalurkan kacang ke zona pengupasan secara gravitasi.
-6 | Pegas Pengembali (Return Spring) | Mengembalikan mekanisme ke posisi awal setelah proses pengupasan.
-7 | Plat Penekan (Press Plate) | Menahan dan menstabilkan posisi kacang saat dikupas.
-8 | Saluran Penampung Output | Mengarahkan hasil kupasan ke wadah penampung.
-9 | Rangka Baja Siku | Menopang dan menjaga kestabilan seluruh sistem alat.
+1 | Pedal dan Lengan Engkol (Crank Arm) | Mengubah kayuhan kaki operator duduk menjadi torsi putar tanpa listrik.
+2 | Transmisi Rantai-Sproket Tiga Tingkat | Mereduksi putaran pedal serta menyinkronkan laju konveyor dan drum.
+3 | Konveyor Rantai Ganda & 4 Press Plate (AISI 304L) | Membawa dan menekan kacang mete secara kontinu melewati zona pisau.
+4 | Pasangan Pisau STAY & Pisau ADJS (AISI 304L) | Membelah cangkang dari dua sisi dengan bukaan adaptif berpegas.
+5 | Rel Pemandu V-Rail 90° Berpegas (AISI 304L) | Memusatkan orientasi kacang mete dan menyesuaikan variasi ukurannya.
+6 | Hopper & Pengumpan Drum (Drum Feeder) | Menyalurkan satu kacang per plat secara sinkron (jarak aman >26 cm).
+7 | Pemandu Rantai UHMW (Chain Guide) | Menahan lendutan rantai utama agar lintasan tekan tetap stabil.
+8 | Saluran Penampung Output (Chute) | Mengarahkan biji dan cangkang hasil kupasan ke wadah penampung.
+9 | Rangka Baja Hollow (SHS 30x30x2 mm) | Menopang sistem transmisi dan menjaga stabilitas terhadap momen guling.
 Jalur Gaya dan Aliran Energi
-Pada Konsep A, energi berasal dari tenaga manusia yang diteruskan melalui mekanisme tuas untuk menggerakkan pisau dan membelah cangkang kacang mete. Pegas digunakan untuk mengembalikan pisau ke posisi awal, sedangkan perpindahan kacang ke area pemotongan memanfaatkan gaya gravitasi melalui hopper. Sistem ini tidak memerlukan sumber listrik sehingga dapat beroperasi secara mandiri.
+Pada Konsep A, energi kayuhan kaki manusia diteruskan melalui transmisi rantai tiga tingkat menuju konveyor rantai ganda untuk mendorong kacang melewati Pisau STAY dan Pisau ADJS. Pegas ganda mengembalikan bukaan Pisau ADJS setelah pembelahan, sementara pengumpanan sinkron oleh drum feeder dan pengeluaran hasil bekerja secara gravitasi. Sistem ini beroperasi tanpa listrik (0 VA) sehingga sepenuhnya mandiri di lokasi dengan pasokan listrik terbatas.
 Konsep B : Mekanisme Press Eksentrik (Crank-Slider) Bermotor Listrik
 Prinsip Kerja
 Konsep B menggunakan mekanisme engkol-peluncur yang digerakkan oleh motor listrik untuk mengubah gerakan rotasi menjadi gerakan translasi bolak-balik pada pisau pembelah. Daya motor diteruskan melalui sistem pulley-belt ke poros engkol, yang selanjutnya menggerakkan connecting rod sehingga pisau bergerak naik-turun secara periodik untuk melakukan proses pengupasan.
@@ -127,42 +126,42 @@ Pada Konsep C, energi listrik digunakan untuk menggerakkan motor yang menyalurka
 Perbedaan Mendasar Antar Konsep
 Tabel 4 di bawah ini merangkum perbedaan mendasar antar ketiga konsep ditinjau dari dimensi teknis yang paling kritis berdasarkan DRO yang telah ditetapkan.
 Tabel 4 Perbedaan Mendasar Antar Konsep
-Parameter | Konsep A (Tuas Pengungkit) | Konsep B (Crank-Slider Bermotor) | Konsep C (Multi-Pisau Paralel)
-Sumber Energi | Manual | Motor listrik ≤450 VA | Motor listrik ≤450 VA
-Mekanisme Utama | Tuas pengungkit | Crank-slider | Multi-pisau paralel
-Kapasitas Produksi | Rendah–Sedang | Sedang–Tinggi | Tinggi
+Parameter | Konsep A (Press Konveyor Pedal) | Konsep B (Crank-Slider Bermotor) | Konsep C (Multi-Pisau Paralel)
+Sumber Energi | Manual (Pedal duduk, 0 VA) | Motor listrik ≤450 VA | Motor listrik ≤450 VA
+Mekanisme Utama | Konveyor rantai pedal & drum feeder | Crank-slider | Multi-pisau paralel
+Kapasitas Produksi | Sedang (16,3 kg/4 jam) | Sedang–Tinggi | Tinggi
 Konsistensi Kupasan | Sedang | Tinggi | Sedang
-Keselamatan Operator | Baik | Baik | Sangat Baik
-Ergonomi | Sedang | Baik | Baik
-Kemudahan Manufaktur | Sangat Baik | Sedang | Rendah
-Kemudahan Perawatan | Sangat Baik | Baik | Sedang
-Kompleksitas Sistem | Rendah | Sedang | Tinggi
-Estimasi Biaya | Rendah | Sedang | Tinggi
-Tabel 4 menunjukkan bahwa setiap konsep memiliki karakteristik yang berbeda. Konsep A unggul dalam kesederhanaan sistem, kemudahan manufaktur, dan biaya yang rendah. Konsep B menawarkan keseimbangan antara kinerja, keselamatan, dan kemudahan implementasi. Sementara itu, Konsep C memiliki kapasitas produksi tertinggi, namun diikuti oleh peningkatan kompleksitas sistem, kebutuhan manufaktur yang lebih tinggi, serta biaya investasi yang lebih besar.
+Keselamatan Operator | Sangat Baik | Cukup–Baik | Baik
+Ergonomi | Baik | Baik | Baik
+Kemudahan Manufaktur | Baik | Sedang | Rendah
+Kemudahan Perawatan | Baik | Baik | Sedang
+Kompleksitas Sistem | Rendah–Sedang | Sedang | Tinggi
+Estimasi Biaya | Rendah–Sedang | Sedang | Tinggi
+Tabel 4 menunjukkan bahwa setiap konsep memiliki karakteristik yang berbeda. Konsep A unggul pada independensi daya (0 VA), keselamatan pasif, dan kapasitas kontinu 16,3 kg/4 jam. Konsep B menawarkan siklus bermotor stabil dengan ketergantungan listrik. Sementara itu, Konsep C memiliki kapasitas produksi tertinggi, namun diikuti oleh peningkatan kompleksitas sistem, kebutuhan manufaktur yang lebih tinggi, serta biaya investasi yang lebih besar.
 Catatan Pengembangan Konsep
-Ketiga konsep dikembangkan berdasarkan kebutuhan pengguna dan batasan teknis yang telah diidentifikasi. Konsep A menawarkan kesederhanaan desain dan tidak memerlukan sumber listrik, Konsep B memberikan keseimbangan terbaik antara kinerja dan kemudahan fabrikasi, sedangkan Konsep C berpotensi menghasilkan kapasitas tertinggi dengan konsekuensi kompleksitas yang lebih besar. Selanjutnya, ketiga konsep akan dievaluasi menggunakan metode seleksi konsep berdasarkan kriteria yang telah ditetapkan dalam HoQ dan DRO untuk menentukan alternatif terbaik.
+Ketiga konsep dikembangkan berdasarkan kebutuhan pengguna dan batasan teknis yang telah diidentifikasi. Konsep A menggabungkan operasi tanpa listrik (0 VA), keselamatan pasif, dan output kontinu, Konsep B menawarkan konsistensi gerak bermotor dengan fabrikasi menengah, sedangkan Konsep C berpotensi menghasilkan kapasitas tertinggi dengan konsekuensi kompleksitas yang lebih besar. Selanjutnya, ketiga konsep akan dievaluasi menggunakan metode seleksi konsep berdasarkan kriteria yang telah ditetapkan dalam HoQ dan DRO untuk menentukan alternatif terbaik.
 ANALISIS AWAL TIAP KONSEP
 Setelah alternatif konsep disusun, dilakukan analisis awal secara kualitatif untuk menilai potensi masing-masing konsep dalam memenuhi kebutuhan pengguna dan Design Requirements and Objectives (DRO). Analisis ini juga bertujuan mengidentifikasi kelebihan dan keterbatasan setiap konsep sebagai dasar yang objektif dalam proses seleksi konsep pada tahap berikutnya. Evaluasi dilakukan secara komparatif berdasarkan kesesuaian terhadap kebutuhan pengguna dan DRO, kelebihan dan kelemahan konsep, kemudahan operasi, aspek keselamatan, kemudahan manufaktur dan perawatan, serta potensi biaya dan kompleksitas sistem.
-Analisis Konsep A : Press Tuas Pengungkit dengan Hopper Gravitasi
+Analisis Konsep A : Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum
 Kesesuaian dengan Kebutuhan Pengguna dan DRO
-Konsep A dirancang untuk kondisi operasional dengan keterbatasan akses listrik, sehingga dapat beroperasi tanpa sumber daya eksternal. Penggunaan hopper membantu meningkatkan keselamatan operator dengan mengurangi kontak langsung dengan zona pisau. Pisau berbentuk Y dan mekanisme pemandu kacang dirancang untuk mendukung kualitas hasil kupasan serta ketahanan terhadap paparan CNSL, sementara dimensi rangka dapat disesuaikan untuk memenuhi kebutuhan ergonomi operator.
+Konsep A dirancang untuk kondisi operasional dengan keterbatasan akses listrik, sehingga dapat beroperasi tanpa sumber daya eksternal. Kombinasi hopper dan drum feeder menjamin jarak tangan-pisau >26 cm (melampaui DRO ≥15 cm), sementara kayuhan duduk 50 rpm menghasilkan 21,49 plat/menit atau 4,07 kg/jam (16,3 kg/4 jam). Pisau STAY/ADJS, press plate, dan V-rail 90° berbahan Stainless Steel AISI 304L tahan CNSL menjaga WKR ≥70%, sedangkan rangka hollow berdimensi ringkas dengan massa sekitar 39,7 kg (≤60 kg DRO).
 Kelebihan Utama
-Kelebihan utama Konsep A adalah kesederhanaan desain dan kemudahan fabrikasinya. Tanpa komponen penggerak listrik, alat dapat diproduksi menggunakan proses manufaktur yang relatif sederhana serta memiliki kebutuhan perawatan yang rendah. Selain itu, independensi terhadap sumber listrik meningkatkan keandalan operasional, terutama pada lokasi dengan pasokan listrik yang terbatas. Dari sisi keselamatan, jumlah komponen bergerak yang lebih sedikit turut mengurangi potensi bahaya mekanis selama pengoperasian.
+Kelebihan utama Konsep A adalah operasi kontinu tanpa listrik (0 VA) dengan kapasitas 16,3 kg/4 jam dan keselamatan pasif >26 cm. Tanpa motor maupun kendali listrik, alat tetap dapat diproduksi dengan proses bengkel lokal serta hanya memerlukan perawatan mekanis sederhana. Selain itu, independensi terhadap sumber listrik meningkatkan keandalan operasional, terutama pada lokasi dengan pasokan listrik yang terbatas. Dari sisi keselamatan, ketiadaan motor listrik menghilangkan risiko sengatan listrik serta gerak tak terkendali karena rantai berhenti seketika saat kayuhan dihentikan.
 Kelemahan dan Keterbatasan
-Keterbatasan utama Konsep A adalah kapasitas produksinya yang masih bergantung pada kinerja operator karena seluruh proses dilakukan secara manual. Pengoperasian yang berulang dalam waktu lama juga berpotensi menimbulkan kelelahan pada operator. Selain itu, potensi peningkatan kapasitas relatif terbatas karena memerlukan penambahan unit alat atau tenaga kerja.
+Keterbatasan utama Konsep A adalah kapasitasnya mengikuti konsistensi irama kayuhan operator (target 50 rpm) serta transmisi rantai memerlukan pelumasan berkala. Penyetelan tegangan rantai tiga tingkat secara rutin juga diperlukan agar sinkronisasi drum feeder dan konveyor tetap presisi. Selain itu, potensi peningkatan kapasitas relatif terbatas karena memerlukan penambahan unit alat atau tenaga kerja.
 Kemudahan Operasi
-Konsep A memiliki tingkat kemudahan operasi yang tinggi karena mekanismenya sederhana dan tidak memerlukan keterampilan teknis khusus. Operator hanya melakukan pengisian bahan, pengoperasian tuas, dan pengambilan hasil kupasan. Namun, kenyamanan penggunaan dalam jangka panjang tetap dipengaruhi oleh desain ergonomi, terutama pada dimensi dan konfigurasi mekanisme tuas yang digunakan.
+Konsep A memiliki tingkat kemudahan operasi yang tinggi karena mekanismenya sederhana dan tidak memerlukan keterampilan teknis khusus. Operator duduk mengisi hopper dan mengayuh pedal (gaya injak nominal 81,2 N, daya rata-rata 32,8 W) sementara hasil jatuh otomatis ke chute. Posisi duduk dengan rasio pedal yang ringan menjaga kenyamanan penggunaan jangka panjang tanpa beban kejut pada tangan operator.
 Potensi Keselamatan
-Konsep A memiliki potensi keselamatan yang baik karena tidak menggunakan motor maupun sistem transmisi bertenaga, sehingga risiko mekanis dan kelistrikan relatif rendah. Penggunaan hopper membantu membatasi akses operator ke zona pisau selama pengoperasian. Risiko utama berasal dari kemungkinan kontak dengan area pemotongan, yang dapat diminimalkan melalui desain hopper dan pelindung yang sesuai. Secara keseluruhan, Konsep A memiliki jumlah potensi bahaya yang lebih sedikit dibandingkan alternatif lainnya.
+Konsep A memiliki potensi keselamatan sangat baik karena tanpa motor listrik (0 VA) dan menggunakan pengumpan drum tertutup sehingga risiko kelistrikan serta jepitan tereliminasi secara pasif. Geometri hopper dan drum feeder menjaga jarak tangan-pisau >26 cm (melampaui batas DRO ≥15 cm) sekaligus mencegah kontak langsung dengan getah CNSL. Risiko utama berasal dari kemungkinan kontak dengan area pemotongan, yang dapat diminimalkan melalui desain hopper dan pelindung yang sesuai. Secara keseluruhan, Konsep A memiliki jumlah potensi bahaya yang lebih sedikit dibandingkan alternatif lainnya.
 Potensi Kemudahan Manufaktur dan Perawatan
-Konsep A memiliki tingkat kemudahan manufaktur dan perawatan yang tinggi karena menggunakan komponen dan proses fabrikasi yang relatif sederhana. Sebagian besar komponen dapat diproduksi dengan peralatan bengkel umum tanpa kebutuhan toleransi presisi yang tinggi. Dari sisi perawatan, kebutuhan pemeliharaan juga rendah dan terutama terbatas pada pemeriksaan kondisi komponen, kekencangan sambungan, serta ketajaman pisau.
+Konsep A memiliki kemudahan manufaktur dan perawatan yang baik karena memakai komponen standar pasar (rantai-sproket ANSI 40/50/25, bantalan UCP, besi hollow SHS) yang tersedia luas. Sebagian besar komponen dapat diproduksi dengan peralatan bengkel umum tanpa kebutuhan toleransi presisi yang tinggi. Perawatan rutin bersifat mekanis sederhana, meliputi pelumasan rantai, pengecekan tegangan rantai, pemeriksaan pegas Pisau ADJS, dan pembersihan area AISI 304L tanpa teknisi elektrikal.
 Potensi Biaya dan Kompleksitas Sistem
-Konsep A diperkirakan memiliki biaya fabrikasi dan kompleksitas sistem paling rendah karena menggunakan jumlah komponen yang relatif sedikit serta tidak memerlukan sistem penggerak maupun kontrol listrik. Selain itu, biaya operasional cenderung rendah karena tidak membutuhkan konsumsi energi listrik selama penggunaan. Namun, kebutuhan tenaga kerja per unit produksi relatif lebih tinggi dibandingkan konsep yang menggunakan penggerak motor.
+Konsep A memiliki biaya fabrikasi dan kompleksitas rendah hingga sedang karena memakai transmisi rantai mekanis tiga tingkat tanpa motor listrik, panel kontrol, maupun instalasi kelistrikan. Selain itu, biaya operasional cenderung rendah karena tidak membutuhkan konsumsi energi listrik selama penggunaan. Namun, kebutuhan tenaga kerja per unit produksi relatif lebih tinggi dibandingkan konsep yang menggunakan penggerak motor.
 Analisis Konsep B : Press Eksentrik (Crank-Slider) Bermotor Listrik
 Kesesuaian dengan Kebutuhan Pengguna dan DRO
-Konsep B dirancang secara eksplisit untuk memenuhi seluruh DRO secara bersamaan. Motor listrik ≤450 VA langsung merespons batasan kelistrikan UMKM di Desa Kudi. Mekanisme crank-slider menghasilkan kecepatan siklus pisau yang stabil dan tidak bergantung pada ketahanan fisik operator, sehingga kapasitas produksi ≥8 kg/4 jam dapat dicapai secara konsisten. Safety guard permanen dan sistem cam indexer yang memastikan jarak tangan-pisau ≥15 cm merespons DRO keselamatan. Stopper kedalaman yang dapat disetel merespons DRO kualitas kupasan ≥70% biji utuh. Dari semua konsep yang dikembangkan, Konsep B menunjukkan korespondensi paling langsung dan menyeluruh terhadap seluruh butir DRO.
+Konsep B dirancang secara eksplisit untuk memenuhi seluruh DRO secara bersamaan. Motor listrik ≤450 VA langsung merespons batasan kelistrikan UMKM di Desa Kudi. Mekanisme crank-slider menghasilkan kecepatan siklus pisau yang stabil dan tidak bergantung pada ketahanan fisik operator, sehingga kapasitas produksi ≥8 kg/4 jam dapat dicapai secara konsisten. Safety guard permanen dan sistem cam indexer yang memastikan jarak tangan-pisau ≥15 cm merespons DRO keselamatan. Stopper kedalaman yang dapat disetel merespons DRO kualitas kupasan ≥70% biji utuh. Konsep B memenuhi sebagian besar butir DRO melalui gerak bermotor yang stabil, namun tetap bergantung pada ketersediaan daya listrik dan pelindung aktif untuk keselamatan.
 Kelebihan Utama
-Konsep B dirancang untuk memenuhi seluruh DRO secara bersamaan. Penggunaan motor listrik berdaya ≤450 VA sesuai dengan keterbatasan daya listrik di lokasi mitra, sementara mekanisme engkol-peluncur menghasilkan siklus kerja yang stabil dan tidak bergantung pada kondisi fisik operator sehingga mendukung pencapaian target kapasitas produksi secara konsisten. Fitur keselamatan berupa pelindung permanen dan sistem indexing membantu menjaga jarak aman antara tangan operator dan zona pisau. Selain itu, stopper kedalaman yang dapat disetel mendukung pencapaian kualitas hasil kupasan dengan meminimalkan risiko kerusakan biji. Secara keseluruhan, Konsep B menunjukkan kesesuaian yang paling menyeluruh terhadap kriteria yang ditetapkan dalam DRO.
+Konsep B dirancang untuk memenuhi seluruh DRO secara bersamaan. Penggunaan motor listrik berdaya ≤450 VA sesuai dengan keterbatasan daya listrik di lokasi mitra, sementara mekanisme engkol-peluncur menghasilkan siklus kerja yang stabil dan tidak bergantung pada kondisi fisik operator sehingga mendukung pencapaian target kapasitas produksi secara konsisten. Fitur keselamatan berupa pelindung permanen dan sistem indexing membantu menjaga jarak aman antara tangan operator dan zona pisau. Selain itu, stopper kedalaman yang dapat disetel mendukung pencapaian kualitas hasil kupasan dengan meminimalkan risiko kerusakan biji. Secara keseluruhan, Konsep B unggul pada konsistensi siklus bermotor, meskipun kompleksitas elektromekanis dan ketergantungan listrik menjadi kompromi penting terhadap kondisi Desa Kudi.
 Kelemahan dan Keterbatasan
 Kelemahan utama Konsep B adalah kompleksitas fabrikasi yang lebih tinggi dibandingkan Konsep A karena memerlukan komponen dengan ketelitian manufaktur yang lebih baik. Selain itu, konsep ini bergantung pada ketersediaan listrik dan membutuhkan perawatan berkala pada motor serta sistem transmisi. Penggunaan komponen elektromekanis juga menyebabkan biaya investasi awal lebih tinggi.
 Kemudahan Operasi
@@ -191,21 +190,21 @@ Konsep C memiliki biaya fabrikasi dan kompleksitas sistem tertinggi karena memer
 Tabel Komparatif Analisis Awal Antar Konsep
 Tabel 5 berikut menyajikan ringkasan hasil analisis kualitatif ketiga konsep berdasarkan tujuh dimensi evaluasi. Penilaian dinyatakan dalam skala deskriptif untuk memberikan perbandingan awal antar konsep sebelum dilakukan proses seleksi konsep menggunakan metode MADM.
 Tabel 5 Komparatif Analisis Awal Antar Konsep
-Dimensi Evaluasi | Konsep A (Tuas Pengungkit) | Konsep B (Crank-Slider Bermotor) | Konsep C (Multi-Pisau Paralel)
-Kesesuaian DRO | Tinggi | Sangat Tinggi | Sedang
-Kelebihan Utama | Sederhana, murah, tanpa listrik | Performa paling seimbang | Kapasitas tertinggi
-Kelemahan Utama | Bergantung operator | Fabrikasi lebih presisi | Kompleksitas tinggi
+Dimensi Evaluasi | Konsep A (Press Konveyor Pedal) | Konsep B (Crank-Slider Bermotor) | Konsep C (Multi-Pisau Paralel)
+Kesesuaian DRO | Sangat Tinggi | Tinggi | Sedang
+Kelebihan Utama | Tanpa listrik (0 VA), aman, kontinu | Siklus bermotor stabil | Kapasitas tertinggi
+Kelemahan Utama | Irama kayuhan & pelumasan rantai | Fabrikasi lebih presisi | Kompleksitas tinggi
 Kemudahan Operasi | Sangat Mudah | Mudah | Sedang
-Potensi Keselamatan | Baik | Baik | Sangat Baik
-Manufaktur & Perawatan | Sangat Mudah | Sedang | Sulit
-Biaya & Kompleksitas | Rendah | Menengah | Tinggi
-Berdasarkan hasil komparatif awal, Konsep A unggul pada aspek kesederhanaan, biaya, dan kemudahan implementasi. Konsep C menawarkan kapasitas produksi tertinggi, namun memiliki kompleksitas sistem yang lebih besar. Sementara itu, Konsep B menunjukkan keseimbangan terbaik antara kinerja, keselamatan, ergonomi, dan kelayakan teknis sehingga berpotensi menjadi alternatif yang paling sesuai untuk memenuhi kebutuhan pengguna dan target desain.
+Potensi Keselamatan | Sangat Baik | Cukup–Baik | Baik
+Manufaktur & Perawatan | Mudah | Sedang | Sulit
+Biaya & Kompleksitas | Rendah–Menengah | Menengah | Tinggi
+Berdasarkan hasil komparatif awal, Konsep A unggul pada independensi listrik (0 VA), keselamatan pasif >26 cm, dan kapasitas kontinu 16,3 kg/4 jam melalui kayuhan duduk. Konsep C menawarkan kapasitas produksi tertinggi, namun memiliki kompleksitas sistem yang lebih besar. Sementara itu, Konsep B menawarkan kestabilan siklus bermotor, namun ketergantungan listrik dan risiko transmisi bertenaga membuat keunggulan relatif ketiga konsep perlu diuji secara kuantitatif lewat MADM.
 Implikasi Analisis Awal terhadap Tahap MADM
-Berdasarkan analisis awal, masing-masing konsep memiliki keunggulan dan keterbatasan yang berbeda. Konsep A unggul dalam kesederhanaan, biaya rendah, dan independensi terhadap listrik, Konsep B menawarkan keseimbangan terbaik dalam memenuhi DRO, sedangkan Konsep C memiliki potensi kapasitas produksi tertinggi dengan konsekuensi kompleksitas dan biaya yang lebih besar. Oleh karena itu, pemilihan konsep tidak dapat didasarkan pada satu kriteria saja, melainkan memerlukan evaluasi multi-kriteria melalui metode MADM agar keputusan yang dihasilkan objektif dan dapat dipertanggungjawabkan.
+Berdasarkan analisis awal, masing-masing konsep memiliki keunggulan dan keterbatasan yang berbeda. Konsep A unggul pada independensi daya (0 VA), keselamatan pasif, dan keluaran 16,3 kg/4 jam, Konsep B menawarkan kestabilan siklus bermotor dengan fabrikasi menengah, sedangkan Konsep C memiliki potensi kapasitas produksi tertinggi dengan konsekuensi kompleksitas dan biaya yang lebih besar. Oleh karena itu, pemilihan konsep tidak dapat didasarkan pada satu kriteria saja, melainkan memerlukan evaluasi multi-kriteria melalui metode MADM agar keputusan yang dihasilkan objektif dan dapat dipertanggungjawabkan.
 SELEKSI KONSEP MENGGUNAKAN MADM
 Setelah analisis awal terhadap ketiga alternatif konsep dilakukan, tahap selanjutnya adalah pemilihan konsep terbaik menggunakan metode Multi-Attribute Decision Making (MADM). Pendekatan ini digunakan untuk memastikan bahwa keputusan pemilihan konsep didasarkan pada evaluasi yang objektif dan terstruktur sesuai dengan DRO, kebutuhan pengguna, dan batasan proyek yang telah diidentifikasi sebelumnya. Metode yang dipilih adalah Weighted Decision Matrix karena mampu memberikan proses penilaian yang transparan, mudah ditelusuri, dan sesuai untuk tahap perancangan konsep awal.
 Penetapan Kriteria Evaluasi
-Sebanyak sepuluh kriteria evaluasi ditetapkan berdasarkan Design Requirements and Objectives (DRO) serta prioritas yang diperoleh dari House of Quality (HoQ). Setiap kriteria dipilih karena memiliki keterkaitan langsung dengan kebutuhan pengguna dan target desain yang telah ditetapkan.Tabel 6 menunjukkan kriteria evaluasi beserta keterkaitannya dengan DRO.
+Sebanyak sepuluh kriteria evaluasi ditetapkan berdasarkan Design Requirements and Objectives (DRO) serta prioritas yang diperoleh dari House of Quality (HoQ). Setiap kriteria dipilih karena memiliki keterkaitan langsung dengan kebutuhan pengguna dan target desain yang telah ditetapkan (lihat Tugas 2). Tabel 6 menunjukkan kriteria evaluasi beserta keterkaitannya dengan DRO.
 Tabel 6 Penetapan Kriteria Evaluasi
 No | Kriteria Evaluasi | Dasar Penetapan
 1 | Kinerja Fungsional (Kualitas Kupasan) | WKR ≥70%; prioritas tertinggi HoQ
@@ -220,7 +219,7 @@ No | Kriteria Evaluasi | Dasar Penetapan
 10 | Potensi Keandalan & Keberlanjutan | Umur pakai dan ketahanan komponen
 Kriteria evaluasi pada Tabel 6 ditetapkan berdasarkan Design Requirements and Objectives (DRO), hasil wawancara pengguna, serta prioritas teknis yang diperoleh dari House of Quality (HoQ). Kriteria dengan pengaruh terbesar terhadap keberhasilan fungsi utama alat, seperti kualitas kupasan, kapasitas produksi, dan keselamatan operator, dipilih sebagai faktor utama dalam proses pengambilan keputusan menggunakan metode MADM.
 Penetapan Bobot Kriteria
-Bobot setiap kriteria ditentukan berdasarkan Technical Importance Score dalam matriks HoQ serta klasifikasi Demand (D) dalam DRO. Kriteria yang berstatus Demand dan memiliki skor HoQ tertinggi mendapat bobot lebih besar. Total seluruh bobot adalah 100%.Tabel 7 memaparkan bobot tiap kriteria beserta justifikasi singkatnya.
+Bobot setiap kriteria ditentukan berdasarkan Technical Importance Score dalam matriks HoQ serta klasifikasi Demand (D) dalam DRO. Kriteria yang berstatus Demand dan memiliki skor HoQ tertinggi mendapat bobot lebih besar. Total seluruh bobot adalah 100% (mengacu HoQ dan DRO pada Tugas 2). Tabel 7 memaparkan bobot tiap kriteria beserta justifikasi singkatnya.
 Tabel 7 Penetapan Bobot Kriteria
 No | Kriteria | Bobot (%) | Alasan Pembobotan
 1 | Kinerja Fungsional | 20 | Prioritas tertinggi dalam HoQ dan menentukan kualitas produk
@@ -253,12 +252,12 @@ Kapasitas Produksi | 18 | 4 | 5 | 5
 Keselamatan Operator | 16 | 5 | 3 | 4
 Ergonomi | 10 | 4 | 5 | 5
 Kemudahan Operasi | 8 | 5 | 4 | 5
-Kemudahan Manufaktur | 8 | 5 | 3 | 2
-Kemudahan Perawatan | 6 | 5 | 4 | 2
+Kemudahan Manufaktur | 8 | 4 | 3 | 2
+Kemudahan Perawatan | 6 | 4 | 4 | 2
 Kesesuaian Daya Listrik | 6 | 5 | 4 | 3
 Kesesuaian Dimensi & Bobot | 4 | 5 | 4 | 2
 Keandalan & Keberlanjutan | 4 | 5 | 5 | 3
-Jumlah Skor | 100 | 47 | 41 | 35
+Jumlah Skor | 100 | 45 | 41 | 35
 Perhitungan Nilai Total Tertimbang
 Nilai total tertimbang setiap konsep dihitung dengan rumus: Nilai Total = ∑ (Bobot Kriteria × Skor Konsep). Tabel 10 merangkum perhitungan ini secara lengkap.
 Tabel 10 Perhitungan Nilai Total Tertimbang
@@ -268,30 +267,30 @@ Kapasitas Produksi | 18 | 72 | 90 | 90
 Keselamatan Operator | 16 | 80 | 48 | 64
 Ergonomi & Kenyamanan Kerja | 10 | 40 | 50 | 50
 Kemudahan Operasi | 8 | 40 | 32 | 40
-Kemudahan Manufaktur | 8 | 40 | 24 | 16
-Kemudahan Perawatan | 6 | 30 | 24 | 12
+Kemudahan Manufaktur | 8 | 32 | 24 | 16
+Kemudahan Perawatan | 6 | 24 | 24 | 12
 Kesesuaian Daya Listrik | 6 | 30 | 24 | 18
 Kesesuaian Dimensi & Bobot | 4 | 20 | 16 | 8
 Keandalan & Keberlanjutan | 4 | 20 | 20 | 12
-Total Nilai Tertimbang | 100 | 452 | 408 | 390
-Skor Akhir |  | 4.52 | 4.08 | 3.90
+Total Nilai Tertimbang | 100 | 438 | 408 | 390
+Skor Akhir |  | 4.38 | 4.08 | 3.90
 Peringkat |  | 1 | 2 | 3
-Hasil perhitungan menunjukkan bahwa Konsep A memperoleh total nilai tertimbang tertinggi sebesar 452 atau setara dengan skor akhir 4,52 dari maksimum 5,00. Konsep B memperoleh skor akhir 4,08, sedangkan Konsep C memperoleh skor akhir 3,90. Hasil ini menunjukkan bahwa Konsep A memiliki keseimbangan terbaik dalam memenuhi kriteria evaluasi yang telah ditetapkan sehingga dipilih sebagai konsep yang akan dikembangkan pada tahap perancangan berikutnya.
+Hasil perhitungan menunjukkan bahwa Konsep A memperoleh total nilai tertimbang tertinggi sebesar 438 atau setara dengan skor akhir 4,38 dari maksimum 5,00. Konsep B memperoleh skor akhir 4,08, sedangkan Konsep C memperoleh skor akhir 3,90. Hasil ini menunjukkan bahwa Konsep A memiliki keseimbangan terbaik dalam memenuhi kriteria evaluasi yang telah ditetapkan sehingga dipilih sebagai konsep yang akan dikembangkan pada tahap perancangan berikutnya.
 Analisis Trade-Off
-Hasil perhitungan Weighted Decision Matrix menempatkan Konsep A sebagai konsep dengan nilai tertimbang tertinggi (452 / skor akhir 4,52), diikuti Konsep B (408 / 4,08) dan Konsep C (390 / 3,90). Meskipun angka telah memberikan arah keputusan yang jelas, analisis trade-off berikut penting untuk memastikan bahwa pemilihan konsep dapat dipertanggungjawabkan secara kontekstual, bukan sekadar mengikuti hasil numerik semata.
+Hasil perhitungan Weighted Decision Matrix menempatkan Konsep A sebagai konsep dengan nilai tertimbang tertinggi (438 / skor akhir 4,38), diikuti Konsep B (408 / 4,08) dan Konsep C (390 / 3,90). Meskipun angka telah memberikan arah keputusan yang jelas, analisis trade-off berikut penting untuk memastikan bahwa pemilihan konsep dapat dipertanggungjawabkan secara kontekstual, bukan sekadar mengikuti hasil numerik semata.
 Trade-Off Konsep B vs. Konsep A
-Konsep A unggul atas Konsep B pada lima kriteria sekaligus, yaitu keselamatan operator, kemudahan operasi, kemudahan manufaktur, kemudahan perawatan, dan kesesuaian dimensi dan bobot. Keunggulan Konsep A ini mencerminkan karakteristik fundamental dari mekanisme tuas pengungkit yang memiliki jumlah komponen minimal, tidak memerlukan motor listrik dan sistem transmisi, serta dapat diproduksi dan dirawat tanpa alat khusus. Pada aspek keselamatan, tidak adanya komponen berputar bertenaga motor secara inheren menghilangkan seluruh kelas bahaya mekanis dan kelistrikan yang melekat pada sistem bermotor.
-Dalam konteks UMKM di Desa Kudi yang memiliki keterbatasan akses bengkel presisi dan teknisi terlatih, kemampuan untuk memproduksi dan merawat alat secara mandiri merupakan faktor keberlanjutan jangka panjang yang nilainya tidak dapat diabaikan. Target kapasitas ≥8 kg/4 jam yang ditetapkan dalam DRO juga tetap dapat dicapai oleh Konsep A melalui optimasi panjang lengan tuas dan dimensi v-guide, tanpa harus mengorbankan kemudahan fabrikasi dan kemandirian operasional.
+Konsep A unggul atas Konsep B pada lima kriteria (total bobot 42%), yakni keselamatan operator, kemudahan operasi, kemudahan manufaktur, kesesuaian daya listrik, serta dimensi dan bobot. Pada kemudahan perawatan keduanya berimbang (skor 4) karena transmisi rantai memerlukan pelumasan berkala namun bebas perawatan elektrikal. Konsep A tidak memerlukan motor listrik maupun kendali elektronik, serta seluruh komponen standarnya mudah difabrikasi di bengkel lokal. Pada aspek keselamatan, tidak adanya komponen berputar bertenaga motor secara inheren menghilangkan seluruh kelas bahaya mekanis dan kelistrikan yang melekat pada sistem bermotor.
+Dalam konteks UMKM di Desa Kudi yang memiliki keterbatasan akses bengkel presisi dan teknisi terlatih, kemampuan untuk memproduksi dan merawat alat secara mandiri merupakan faktor keberlanjutan jangka panjang yang nilainya tidak dapat diabaikan. Target kapasitas DRO ≥8 kg/4 jam terlampaui oleh Konsep A sebesar 16,3 kg/4 jam (4,07 kg/jam pada kayuhan duduk 50 rpm) lewat drum feeder dan V-rail 90° tanpa mengorbankan kemandirian daya.
 Trade-Off Konsep A vs. Konsep C
-Konsep C tidak dipilih meskipun memiliki kapasitas produksi tinggi. Keunggulan kapasitas Konsep C justru melampaui kebutuhan mitra yaitu target DRO hanya menetapkan ≥8 kg/4 jam, sementara Konsep C dirancang dengan tiga jalur pengupasan paralel yang secara signifikan melebihi angka tersebut. Dalam konteks perancangan untuk UMKM skala kecil, kelebihan kapasitas ini tidak memberikan nilai tambah yang proporsional terhadap konsekuensi yang harus dibayar, yaitu kompleksitas fabrikasi, konsumsi listrik, serta perawatan tertinggi di antara ketiga konsep. Bobot dan dimensi alat yang lebih besar, biaya investasi awal paling tinggi, serta ketergantungan pada teknisi terlatih untuk pemeliharaan sistem multi-jalur.
+Konsep C tidak dipilih meskipun memiliki kapasitas produksi tinggi. Keunggulan kapasitas Konsep C justru melampaui kebutuhan mitra yaitu target DRO hanya menetapkan ≥8 kg/4 jam, sementara Konsep C dirancang dengan tiga jalur pengupasan paralel yang secara signifikan melebihi angka tersebut. Dalam konteks perancangan untuk UMKM skala kecil, kelebihan kapasitas ini tidak memberikan nilai tambah yang proporsional terhadap konsekuensi yang harus dibayar, yaitu kompleksitas fabrikasi, konsumsi listrik, serta perawatan tertinggi di antara ketiga konsep. Selain itu, bobot dan dimensi yang lebih besar, biaya investasi awal tertinggi, serta ketergantungan pada teknisi terlatih turut menurunkan kelayakan sistem multi-jalur bagi UMKM.
 Trade-Off Konsep B vs. Konsep C
-Konsep B, meskipun tidak terpilih sebagai konsep utama, menunjukkan kinerja yang lebih baik dari Konsep C pada hampir seluruh kriteria kecuali kapasitas produksi dan ergonomi. Pada kriteria kemudahan manufaktur, Konsep B jauh lebih unggul dari Konsep C, begitu pula pada kemudahan perawatan dan kesesuaian daya listrik. Hal ini mempertegas bahwa Konsep C hanya layak dipertimbangkan apabila target kapasitas jauh melebihi kebutuhan saat ini dan tersedia infrastruktur bengkel serta teknisi yang memadai.
+Per Tabel 9, Konsep B dan C berimbang pada kinerja fungsional (4), kapasitas produksi (5), dan ergonomi (5), sementara Konsep C unggul pada keselamatan (4 vs 3) dan kemudahan operasi (5 vs 4). Namun, Konsep B mengungguli Konsep C pada seluruh lima kriteria implementasi (manufaktur, perawatan, daya listrik, dimensi-bobot, dan keandalan) sehingga meraih skor total lebih tinggi (408 vs 390). Hal ini mempertegas bahwa Konsep C hanya layak dipertimbangkan apabila target kapasitas jauh melebihi kebutuhan saat ini dan tersedia infrastruktur bengkel serta teknisi yang memadai.
 Penetapan Konsep Terpilih
-Berdasarkan hasil evaluasi menggunakan metode Multi-Attribute Decision Making (MADM) dengan pendekatan Weighted Decision Matrix, diperoleh total nilai tertimbang untuk masing-masing konsep sebagaimana ditunjukkan pada Tabel 10. Konsep A memperoleh nilai tertinggi sebesar 452 atau setara dengan skor akhir 4,52 dari maksimum 5,00, diikuti oleh Konsep B dengan skor akhir 4,08 dan Konsep C dengan skor akhir 3,90.
-Nilai tersebut menunjukkan bahwa Konsep A memiliki tingkat pemenuhan terbaik terhadap kriteria evaluasi yang telah ditetapkan, khususnya pada aspek keselamatan operator, kemudahan manufaktur, kemudahan perawatan, kesesuaian daya listrik, dan kesesuaian dimensi yang secara bersama-sama menyumbang bobot 40% dari total matriks keputusan. Selisih nilai tertimbang antara Konsep A dan Konsep B sebesar 44 poin secara konsisten mencerminkan keunggulan struktural Konsep A dalam aspek-aspek yang paling relevan dengan kondisi implementasi di lapangan.
-Penting untuk ditegaskan bahwa terpilihnya Konsep A bukan berarti aspek kapasitas produksi dan ergonomi diabaikan. Konsep A memperoleh skor 4 pada kedua kriteria tersebut, yang berarti memenuhi target DRO dengan margin yang memadai sesuai skala penilaian yang telah ditetapkan pada Tabel 8. Target kapasitas ≥8 kg/4 jam tetap dapat dicapai oleh Konsep A melalui optimasi parameter mekanisme tuas, dan ketinggian zona kerja dapat disesuaikan terhadap data antropometri operator UMKM sehingga ergonomi yang memadai tetap terpenuhi.
+Berdasarkan hasil evaluasi menggunakan metode Multi-Attribute Decision Making (MADM) dengan pendekatan Weighted Decision Matrix, diperoleh total nilai tertimbang untuk masing-masing konsep sebagaimana ditunjukkan pada Tabel 10. Konsep A memperoleh nilai tertinggi sebesar 438 atau setara dengan skor akhir 4,38 dari maksimum 5,00, diikuti oleh Konsep B dengan skor akhir 4,08 dan Konsep C dengan skor akhir 3,90.
+Nilai tersebut menunjukkan bahwa Konsep A memiliki tingkat pemenuhan terbaik terhadap kriteria evaluasi yang telah ditetapkan, khususnya pada keselamatan operator, kemudahan operasi, kemudahan manufaktur, kesesuaian daya listrik, serta dimensi dan bobot yang menyumbang bobot 42% dari total matriks keputusan. Selisih nilai tertimbang antara Konsep A dan Konsep B sebesar 30 poin secara konsisten mencerminkan keunggulan struktural Konsep A dalam aspek-aspek yang paling relevan dengan kondisi implementasi di lapangan.
+Penting untuk ditegaskan bahwa terpilihnya Konsep A bukan berarti aspek kapasitas produksi dan ergonomi diabaikan. Konsep A memperoleh skor 4 pada kedua kriteria tersebut, yang berarti memenuhi target DRO dengan margin yang memadai sesuai skala penilaian yang telah ditetapkan pada Tabel 8. Target kapasitas ≥8 kg/4 jam terlampaui sebesar 16,3 kg/4 jam (kayuhan duduk 50 rpm, gaya injak 81,2 N), dengan tinggi kerja ergonomis, massa sekitar 39,7 kg, dan jarak tangan-pisau >26 cm melalui drum feeder.
 Dari sisi implementasi, Konsep A dapat diproduksi sepenuhnya menggunakan fasilitas bengkel umum yang tersedia di sekitar lokasi mitra tanpa memerlukan komponen impor, sistem transmisi bermotor, atau alat manufaktur berketelitian tinggi. Selain itu, ketiadaan ketergantungan pada listrik menjadikan alat ini andal secara operasional bahkan pada kondisi pasokan listrik yang tidak stabil yang menjadikan sebuah kelebihan praktis yang signifikan untuk konteks UMKM pedesaan.
-Berdasarkan pertimbangan kuantitatif melalui metode MADM serta pertimbangan teknis dan operasional yang telah dilakukan pada tahap analisis konsep, maka Konsep A yaitu mekanisme pengupas kacang mete berbasis sistem press tuas pengungkit dengan hopper gravitasi dan pisau berbentuk Y ditetapkan sebagai konsep terpilih untuk dikembangkan pada tahap perancangan detail selanjutnya. Pengembangan pada tahap berikutnya akan difokuskan pada optimasi dimensi mekanisme tuas, desain v-guide berpegas yang mengakomodasi variasi ukuran kacang mete lokal Wonogiri, serta validasi empiris parameter gaya kupasan terhadap data sifat mekanis bahan baku setempat.
+Berdasarkan pertimbangan kuantitatif melalui metode MADM serta pertimbangan teknis dan operasional yang telah dilakukan pada tahap analisis konsep, maka Konsep A yaitu mekanisme press konveyor rantai berpenggerak pedal duduk dengan pengumpan drum dan Pisau STAY/ADJS (AISI 304L) ditetapkan sebagai konsep terpilih untuk dikembangkan pada tahap perancangan detail selanjutnya. Tahap berikutnya difokuskan pada verifikasi transmisi rantai ANSI 40/50/25, pemandu V-rail 90° berpegas untuk variasi kacang mete lokal Wonogiri, kekuatan rangka SHS 30x30x2 mm, serta validasi empiris gaya kupas terhadap bahan baku setempat.
 LAMPIRAN
 Brainstorming Konsep
 --- [word/footer1.xml] ---

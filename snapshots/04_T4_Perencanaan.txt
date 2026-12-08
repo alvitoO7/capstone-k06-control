@@ -84,7 +84,7 @@ T2 | Analisis Kebutuhan & Spesifikasi | Observasi & wawancara pengguna (Desa Kud
 T3 | Studi Literatur & Teknologi Eksisting | Kajian literatur sifat kacang mete, mekanisme pemotongan, dan aspek keselamatan kerja; benchmarking dan peluang inovasi; kajian metode perancangan; kajian standar, regulasi, dan teknis pendukung; sintesis state-of-the-art. | DRO keselamatan, DRO material, standar teknis (ANSI, ISO) | Tidak
 T4 | Perencanaan Proyek | Penyusunan WBS & Gantt chart proyek; pembagian peran & tanggung jawab tim; estimasi biaya & RAB prototipe; identifikasi & mitigasi risiko (risk register); rencana monitoring & evaluasi progres. | Seluruh DRO (sebagai dasar perencanaan pelaksanaan) | Ya
 T5 | Generasi & Seleksi Konsep | Pengembangan alternatif konsep pengupasan dan sketsa tangan; analisis awal tiap konsep; evaluasi & seleksi konsep dengan MADM; penentuan konsep terpilih. | DRO biji utuh (≥70%), DRO kapasitas, DRO keselamatan | Ya
-T6 | Embodiment Design | Penetapan arsitektur sistem & konfigurasi komponen; pembuatan model gambar 3D (CAD): bentuk awal alat, tata letak, dimensi; simulasi komputasi komponen kritis (FEA/CAE); evaluasi kegagalan & keandalan subsistem (FMEA); validasi hasil analisis terhadap DRO. | DRO kapasitas, DRO biji utuh, DRO keselamatan | Ya
+T6 | Embodiment Design | Penetapan arsitektur sistem & konfigurasi komponen; pembuatan model gambar 3D (CAD): bentuk awal alat, tata letak, dimensi; pemilihan material awal; perhitungan teknik dasar tingkat sistem (kapasitas, kinematika, gaya, torsi, daya, elemen mesin, rangka); evaluasi kelayakan desain awal terhadap DRO. | DRO kapasitas, DRO biji utuh, DRO keselamatan | Ya
 T7 | Critical Analysis | Identifikasi komponen kritis; analisis beban, tegangan & faktor keamanan (FEA/CAE); evaluasi kegagalan & keandalan subsistem (FMEA); validasi analisis komponen kritis terhadap DRO. | DRO kapasitas (≥8 kg/4 jam), DRO keselamatan (jarak ≥15 cm), DRO ergonomi (65-100 cm) | Ya
 T8 | Desain Rinci | Finalisasi desain 3D pasca analisis komponen kritis; penentuan dimensi final, toleransi & fits; pemilihan material akhir & penyusunan Bill of Materials (BOM); pembuatan gambar kerja sesuai standar ISO (2D engineering drawing); Design for Manufacturing & Assembly (DFMA). | DRO material, DRO dimensi, DRO keselamatan | Ya
 T9 | Prototyping | Perencanaan RAB pembuatan prototipe & rencana pengadaan; pengadaan material & komponen standar; fabrikasi rangka, mekanisme pisau press, v-guide berpegas & fixture; pemasangan mekanisme penggerak, safety guard & sistem feeding (65-100 cm); integrasi subsistem, commissioning & inspeksi awal. | DRO kapasitas, DRO keselamatan, DRO ergonomi | Ya
@@ -94,7 +94,7 @@ Keterkaitan Aktivitas dengan Tujuan Proyek dan DRO
 Seluruh tahapan kerja dirancang agar memiliki keterkaitan langsung dengan tujuan utama proyek, yaitu menghasilkan alat pengupas kacang mete dengan sistem press yang mampu meningkatkan efisiensi dan keselamatan kerja pengrajin di Desa Kudi. Tujuan proyek diturunkan dari hasil analisis kebutuhan pada Tugas 2 yang mencakup tiga dimensi utama: produktivitas, keselamatan, dan ergonomi. Ketiga dimensi ini tercermin dalam DRO sebagai berikut:
 DRO Produktivitas: kapasitas produksi ≥8 kg/4 jam dan persentase biji utuh ≥70% (Whole Kernel Ratio/WKR). DRO ini menjadi tolok ukur utama pada tahap T5 (seleksi konsep), T6 (embodiment design), T7 (critical analysis), dan T10 (pengujian validasi).
 DRO Keselamatan: jarak aman tangan-pisau ≥15 cm dan perlindungan terhadap paparan Cashew Nut Shell Liquid (CNSL). DRO ini diverifikasi mulai dari T3 (studi literatur standar keselamatan), T6, T8, hingga T10 (pengujian keselamatan).
-DRO Ergonomi: tinggi feeding 65-100 cm yang sesuai postur operator berdiri. DRO ini diintegrasikan dalam T6 (desain tata letak), T7 (commissioning), dan divalidasi pada T10.
+DRO Ergonomi: tinggi feeding 65–100 cm yang sesuai postur kerja operator duduk ergonomis. DRO ini diintegrasikan dalam T6 (desain tata letak), T7 (commissioning), dan divalidasi pada T10.
 Keterkaitan antara tahapan dan DRO memastikan bahwa setiap keputusan desain dapat ditelusuri kembali (traceable) hingga ke kebutuhan pengguna yang teridentifikasi pada Tugas 1 dan Tugas 2.
 Identifikasi Aktivitas Kritis terhadap Jadwal
 Aktivitas kritis adalah aktivitas yang apabila mengalami keterlambatan akan secara langsung berdampak pada penyelesaian proyek secara keseluruhan. Berdasarkan analisis ketergantungan antaraktivitas, tahapan yang bersifat kritis terhadap jadwal adalah T2, T4, T5, T6, T7, T8, T9, dan T10 (ditandai 'Ya' pada Tabel 1). Alasan kekritisan masing-masing tahapan tersebut adalah sebagai berikut:
@@ -107,7 +107,7 @@ T10 (Pengujian & Validasi): batas waktu pengujian ditentukan oleh jadwal sidang 
 Batasan Lingkup Pekerjaan
 Untuk menjaga fokus dan ketercapaian proyek dalam batas waktu dan sumber daya yang tersedia, lingkup pekerjaan ditetapkan secara eksplisit. Berikut adalah aktivitas yang termasuk dan tidak termasuk dalam proyek ini.
 Aktivitas yang termasuk dalam lingkup proyek:
-Perancangan dan pembuatan satu unit prototipe alat pengupas kacang mete dengan mekanisme press dan v-guide berpegas untuk satu jenis ukuran kacang mete standar.
+Perancangan dan pembuatan satu unit prototipe alat pengupas kacang mete dengan mekanisme press dan pemandu V-rail 90° (v-guide) berpegas yang adaptif terhadap variasi ukuran kacang mete lokal tanpa unit grading terpisah.
 Penggunaan mekanisme penggerak mekanis tanpa listrik (pedal / tuas dengan transmisi rantai-sproket) atau motor listrik ≤450 VA sesuai konsep terpilih.
 Pengujian fungsional, kapasitas, keselamatan, dan ergonomi sesuai DRO yang telah ditetapkan.
 Penyusunan gambar kerja sesuai standar ISO, Bill of Materials (BOM), dan analisis DFMA.
@@ -115,7 +115,7 @@ Dokumentasi lengkap dalam bentuk naskah Tugas Akhir (TA).
 Aktivitas yang tidak termasuk dalam lingkup proyek:
 Produksi massal alat atau komersialisasi produk.
 Otomasi penuh berbasis sensor, PLC, atau kontrol digital.
-Pengupasan lebih dari satu varian ukuran kacang mete dalam satu konfigurasi alat.
+Unit penyortiran ukuran (grading) mekanis terpisah maupun pengujian varietas di luar kacang mete lokal Wonogiri.
 Perancangan sistem pengolahan pasca-kupas (pemisahan biji, pengeringan, atau pengolahan CNSL).
 Pengujian jangka panjang (uji ketahanan >100 jam operasi) di luar anggaran dan waktu yang tersedia.
 TIMELINE DAN JADWAL PELAKSANAAN
@@ -140,7 +140,7 @@ M-03 | Selesai T2: Spesifikasi desain (DRO) terverifikasi | Bulan 2 M4 | HoQ len
 M-04 | Selesai T3: State-of-the-art tersintesis | Bulan 3 M4 | Tabel benchmarking & sintesis posisi inovasi proyek
 M-05 | Selesai T4: Dokumen rencana proyek disetujui | Bulan 4 M2 | WBS, Gantt chart, RAB, risk register disetujui pembimbing
 M-06 | Selesai T5: Konsep terpilih ditetapkan | Bulan 4 M4 | Hasil MADM, sketsa konsep terpilih dengan justifikasi
-M-07 | Asesmen 1 CD1 (Laporan Desain Awal) | Bulan 5 M4 | Laporan T1-T5 dikumpulkan dan dinilai dosen
+M-07 | Asesmen 1 CD1 (Laporan Desain Awal) | Bulan 5 M4 | Laporan T1–T6 (desain awal terpadu) dikumpulkan dan dinilai dosen
 M-08 | Selesai T6: Model 3D & perhitungan awal selesai | Bulan 5 M4 | File CAD, perhitungan kapasitas & daya, evaluasi awal DRO
 M-09 | Asesmen 2 CD1 (Poster & Presentasi Tim) | Bulan 6 M1 | Poster desain awal, presentasi 15 menit di hadapan dosen
 M-10 | Selesai T7: Analisis kritis terverifikasi | Bulan 6 M4-Bulan 7 M1 | Hasil FEA/CAE, FMEA, validasi terhadap DRO keselamatan & kekuatan
