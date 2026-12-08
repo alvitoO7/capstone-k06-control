@@ -42,7 +42,7 @@ locked_dro:
   capacity_min_kg_per_4h: 8
   hand_blade_distance_min_cm: 15
   feeding_height_cm: "65-100"
-  power_max_va: 450
+  power_max_va: 450  # Model v3 operates at 0 VA (seated pedal), inherently <=450 VA
   dimensions_cm: "80 x 60 x 100"
   max_mass_kg: 60
   contact_material: "Stainless Steel AISI 304L"
@@ -63,14 +63,16 @@ typo_and_drift_blacklist:
 
 pending_team_locks:
   selected_concept_t5:
-    status: PENDING_LOCK
-    note: "Kualitatif menjagokan Konsep B (Crank-Slider Bermotor); skor MADM memenangkan Konsep A (Tuas Pengungkit) 4.52 vs 4.08"
+    status: LOCKED
+    value: "KONSEP_A_PEDAL_CHAIN_CONVEYOR_V3"
+    locked_at: "2026-12-07"
+    note: "Model v3 (Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum) wins calibrated T5 MADM (438 / 4.38 vs B 408 / 4.08 vs C 390 / 3.90), operates at 0 VA seated pedaling, 16,3 kg/4 jam, >26 cm hand-blade clearance, AISI 304L, ~39,7 kg."
   rab_total_idr:
     status: PENDING_LOCK
-    note: "Tabel 6 T4 Rp10.671.500 (termasuk mesin las/bor/gerinda) vs Gantt Chart ~Rp5.500.000; simpan hitungan di Excel _INBOX_TIM/"
+    note: "Waiting on Punta/Adib Model v3 BOM pricing (superseding old Rp1.427.000 Manual and Rp7.143.500 Semi-Otomatis)."
   grading_scope:
     status: EXCLUDED_IN_PROTOTYPE
-    note: "Wish di T2, dikeluarkan di Batasan Lingkup T4; wajib selaraskan Rumusan Masalah T1"
+    note: "T1-T5 synced; adaptive 90 deg V-rail + dual-spring Pisau ADJS handles local nut size variation without separate grading."
 
 preflight_submission:
   assessment_1_format: PENDING_CONFIRM

@@ -13,6 +13,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -147,6 +148,25 @@ def _find_matching_open_doc(docs: list, canonical_stem: str, target_doc: str):
     return None
 
 
+def _clean_cell_text(raw: str) -> str:
+    """Strip Word cell markers/non-breaking spaces and collapse whitespace."""
+    return " ".join(raw.replace("\x07", "").replace("\xa0", " ").split())
+
+
+def _col_header_matches(actual: str, expected: str) -> bool:
+    """Match table column headers exactly or by prefix before '('."""
+    a = _clean_cell_text(actual).lower()
+    e = _clean_cell_text(expected).lower()
+    if a == e:
+        return True
+    if "(" in a and "(" in e:
+        pa = a.split("(", 1)[0].strip()
+        pe = e.split("(", 1)[0].strip()
+        if pa and pa == pe:
+            return True
+    return False
+
+
 def validate_card(card: dict) -> tuple[list[str], list[str]]:
     """Return (errors, warnings) for a single patch card."""
     errors: list[str] = []
@@ -154,8 +174,14 @@ def validate_card(card: dict) -> tuple[list[str], list[str]]:
 
     card_id = str(card.get("card_id", "<unknown>"))
     op = str(card.get("operation", ""))
-    if op != "replace_text":
+    if op not in ("replace_text", "replace_table_cell"):
         return errors, warnings
+
+    if op == "replace_table_cell":
+        for req_key in ("table_caption", "row_header", "col_header"):
+            val = card.get(req_key)
+            if not isinstance(val, str) or not val.strip():
+                errors.append(f"{card_id}: {req_key} must be a non-empty string")
 
     find_text = card.get("find_text")
     replace_text = card.get("replace_text")
@@ -192,13 +218,56 @@ def validate_card(card: dict) -> tuple[list[str], list[str]]:
                         f"{card_id}: italic_terms item {term!r} is not a substring of replace_text"
                     )
 
-    if find_text.lstrip().lower().startswith(COMMON_FOREIGN_STARTERS):
+    if op == "replace_text" and find_text.lstrip().lower().startswith(COMMON_FOREIGN_STARTERS):
         warnings.append(
             f"[WARN][BUG-08] {card_id}: find_text starts with a likely italicized foreign term; "
             "anchor 1 upright Indonesian word before it or ensure italic_terms is set."
         )
 
     return errors, warnings
+
+
+def check_table_cell_snapshot(snap_text: str, card: dict) -> tuple[bool, str]:
+    """Verify a replace_table_cell card against snapshots/<canonical_stem>.txt."""
+    table_caption = str(card["table_caption"]).strip()
+    row_header = str(card["row_header"]).strip()
+    col_header = str(card["col_header"]).strip()
+    find_text = str(card["find_text"])
+
+    lines = snap_text.splitlines()
+    cap_idx = None
+    for idx, line in enumerate(lines):
+        if line.strip().lower() == table_caption.lower():
+            cap_idx = idx
+            break
+    if cap_idx is None:
+        return False, f"table_caption {table_caption!r} not found in snapshot"
+    if cap_idx + 1 >= len(lines) or "|" not in lines[cap_idx + 1]:
+        return False, f"header row not found after {table_caption!r}"
+
+    headers = [c.strip() for c in lines[cap_idx + 1].split("|")]
+    col_idx = None
+    for c_i, h in enumerate(headers):
+        if _col_header_matches(h, col_header):
+            col_idx = c_i
+            break
+    if col_idx is None:
+        return False, f"col_header {col_header!r} not found in {table_caption!r} ({headers})"
+
+    for row_line in lines[cap_idx + 2 :]:
+        if "|" not in row_line:
+            break
+        cols = [c.strip() for c in row_line.split("|")]
+        if not cols or cols[0].lower() != row_header.lower():
+            continue
+        if col_idx >= len(cols):
+            return False, f"row {row_header!r} has only {len(cols)} columns (need idx {col_idx})"
+        actual = cols[col_idx]
+        if actual == find_text or (len(find_text) >= 6 and find_text in actual):
+            return True, f"{table_caption} | {row_header} | {col_header}"
+        return False, f"cell ({row_header!r}, {col_header!r}) has {actual!r}, expected {find_text!r}"
+
+    return False, f"row_header {row_header!r} not found in {table_caption!r}"
 
 
 def _is_pure_delete_revision(rng) -> bool:
@@ -266,43 +335,38 @@ def apply_card_live(doc, card: dict, dry_run: bool = False) -> tuple[int, str]:
 
             doc.TrackRevisions = True
             target_rng = doc.Range(hit_start, hit_end)
-            tf = target_rng.Find
-            tf.ClearFormatting()
-            tf.Replacement.ClearFormatting()
-            executed = tf.Execute(
-                FindText=find_text,
-                MatchCase=match_case,
-                MatchWholeWord=False,
-                MatchWildcards=False,
-                Forward=True,
-                Wrap=WD_FIND_STOP,
-                Format=False,
-                ReplaceWith=replace_text,
-                Replace=WD_REPLACE_ONE,
-            )
-            if not executed:
-                break
+            target_rng.Text = replace_text
 
+            scan_pos = hit_start
             scan_end = min(
                 int(doc.Content.End),
                 hit_start + len(find_text) + len(replace_text) + 64,
             )
-            ins_rng = doc.Range(hit_start, scan_end)
-            inf = ins_rng.Find
-            inf.ClearFormatting()
-            inf.Replacement.ClearFormatting()
-            inf.Text = replace_text
-            inf.Forward = True
-            inf.Wrap = WD_FIND_STOP
-            inf.Format = False
-            inf.MatchCase = True
-            inf.MatchWholeWord = False
-            inf.MatchWildcards = False
-            found_ins = inf.Execute()
-
-            if found_ins:
+            found_ins = False
+            for _ in range(5):
+                if scan_pos >= scan_end:
+                    break
+                ins_rng = doc.Range(scan_pos, scan_end)
+                inf = ins_rng.Find
+                inf.ClearFormatting()
+                inf.Replacement.ClearFormatting()
+                inf.Text = replace_text
+                inf.Forward = True
+                inf.Wrap = WD_FIND_STOP
+                inf.Format = False
+                inf.MatchCase = True
+                inf.MatchWholeWord = False
+                inf.MatchWildcards = False
+                if not inf.Execute():
+                    break
                 ins_start = int(ins_rng.Start)
                 ins_end = int(ins_rng.End)
+                if ins_end <= scan_pos or ins_start < scan_pos:
+                    break
+                if _is_pure_delete_revision(ins_rng):
+                    scan_pos = ins_end
+                    continue
+                found_ins = True
                 try:
                     doc.TrackRevisions = False
                     ins_rng.Font.Italic = False
@@ -319,8 +383,13 @@ def apply_card_live(doc, card: dict, dry_run: bool = False) -> tuple[int, str]:
                 finally:
                     doc.TrackRevisions = True
                 search_start = ins_end
-            else:
-                search_start = min(int(doc.Content.End), hit_start + len(replace_text))
+                break
+
+            if not found_ins:
+                search_start = min(
+                    int(doc.Content.End),
+                    hit_start + len(find_text) + len(replace_text),
+                )
 
             hits += 1
             if not replace_all:
@@ -333,6 +402,138 @@ def apply_card_live(doc, card: dict, dry_run: bool = False) -> tuple[int, str]:
                 pass
 
     return hits, ""
+
+
+def apply_table_cell_live(doc, card: dict, dry_run: bool = False) -> tuple[int, str]:
+    """Execute one replace_table_cell card via live Word COM with TrackRevisions=True."""
+    table_caption = str(card["table_caption"]).strip()
+    row_header = str(card["row_header"]).strip()
+    col_header = str(card["col_header"]).strip()
+    find_text = str(card["find_text"])
+    replace_text = str(card["replace_text"])
+    italic_terms = [t for t in (card.get("italic_terms") or []) if isinstance(t, str) and t]
+    match_case = bool(card.get("match_case", True))
+
+    short_label = " ".join(table_caption.split()[:2]).lower()
+    tbl_count = int(doc.Tables.Count)
+
+    for i in range(1, tbl_count + 1):
+        tbl = doc.Tables.Item(i)
+        tbl_start = int(tbl.Range.Start)
+        prev_start = max(0, tbl_start - 300)
+        prev_text = _clean_cell_text(str(doc.Range(prev_start, tbl_start).Text)).lower()
+        if table_caption.lower() not in prev_text and not re.search(
+            rf"\b{re.escape(short_label)}\b", prev_text
+        ):
+            continue
+
+        try:
+            header_cells = tbl.Rows.Item(1).Cells
+            header_count = int(header_cells.Count)
+        except Exception:
+            continue
+
+        col_idx = None
+        for c_i in range(1, header_count + 1):
+            if _col_header_matches(str(header_cells.Item(c_i).Range.Text), col_header):
+                col_idx = c_i
+                break
+        if col_idx is None:
+            continue
+
+        row_count = int(tbl.Rows.Count)
+        for r in range(2, row_count + 1):
+            try:
+                r_text = _clean_cell_text(str(tbl.Cell(r, 1).Range.Text))
+            except Exception:
+                continue
+            if r_text.lower() != row_header.lower():
+                continue
+
+            cell = tbl.Cell(r, col_idx)
+            cell_start = int(cell.Range.Start)
+            cell_end = max(cell_start, int(cell.Range.End) - 1)
+            cell_rng = doc.Range(cell_start, cell_end)
+            actual_text = _clean_cell_text(str(cell_rng.Text))
+            if not (
+                actual_text == find_text
+                or (len(find_text) >= 6 and find_text in actual_text)
+            ):
+                return (
+                    0,
+                    f"Cell ({r},{col_idx}) in {table_caption!r} has {actual_text!r}, expected {find_text!r}",
+                )
+
+            if dry_run:
+                return 1, ""
+
+            try:
+                doc.TrackRevisions = True
+                if actual_text == find_text:
+                    cell_rng.Text = replace_text
+                else:
+                    raw_cell = str(cell_rng.Text)
+                    idx = (
+                        raw_cell.find(find_text)
+                        if match_case
+                        else raw_cell.lower().find(find_text.lower())
+                    )
+                    if idx == -1:
+                        return 0, f"Substring {find_text!r} not found in cell ({r},{col_idx})"
+                    doc.Range(
+                        cell_start + idx, cell_start + idx + len(find_text)
+                    ).Text = replace_text
+
+                scan_pos = int(cell.Range.Start)
+                cell_end_now = max(scan_pos, int(cell.Range.End) - 1)
+                for _ in range(5):
+                    if scan_pos >= cell_end_now:
+                        break
+                    ins_rng = doc.Range(scan_pos, cell_end_now)
+                    inf = ins_rng.Find
+                    inf.ClearFormatting()
+                    inf.Replacement.ClearFormatting()
+                    inf.Text = replace_text
+                    inf.Forward = True
+                    inf.Wrap = WD_FIND_STOP
+                    inf.Format = False
+                    inf.MatchCase = True
+                    inf.MatchWholeWord = False
+                    inf.MatchWildcards = False
+                    if not inf.Execute():
+                        break
+                    ins_start = int(ins_rng.Start)
+                    ins_end = int(ins_rng.End)
+                    if ins_end <= scan_pos or ins_start < scan_pos:
+                        break
+                    if _is_pure_delete_revision(ins_rng):
+                        scan_pos = ins_end
+                        continue
+                    try:
+                        doc.TrackRevisions = False
+                        ins_rng.Font.Italic = False
+                        for term in italic_terms:
+                            pos = 0
+                            while True:
+                                idx = replace_text.find(term, pos)
+                                if idx == -1:
+                                    break
+                                doc.Range(
+                                    ins_start + idx, ins_start + idx + len(term)
+                                ).Font.Italic = True
+                                pos = idx + len(term)
+                    finally:
+                        doc.TrackRevisions = True
+                    break
+            finally:
+                try:
+                    doc.TrackRevisions = True
+                except Exception:
+                    pass
+
+            return 1, ""
+
+    return 0, f"Matching table cell not found ({table_caption} | {row_header} | {col_header})"
 
 
 def append_wal_entry(queue_dir: Path, target: str, summary: str) -> None:
@@ -485,7 +686,19 @@ def main() -> int:
                         print(f"[FAIL] {e}", file=sys.stderr)
                     total_errors += len(errs)
                     continue
-                if card.get("operation") != "replace_text":
+                op = str(card.get("operation", ""))
+                if op == "replace_table_cell":
+                    ok, detail = check_table_cell_snapshot(snap_text, card)
+                    if not ok:
+                        print(f"[FAIL] {cid}: {detail}", file=sys.stderr)
+                        total_errors += 1
+                    else:
+                        print(
+                            f"[OK] {cid} ({card.get('status')}): table_cell match ({detail}), "
+                            f"italic_terms={card.get('italic_terms', [])}"
+                        )
+                    continue
+                if op != "replace_text":
                     print(
                         f"[SKIP][MANUAL] {cid}: operation={card.get('operation')!r} (use word_live_* MCP)"
                     )
@@ -535,14 +748,16 @@ def main() -> int:
                     print(f"[FAIL] {e}", file=sys.stderr)
                 total_errors += len(errs)
                 continue
-            if op != "replace_text":
+            if op == "replace_table_cell":
+                hits, err_msg = apply_table_cell_live(doc, card, dry_run=args.dry_run)
+            elif op == "replace_text":
+                hits, err_msg = apply_card_live(doc, card, dry_run=args.dry_run)
+            else:
                 print(
                     f"[SKIP][MANUAL] {cid}: unsupported operation {op!r} — use word_live_* MCP"
                 )
                 file_manual += 1
                 continue
-
-            hits, err_msg = apply_card_live(doc, card, dry_run=args.dry_run)
             if err_msg:
                 print(f"[FAIL] {cid}: {err_msg}", file=sys.stderr)
                 total_errors += 1
