@@ -26,717 +26,575 @@ DAFTAR GAMBAR	vii
 A.	ARSITEKTUR PRODUK DAN KONFIGURASI SISTEM	1
 1.	Fungsi Utama Sistem	1
 2.	Pembagian Sistem ke dalam Sub-Sistem Utama	1
-3.	Hubungan Antar Sub-Sistem	2
+3.	Hubungan Antar Sub-Sistem	3
 4.	Diagram Arsitektur Produk	3
-5.	Logika Penyusunan Konfigurasi	3
-B.	TATA LETAK, DIMENSI AWAL, DAN MODEL CAD 3D	4
-1.	Tata Letak Komponen Utama	4
-2.	Dimensi Global Alat	5
-3.	Dimensi Awal Komponen dan Sub-Sistem	6
-4.	Ruang Gerak, Akses Operasi, Perawatan, dan Keselamatan	6
-5.	Model 3D	7
-6.	Hubungan Model 3D dengan Konsep Terpilih	8
-C.	PEMILIHAN MATERIAL AWAL	9
-1.	Daftar Komponen Utama dan Kandidat Material Awal	9
-D.	PERHITUNGAN UMUM ALAT	11
-1.	Kapasitas Produksi dan Siklus Kerja	13
-2.	Kinematika Sistem Penggerak	15
-3.	Gaya Pengupasan dan Gaya Dorong Plat Penekan	19
-a. Gaya jepit pegas pisau ADJS	19
-b. Gesekan pada pisau dan rel	20
-c. Gaya dorong plat penekan	21
-d. Momen eksentrik pada mata rantai dan pemandu rantai	21
-4.	Tarikan Rantai, Torsi, dan Daya	23
-a. Beban drum pengumpan	23
-b. Tarikan rantai utama	23
-c. Torsi poros bawah dan gaya kaki	25
-d. Daya	26
-e. Faktor keamanan rantai	27
-5.	Perhitungan Poros Bawah (Poros Penggerak)	27
-a. Model pembebanan dan diagram benda bebas	28
-b. Reaksi tumpuan bidang vertikal	30
-c. Reaksi tumpuan bidang horizontal	30
-d. SFD, BMD, momen resultan, dan momen puntir	31
-e. Penentuan diameter poros	33
-f. Pemeriksaan poros Ø25 mm	34
-6.	Perhitungan Poros Atas	35
-a. Reaksi tumpuan	36
-b. SFD, BMD, dan diameter poros atas	37
-7.	Perhitungan Poros Pedal dan Engkol	40
-8.	Perhitungan Pasak	41
-9.	Perhitungan Bantalan	42
-10.	Perhitungan Pegas	43
-a. Pegas pisau ADJS	43
-b. Pegas rel dalam	44
-11.	Perhitungan Plat Penekan	44
-a. Gaya dalam dengan metode irisan	44
-b. Tegangan lentur dan pemilihan penampang	46
-c. Baut plat	47
-12.	Perhitungan Rangka	47
-a. Batang ring dudukan pisau	47
-b. Batang dudukan bantalan	49
-c. Kaki rangka	51
-d. Stabilitas terhadap guling	51
-13.	Rekapitulasi Hasil Perhitungan	52
-E.	EVALUASI KELAYAKAN DESAIN AWAL	53
-F.	KESIMPULAN	54
-DAFTAR PUSTAKA	55
-LAMPIRAN	56
-L.1 Metode Irisan Gaya Dalam Poros Bawah	56
-a. Gaya dalam poros bawah bidang vertikal dengan metode irisan	56
-b. Gaya dalam poros bawah bidang horizontal dengan metode irisan	59
-L.2 Metode Irisan Gaya Dalam Poros Atas	60
-a. Gaya dalam poros atas dengan metode irisan	60
-L.3 Pemeriksaan Awal Kelelahan Soderberg pada Poros dan Plat Penekan	63
+5.	Logika Penyusunan Konfigurasi	4
+B.	TATA LETAK, DIMENSI AWAL, DAN MODEL CAD 3D	5
+1.	Tata Letak Komponen Utama	5
+2.	Dimensi Global Alat	6
+3.	Dimensi Awal Komponen dan Sub-Sistem	7
+4.	Ruang Gerak, Akses Operasi, Perawatan, dan Keselamatan	8
+5.	Model 3D	9
+6.	Hubungan Model 3D dengan Konsep Terpilih	11
+C.	PEMILIHAN MATERIAL AWAL	11
+1.	Daftar Komponen Utama dan Kandidat Material Awal	12
+D.	PERHITUNGAN UMUM ALAT	15
+1.	Pendahuluan	15
+a. Tujuan dan Lingkup	15
+b. Urutan Perhitungan	16
+c. Asumsi Umum	16
+d. Data Masukan	17
+2.	Gaya Penggerak dari Zona Pisau hingga Pedal	18
+a. Gaya pada Kacang Mete	18
+b. Gaya pada Plat Penekan	19
+c. Rantai dan Torsi Poros Atas	20
+d. Pemeriksaan Rantai #50	21
+e. Gaya Pedal	22
+f. Pemeriksaan dengan Kerja Virtual	23
+3.	Kapasitas Alat	23
+4.	Kinematika Mekanisme	23
+5.	Energi dan Daya Operator	25
+6.	Pasak Sprocket dan Sekrup Pengunci	27
+a. Ukuran Pasak dan Alur	27
+b. Gaya dan Panjang Minimum Pasak	28
+c. Pemeriksaan Tegangan Pasak	29
+d. Pengaruh Alur Pasak pada Poros	30
+e. Sekrup Pengunci Hub	30
+7.	Poros Atas terhadap Gabungan Lentur dan Puntir	31
+a. Model Pembebanan dan Reaksi Bantalan	31
+b. Momen Lentur dan Momen Puntir	32
+c. Momen Ekuivalen dan Tegangan	33
+8.	Collar Penahan Aksial Poros	33
+9.	Statika Rangka dan Kestabilan Alat	34
+a. Gaya Luar dan Berat Alat	34
+b. Kestabilan terhadap Guling dan Geser	35
+c. Kekuatan Batang Rangka Penumpu Bantalan	37
+10.	Dinamika Sistem Penggerak	37
+11.	Kekuatan Bahan Komponen Utama	38
+a. Plat Penekan	39
+b. Poros Bawah	40
+c. Lendutan Poros	41
+d. Puntiran Poros Atas dan Ujung Persegi	42
+e. Material Poros	42
+12.	Bantalan dan Rantai RS40	42
+a. Bantalan Luncur 4393N33	43
+13.	Relevansi Cabang Perhitungan	44
+14.	Rekapitulasi dan Evaluasi Kelayakan Desain Awal	45
+E.	EVALUASI KELAYAKAN DESAIN AWAL	89
+F.	KESIMPULAN	91
+DAFTAR PUSTAKA	92
+LAMPIRAN	93
+L.1 Metode Irisan Gaya Dalam Poros Atas	93
+L.2 Metode Irisan Gaya Dalam Poros Bawah	95
+L.3 Daftar Simbol	97
 DAFTAR TABEL
-Tabel 1 Dimensi Envelope	5
-Tabel 2 Dimensi Sub-Sistem / Komponen	6
-Tabel 3 Kandidat Material Awal	10
-Tabel 4 Data masukan dan asumsi perhitungan	12
-Tabel 5 Sifat bahan yang dipakai	13
-Tabel 6 Diameter jarak bagi sprocket	17
-Tabel 7 Jumlah mata dan jarak sumbu rantai	19
-Tabel 8 Rekapitulasi gaya pada plat penekan	21
-Tabel 9 Tarikan rantai, torsi, dan gaya kaki	26
-Tabel 10 Faktor keamanan rantai	27
-Tabel 11 Gaya geser dan momen lentur poros bawah di titik-titik penting (beban nominal)	31
-Tabel 12 Diameter minimum poros bawah pada setiap penampang (beban nominal)	34
-Tabel 13 Gaya geser dan momen lentur poros atas di titik-titik penting (beban nominal)	37
-Tabel 14 Diameter minimum poros atas pada setiap penampang (beban nominal)	40
-Tabel 15 Panjang pasak minimum (beban nominal)	41
-Tabel 16 Panjang pasak minimum (beban maksimum)	42
-Tabel 17 Umur bantalan	43
-Tabel 18 Tegangan, faktor keamanan, dan lendutan plat penekan	46
-Tabel 19 Rekapitulasi hasil perhitungan teknik dasar	52
-Tabel 20 Evaluasi pemenuhan DRO pada desain awal (Model v3)	53
+Tabel 1 Dimensi Envelope	6
+Tabel 2 Dimensi Sub-Sistem / Komponen	7
+Tabel 3 Kandidat Material Awal	12
+Tabel 4 Data masukan perhitungan	17
+Tabel 5 Pemeriksaan jumlah mata rantai	25
+Tabel 6 Ukuran pasak dan alur pasak	28
+Tabel 7 Spesifikasi sekrup pengunci hub	30
+Tabel 8 BOM collar poros	34
+Tabel 9 Perkiraan massa alat	35
+Tabel 10 Momen inersia ekuivalen sistem terhadap poros atas	38
+Tabel 11 Pemeriksaan bantalan 4393N33 pada n = 30 rpm	43
+Tabel 12 Relevansi cabang perhitungan Tugas 6 terhadap alat	44
+Tabel 13 Rekapitulasi hasil perhitungan	45
+Tabel 14 Evaluasi pemenuhan DRO pada desain awal (Model CAD v56)	89
 DAFTAR GAMBAR
-Gambar 1 Diagram Blok Sistem	3
-Gambar 2 Model 3D Tampak Depan	7
-Gambar 3 Model 3D Tampak Depan Samping	8
-Gambar 4 Model 3D Tampak Belakang	8
-Gambar 5 Model 3D Tampak Belakang Samping	8
-Gambar 6 Diagram alir urutan perhitungan teknik dasar	12
-Gambar 7 Skema transmisi dan aliran kacang (tampak samping)	14
-Gambar 8 Rantai dibentangkan: empat plat pada 74 mata; satu putaran poros memindahkan rantai 21 mata	15
-Gambar 9 Geometri sprocket: jarak bagi rantai merupakan tali busur lingkaran jarak bagi	16
-Gambar 10 Diagram benda bebas kacang saat melewati pisau: (a) tampak samping, (b) potongan di zona pisau	19
-Gambar 11 Karakteristik pegas pisau ADJS	20
-Gambar 12 Momen eksentrik pada mata rantai attachment dan reaksi pada pemandu rantai	22
-Gambar 13 Gaya pada rantai utama dan sprocket (satu untai)	24
-Gambar 14 Diagram benda bebas engkol pedal	26
-Gambar 15 Profil torsi poros bawah selama tiga siklus penekanan	27
-Gambar 16 Poros bawah: (a) model pembebanan, (b) diagram benda bebas bidang vertikal, (c) diagram benda bebas bidang horizontal	29
-Gambar 17 SFD, BMD, momen resultan, dan diagram momen puntir poros bawah (garis putus-putus: beban maksimum)	32
-Gambar 18 Poros atas: (a) model pembebanan, (b) diagram benda bebas bidang vertikal, (c) diagram benda bebas bidang horizontal	36
-Gambar 19 SFD, BMD, momen resultan, dan diagram momen puntir poros atas (garis putus-putus: beban maksimum)	39
-Gambar 20 Plat penekan: diagram benda bebas, irisan, SFD, dan BMD (beban nominal)	45
-Gambar 21 Batang ring dudukan pisau: diagram benda bebas, irisan, SFD, dan BMD bidang vertikal (beban nominal)	48
-Gambar 22 Batang dudukan bantalan kiri poros bawah: diagram benda bebas, irisan, SFD, dan BMD bidang vertikal (beban nominal)	50
-Gambar 23 Stabilitas alat terhadap gaya kaki pada pedal (tampak samping)	52
+Gambar 1 Diagram Blok Sistem	4
+Gambar 2 Model 3D Tampak Depan	10
+Gambar 3 Model 3D Tampak Depan Samping	10
+Gambar 4 Model 3D Tampak Belakang	10
+Gambar 5 Model 3D Tampak Belakang Samping	11
+Gambar 6 (a) Skema zona pisau dan (b) diagram benda bebas kacang mete	19
+Gambar 7 Diagram benda bebas plat penekan	19
+Gambar 8 Skema lintasan gaya pada rantai utama	20
+Gambar 9 Diagram benda bebas sprocket atas (gaya akibat rantai utama)	21
+Gambar 10 Diagram benda bebas engkol (pedal)	22
+Gambar 11 Skema kinematika berskala mekanisme pengupas beserta arah kecepatan tangensial pegangan pedal (vh) dan rantai (v)	24
+Gambar 12 Model kurva gaya–deformasi cangkang hingga retak	26
+Gambar 13 Profil daya operator dalam satu putaran engkol pada n = 30 rpm	27
+Gambar 14 Skema penempatan pasak dan collar pada ketiga poros (tidak berskala)	28
+Gambar 15 (a) Penampang sambungan poros–pasak–hub dan (b) diagram benda bebas penampang pasak	29
+Gambar 16 (a) Diagram benda bebas, (b) diagram momen lentur, dan (c) diagram momen puntir poros atas	32
+Gambar 17 (a) Gaya luar pada rangka dan (b) faktor keamanan guling terhadap sudut engkol saat cangkang retak	36
+Gambar 18 (a) Diagram benda bebas, (b) penampang, dan (c) diagram momen lentur plat penekan	39
+Gambar 19 (a) Diagram benda bebas dan (b) diagram momen lentur poros bawah	40
+Gambar 20 Kurva lendutan poros atas dan poros bawah	41
 ARSITEKTUR PRODUK DAN KONFIGURASI SISTEM
 Fungsi Utama Sistem
-Alat pengupas kacang mete berbasis sistem press konveyor rantai berpenggerak pedal duduk (0 VA) dengan drum feeder sinkron ini memiliki satu fungsi utama sebagai berikut: mengonversi kayuhan kaki operator (50 rpm) menjadi gaya tekan kontinu melalui V-rail 90° dan Pisau STAY/ADJS (AISI 304L) untuk menghasilkan 4,07 kg/jam (16,3 kg/4 jam) tanpa merusak biji (kernel) sekaligus menjamin jarak aman pasif tangan–pisau >264 mm dan mencegah paparan langsung CNSL.
-Fungsi utama ini dapat diuraikan menjadi lima fungsi pendukung (sub-functions) yang bersifat berurutan dan saling bergantung: (1) menampung dan mengumpankan satu kacang per plat secara sinkron lewat hopper dan drum feeder; (2) mentransmisikan daya kayuhan pedal lewat rantai tiga tingkat ke konveyor ganda; (3) memusatkan kacang di V-rail 90° dan membelah cangkang lewat Pisau STAY/ADJS; (4) mengembalikan bukaan Pisau ADJS dengan pegas ganda; serta (5) menyalurkan hasil melalui chute gravitasi.
+Alat pengupas kacang mete berbasis sistem press konveyor rantai berpenggerak engkol tangan (0 VA) dengan drum feeder sinkron ini memiliki satu fungsi utama sebagai berikut: mengonversi kayuhan tangan (engkol 30 rpm, rasio 1:1) menjadi gaya tekan kontinu melalui V-guide dan pasangan Pisau Y (AISI 304L) untuk menghasilkan 6,83 kg/jam (27,3 kg/4 jam) tanpa merusak biji (kernel) sekaligus memisahkan tangan operator dari zona pisau secara pasif dan mencegah paparan langsung CNSL.
+Fungsi utama ini dapat diuraikan menjadi lima fungsi pendukung (sub-functions) yang bersifat berurutan dan saling bergantung: (1) menampung dan mengumpankan satu kacang per plat secara sinkron lewat hopper dan drum feeder; (2) mentransmisikan kayuhan tangan (engkol) lewat transmisi rantai dua tingkat ke konveyor ganda; (3) memusatkan kacang di V-guide dan membelah cangkang lewat pasangan Pisau Y; (4) menyesuaikan bukaan V-guide terhadap ukuran kacang dengan pegas ganda; serta (5) menyalurkan hasil melalui chute gravitasi.
 Pembagian Sistem ke dalam Sub-Sistem Utama
 Berdasarkan uraian fungsi pendukung di atas, sistem alat dibagi menjadi lima sub-sistem utama yang masing-masing bertanggung jawab atas satu atau lebih fungsi pendukung tersebut. Pembagian ini konsisten dengan komponen terpilih yang telah diidentifikasi pada Tugas 5.
 Sub-sistem 1
-Rangka Struktural berfungsi sebagai fondasi mekanis yang menopang dan menjaga posisi relatif seluruh sub-sistem lainnya. Sub-sistem ini terdiri dari rangka baja hollow SHS 30×30×2 mm (BJ 37) dengan tinggi kaki 800 mm serta basis kaki pedal depan y ≥ 550 mm dari garis tengah agar aman terhadap guling. Kestabilan rangka menjaga keselarasan poros transmisi, konveyor rantai, dan V-rail 90° terhadap zona pisau agar kualitas kupasan tetap konsisten.
+Rangka Struktural berfungsi sebagai fondasi mekanis yang menopang dan menjaga posisi relatif seluruh sub-sistem lainnya. Sub-sistem ini terdiri dari rangka baja hollow SHS 30×30×2 mm (BJ 37) dengan tinggi kaki 900 mm. Kestabilan rangka menjaga keselarasan poros, rantai konveyor, dan V-guide terhadap zona pisau agar kualitas kupasan tetap konsisten.
 Sub-sistem 2
-Sistem Pengumpan Sinkron (Hopper & Drum Feeder) menyalurkan satu kacang per plat ke zona pembelahan secara teratur, sekaligus bertindak sebagai pelindung geometris yang menjamin jarak tangan–pisau >264 mm (melampaui batas DRO ≥150 mm). Sub-sistem ini terdiri dari hopper corong AISI 304L, drum feeder dua kantong berpenggerak rantai ANSI 25 (21T–37T, 8,93 rpm), serta V-rail 90° dan rel pegas dalam.
+Sistem Pengumpan Sinkron (Hopper & Drum Feeder) menyalurkan satu kacang per plat ke zona pembelahan secara teratur, sekaligus bertindak sebagai pelindung geometris yang menjamin jarak tangan–pisau (batas DRO ≥150 mm). Sub-sistem ini terdiri dari hopper corong AISI 304L, drum feeder 1 kantong (Ø100 × 50 mm) berpenggerak rantai ANSI 40 (16T–16T, 30 rpm), serta V-guide dan rel pegas dalam.
 Sub-sistem 3
-Sistem Penggerak Pedal & Konveyor Rantai mengonversi kayuhan duduk 50 rpm (0 VA) menjadi gerak tekan kontinu menuju zona pisau pembelah. Komponennya meliputi crank arm 30×10×170 mm, rantai ANSI 40 (17T–54T), konveyor ganda ANSI 50 (21T–21T, 87,46 mm/s) berisi 4 press plate AISI 304L (4×25 mm) di atas chain guide UHMW-PE. Daya ditopang poros 45C8 (Ø25 mm bawah, Ø20 mm atas/pedal) dan bantalan UCP205/UCP204, menghasilkan gaya tekan aman pada beban nominal 390,5 N hingga maksimum 830 N dengan gaya kaki 81,2–166,1 N.
+Sistem Penggerak Engkol Tangan & Konveyor Rantai mengonversi putaran engkol tangan 30 rpm (0 VA) menjadi gerak tekan kontinu menuju zona pisau pembelah. Komponennya meliputi lengan engkol (crank arm) R = 165 mm pada poros atas (rasio 1:1) dan konveyor ganda ANSI 50 (2 × 84 mata, 21T–21T, 0,167 m/s) berisi 4 plat penekan AISI 304L 192 × 25 × 4 mm. Daya ditopang tiga poros Ø20 mm AISI 1045 / S45C, 6 bantalan 4393N33 (ekuivalen lokal KP004), 6 collar DIN 705 A 20, dan 7 pasak 6 × 6 × 22 mm; gaya tekan 390,5 N dicapai dengan gaya engkol puncak 126,0 N.
 Sub-sistem 4
-Mekanisme Pembelah berfungsi melakukan pembelahan cangkang secara selektif tanpa merusak biji. Sub-sistem ini terdiri dari pasangan Pisau STAY dan Pisau ADJS berhadapan berbahan AISI 304L dengan dua pegas sejajar SWG 10 stainless steel (k = 42,29 N/mm) pada V-rail 90°. Konfigurasi Pisau STAY dan Pisau ADJS berpegas ganda memungkinkan penetrasi serentak dari dua sisi cangkang secara adaptif, sehingga mengurangi risiko tekanan tunggal yang dapat menghancurkan biji [1].
+Mekanisme Pembelah berfungsi melakukan pembelahan cangkang secara selektif tanpa merusak biji. Sub-sistem ini terdiri dari pasangan Pisau Y berhadapan dari plat strip AISI 304L 4 × 50 mm, dipadukan dengan V-guide yang ditopang dua pegas tekan (OD 23–25 mm, L 38–50 mm). Konfigurasi pasangan Pisau Y dengan V-guide berpegas ganda memungkinkan penetrasi serentak dari dua sisi cangkang secara adaptif, sehingga mengurangi risiko tekanan tunggal yang dapat menghancurkan biji [1].
 Sub-sistem 5
 Sistem Penampung Output berfungsi mengarahkan campuran biji dan serpihan cangkang keluar dari zona pisau dan menampungnya untuk diproses lebih lanjut. Sub-sistem ini terdiri dari chute output miring berbahan Stainless Steel AISI 304L tahan korosi CNSL yang terpasang di bawah zona pisau.
 Hubungan Antar Sub-Sistem
-Hubungan fungsional antar sub-sistem mengikuti alur linier satu arah untuk aliran material (kacang mete → produk kupasan), serta aliran daya mekanis terpadu (pedal → ANSI 40 → konveyor ANSI 50 & drum feeder ANSI 25 → Pisau STAY/ADJS → chute gravitasi). Rangka struktural berperan sebagai sub-sistem pasif yang mengikat dan menstabilkan seluruh sub-sistem lainnya tanpa secara aktif terlibat dalam aliran energi atau material.
-Ketergantungan kritis antar sub-sistem yang perlu diperhatikan dalam perancangan detail adalah sebagai berikut. Posisi V-rail 90° dan lintasan press plate harus selaras secara geometris dengan celah Pisau STAY/ADJS. Ketidakselarasan sekecil apapun akan menyebabkan pisau tidak mengenai titik optimal pada cangkang dan meningkatkan persentase biji pecah. Rasio reduksi rantai ANSI 40 (17T–54T) dan ANSI 50 harus mencukupi beban nominal 390,5 N hingga maksimum 830 N agar gaya injak tetap ergonomis dan kapasitas 16,3 kg/4 jam terjaga. Pegas harus cukup kuat untuk menyesuaikan ukuran cangkang saat proses pengupasan. Dua pegas SWG 10 pada Pisau ADJS (k = 42,29 N/mm) mengembalikan bukaan pisau antar-plat (21,49 plat/menit) tanpa menimbulkan tegangan berlebih.
+Hubungan fungsional antar sub-sistem mengikuti alur linier satu arah untuk aliran material (kacang mete → produk kupasan), serta aliran daya mekanis terpadu (engkol tangan → poros atas → konveyor ANSI 50 & drum feeder via ANSI 40 → Pisau Y → chute gravitasi). Rangka struktural berperan sebagai sub-sistem pasif yang mengikat dan menstabilkan seluruh sub-sistem lainnya tanpa secara aktif terlibat dalam aliran energi atau material.
+Ketergantungan kritis antar sub-sistem yang perlu diperhatikan dalam perancangan detail adalah sebagai berikut. Posisi V-guide dan lintasan plat penekan harus selaras secara geometris dengan celah pasangan Pisau Y. Ketidakselarasan sekecil apapun akan menyebabkan pisau tidak mengenai titik optimal pada cangkang dan meningkatkan persentase biji pecah. Engkol R = 165 mm dan sprocket utama 21T (rp = 53,26 mm) memberi keuntungan mekanis 3,10, sehingga gaya fraktur 390,5 N cukup dilawan gaya engkol puncak 126,0 N dan kapasitas 27,3 kg/4 jam terjaga. Pegas harus cukup kuat untuk menyesuaikan ukuran cangkang saat proses pengupasan. Dua pegas tekan pada V-guide mengembalikan bukaan pemandu antar-plat (30 plat/menit pada 30 rpm) tanpa menimbulkan tegangan berlebih.
 Diagram Arsitektur Produk
 Diagram blok sistem alat pengupas mete disajikan pada Gambar 1 berikut. Diagram menunjukkan aliran material, gaya/energi, serta hubungan antar sub-sistem.
 Gambar 1 Diagram Blok Sistem
 Logika Penyusunan Konfigurasi
 Konfigurasi sistem disusun berdasarkan empat prinsip logis yang berakar pada DRO dan kajian literatur Tugas 3.
 Prinsip pemisahan zona operator dari zona kerja pisau.
-Hopper dan drum feeder (Sub-sistem 2) diletakkan di hulu atas zona pisau (Sub-sistem 4) untuk menjamin jarak geometris tangan–pisau >264 mm sehingga operator tidak dapat menjangkau pisau aktif. Ini adalah implementasi desain by design, bukan sekadar prosedur operasional.
+Hopper dan drum feeder (Sub-sistem 2) diletakkan di hulu atas zona pisau (Sub-sistem 4) untuk memisahkan tangan dari pisau secara geometris (target DRO ≥ 150 mm) sehingga operator tidak dapat menjangkau pisau aktif. Ini adalah implementasi desain by design, bukan sekadar prosedur operasional.
 Prinsip keandalan mekanis tanpa ketergantungan listrik (0 VA).
-Berbeda dari mesin bermotor yang memerlukan motor dan panel kendali, Konsep A (Model v3) memakai transmisi rantai-sproket standar ANSI 40/50/25 berpenggerak pedal duduk (0 VA) yang andal di bengkel lokal. Minimisasi komponen aktif secara langsung meningkatkan keandalan alat dan mengurangi kebutuhan perawatan, yang menjadi kriteria penting bagi pengguna UMKM di Desa Kudi.
+Berbeda dari mesin bermotor yang memerlukan motor dan panel kendali, Konsep A (Model CAD v56) memakai transmisi rantai-sproket standar ANSI 50/40 berpenggerak engkol tangan (0 VA) yang andal di bengkel lokal. Minimisasi komponen aktif secara langsung meningkatkan keandalan alat dan mengurangi kebutuhan perawatan, yang menjadi kriteria penting bagi pengguna UMKM di Desa Kudi.
 Prinsip orientasi kupas berbasis data mekanis.
-V-guide (V-rail 90°, Sub-sistem 2) memposisikan kacang mete dengan sumbu longitudinal sejajar arah tekan press plate, karena data pengujian mekanis menunjukkan bahwa orientasi ini membutuhkan gaya fraktur paling rendah (390,50 N) dibandingkan orientasi lainnya [1]. Orientasi ini menjaga beban nominal 390,5 N (diuji hingga batas atas kukus 830 N) sehingga gaya injak pedal duduk tetap ringan (81,2 N nominal) dalam operasi 4 jam.
+V-guide (Sub-sistem 2) memposisikan kacang mete dengan sumbu longitudinal sejajar arah tekan press plate, karena data pengujian mekanis menunjukkan bahwa orientasi ini membutuhkan gaya fraktur paling rendah (390,50 N) dibandingkan orientasi lainnya [1]. Orientasi ini menjaga gaya fraktur pada 390,5 N sehingga gaya engkol puncak hanya 126,0 N dan bekerja sesaat (0,022 s per putaran) dalam operasi 4 jam.
 Prinsip aliran material kontinu dan gravitasi satu arah.
-Kacang mengalir satu arah dari hopper melalui drum feeder sinkron (1 kacang/plat), didorong kontinu oleh 4 press plate melewati Pisau STAY/ADJS (16,3 kg/4 jam), lalu jatuh gravitasi ke chute. Konfigurasi ini menyederhanakan sistem secara signifikan dan memastikan alat dapat beroperasi tanpa sumber energi tambahan selain tenaga operator.
+Kacang mengalir satu arah dari hopper melalui drum feeder sinkron (1 kacang/plat), didorong kontinu oleh 4 plat penekan melewati pasangan Pisau Y (27,3 kg/4 jam), lalu jatuh gravitasi ke chute. Konfigurasi ini menyederhanakan sistem secara signifikan dan memastikan alat dapat beroperasi tanpa sumber energi tambahan selain tenaga operator.
 TATA LETAK, DIMENSI AWAL, DAN MODEL CAD 3D
 Tata Letak Komponen Utama
-Tata letak komponen alat pengupas kacang mete disusun berdasarkan dua prinsip utama yang telah ditetapkan dalam arsitektur produk: prinsip aliran material kontinu satu arah (pengumpanan gravitasi ke konveyor horizontal lalu jatuh ke chute) dan prinsip pemisahan zona operator dari zona pisau (operator di depan pedal, jarak tangan–pisau >264 mm melalui hopper dan drum feeder).
+Tata letak komponen alat pengupas kacang mete disusun berdasarkan dua prinsip utama yang telah ditetapkan dalam arsitektur produk: prinsip aliran material kontinu satu arah (pengumpanan gravitasi ke konveyor horizontal lalu jatuh ke chute) dan prinsip pemisahan zona operator dari zona pisau (operator di sisi engkol, tangan terpisah dari pisau melalui hopper dan drum feeder).
 Susunan komponen utama mengikuti alur daya pedal dan aliran material kontinu:
-Di bagian bawah-depan terdapat pedal duduk dan crank arm (30×10×170 mm) pada basis kaki rangka y ≥ 550 mm yang digerakkan operator pada 50 rpm menuju rantai reduksi ANSI 40 (17T–54T).
-Pada badan tengah rangka terpasang poros bawah (Ø25 mm, UCP205) dan poros atas (Ø20 mm, UCP204) yang menggerakkan konveyor rantai ganda horizontal ANSI 50 (21T–21T) dengan 4 press plate di atas chain guide UHMW-PE.
-Di hulu atas konveyor terpasang hopper corong AISI 304L (tinggi 172 mm) dan drum feeder dua kantong (Ø92 mm, ANSI 25 21T–37T, 8,93 rpm) berjarak >264 mm dari zona pisau. Hopper mudah dijangkau dari posisi duduk sekaligus memisahkan tangan operator dari zona pemotongan secara pasif.
-Di sepanjang lintasan konveyor terpasang V-rail 90° dan rel pegas dalam (AISI 304L) yang menstabilkan orientasi longitudinal kacang sebelum didorong press plate menuju zona pisau.
-Pada zona pembelahan (panjang efektif 130 mm) terpasang Pisau STAY tetap dan Pisau ADJS berpegas ganda (2× SWG 10 SS, k = 42,29 N/mm) yang membelah cangkang saat press plate melintas.
+Di sisi kanan poros atas terpasang lengan engkol tangan (crank arm, R = 165 mm, plat 10 × 33 × 300 mm) pada ujung persegi 14 × 14 mm yang diputar operator pada 30 rpm dengan rasio langsung 1:1.
+Pada rangka terpasang poros atas dan poros bawah Ø20 mm (jarak sumbu 500 mm, bantalan 4393N33 / KP004) yang menggerakkan konveyor rantai ganda vertikal ANSI 50 (21T–21T, 2 × 84 mata) dengan 4 plat penekan.
+Di bagian atas terpasang hopper AISI 304L (bibir hopper ±1.110 mm dari lantai) dan drum feeder satu kantong (Ø100 × 50 mm) pada poros pendek 450 mm, diputar rantai ANSI 40 (16T–16T, 30 rpm). Hopper mudah dijangkau dari posisi duduk sekaligus memisahkan tangan operator dari zona pemotongan secara pasif.
+Di sepanjang lintasan konveyor terpasang V-guide (AISI 304L) yang menstabilkan orientasi longitudinal kacang sebelum didorong press plate menuju zona pisau.
+Pada zona pembelahan terpasang pasangan Pisau Y (plat strip AISI 304L 4 × 50 mm) yang membelah cangkang saat plat penekan melintas.
 Di bawah zona pisau, chute output miring AISI 304L mengarahkan campuran biji dan cangkang secara gravitasi ke wadah penampung.
-Seluruh sub-sistem ditopang rangka baja hollow SHS 30×30×2 mm (tinggi kaki 800 mm, massa total alat 39,7 kg).
+Seluruh sub-sistem ditopang rangka baja hollow SHS 30×30×2 mm (dimensi luar 400 × 300 × 900 mm, perkiraan massa total alat 33,9 kg).
 Dimensi Global Alat
 Dimensi envelope global alat (kotak pembatas terluar) adalah sebagai berikut:
 Tabel 1 Dimensi Envelope
 Parameter | Nilai Awal | Keterangan
-Panjang total (termasuk basis pedal) | [TBD — Konfirmasi CAD v3.1 Adib] | Basis depan pedal y ≥ 550 mm dari garis tengah
-Lebar total | [TBD — Konfirmasi CAD v3.1 Adib] | Konfirmasi lebar rangka + chute output
-Tinggi total (kaki + drum + hopper) | [TBD — Konfirmasi CAD v3.1 Adib] | Kaki 800 mm + drum Ø92 mm + hopper 172 mm (cek ≤100 cm DRO)
-Massa total alat | 39,7 kg | Dari CAD Model v3 (≤60 kg DRO)
-Jarak aman tangan–pisau | >264 mm | Melalui hopper & drum feeder (≥150 mm DRO)
-Kecepatan konveyor utama | 87,46 mm/s | Konveyor rantai ganda ANSI 50 (21,49 plat/menit)
+Panjang total (termasuk engkol) | [TBD — Konfirmasi CAD v56 Adib] | Rangka 400 mm + proyeksi engkol kanan; batas DRO ≤ 800 mm
+Lebar total | [TBD — Konfirmasi CAD v3.1 Adib] | Lebar rangka; memenuhi batas DRO ≤ 600 mm
+Tinggi total (rangka / bibir hopper) | [TBD — Konfirmasi CAD v3.1 Adib] | Rangka ≤ 1.000 mm; bibir hopper +110 mm di atas batas DRO (opsi pangkas hopper)
+Massa total alat | ±33,9 kg | Perkiraan analitis v56 (≤60 kg DRO); konfirmasi Inspect Properties CAD
+Jarak aman tangan–pisau | TBD — Konfirmasi CAD v56 Adib | Melalui hopper & drum feeder (≥150 mm DRO)
+Kecepatan konveyor utama | 0,167 m/s | Konveyor rantai ganda ANSI 50 pada 30 rpm (30 plat/menit)
 Dimensi Awal Komponen dan Sub-Sistem
 Tabel 2 Dimensi Sub-Sistem / Komponen
 Sub-sistem / Komponen | Dimensi Awal
-Rangka utama (SHS 30×30×2 mm) | Tinggi kaki 800 mm; jarak sumbu poros utama 420 mm; basis pedal y ≥ 550 mm
-Lengan engkol pedal (Crank arm) | 30 × 10 × 170 mm (kayuhan duduk 50 rpm)
-Transmisi rantai 3 tingkat | ANSI 40 (17T–54T, 94 mata), 2× ANSI 50 (21T–21T, 74 mata), ANSI 25 (21T–37T, 72 mata)
-Poros transmisi & bantalan | Poros bawah Ø25 mm (UCP205); poros atas & pedal Ø20 mm (UCP204)
-Press plate (4 unit) | 4 × 25 mm (revisi CAD v3.1 dari 4 × 20 mm, AISI 304L)
-Pengumpan (Hopper & Drum feeder) | Drum Ø92 mm (2 kantong, 8,93 rpm); tinggi hopper 172 mm
-Zona pisau & pemandu | Panjang pisau efektif 130 mm; V-rail 90°; 2× pegas SWG 10 SS (k = 42,29 N/mm)
-Pemandu rantai (Chain guide) | Profil UHMW-PE sepanjang zona tekan 130 mm
+Rangka utama (SHS 30×30×2 mm) | Dimensi luar 400 × 300 × 900 mm; jarak sumbu poros atas–bawah 500 mm; Fe 360 / BJ 37
+Lengan engkol tangan (Crank arm) | R = 165 mm; plat 10 × 33 × 300 mm; ujung persegi 14 × 14 mm; gagang Ø20 mm (30 rpm)
+Transmisi rantai 2 tingkat | 2× ANSI 50-1 (21T–21T, 84 mata/untai, x = 500 mm); ANSI 40-1 (16T–16T, 38 mata, x = 139,7 mm)
+Poros transmisi & bantalan | 3 poros Ø20 mm AISI 1045 (500, 500, 450 mm); 6× bantalan 4393N33 / KP004 (baut M8); 7× pasak 6 × 6 × 22 mm
+Press plate (4 unit) | 192 × 25 × 4 mm AISI 304L (σ = 41,5 MPa; ny = 4,10)
+Pengumpan (Hopper & Drum feeder) | Drum Ø100 × 50 mm (1 kantong, 30 rpm); hopper, V-guide, dan chute plat SS304 1 mm
+Zona pisau & pemandu | 2× Pisau Y (plat strip AISI 304L 4 × 50 mm); V-guide dengan 2 pegas tekan (CAD OD 23 L 38 mm; beli OD 25 L 50 mm)
+Pengunci aksial & pengencang | 6× collar DIN 705 A 20 (Ø20 × Ø32 × 14 mm); baut M5/M6/M8 dan set screw M6 ISO 4026
 Ruang Gerak, Akses Operasi, Perawatan, dan Keselamatan
 Ruang Gerak
-Empat press plate pada konveyor rantai ganda ANSI 50 bergerak horizontal (87,46 mm/s) mendorong kacang dari drum feeder melewati V-rail 90° menuju Pisau STAY/ADJS.
+Empat plat penekan pada konveyor rantai ganda ANSI 50 bergerak vertikal ke bawah (0,167 m/s) mendorong kacang dari drum feeder melewati V-guide menuju pasangan Pisau Y.
 Akses Operasi
-Operator duduk di depan basis pedal (y ≥ 550 mm) mengayuh pada 50 rpm (gaya injak 81,2 N nominal / 166,1 N maks.) sambil mengisi hopper dari satu posisi tanpa berpindah. Jarak horizontal dari tepi rangka ke titik optimal duduk operator sekitar 300–400 mm, sesuai zona kerja nyaman untuk posisi duduk.
+Operator berdiri atau semi-duduk di sisi engkol dan memutar engkol tangan pada 30 rpm (gaya engkol puncak 126,0 N selama 0,022 s per putaran) sambil mengisi hopper dari satu posisi tanpa berpindah. Sumbu engkol berada ±689 mm dari lantai dengan lintasan pegangan 524–854 mm, sesuai zona kerja tangan untuk posisi berdiri atau semi-duduk.
 Akses Perawatan
-Komponen kontak pangan (Pisau STAY/ADJS, V-rail 90°, press plate, hopper, drum feeder, chute) serta titik pelumasan dan penyetelan tegangan rantai ANSI 40/50/25 dapat diakses tanpa membongkar rangka. Pisau STAY/ADJS dan pegas SWG 10 dapat dilepas untuk pembersihan atau penggantian menggunakan kunci pas standar. Hopper dipasang dengan baut L M6 sehingga dapat dilepas dengan mudah menggunakan kunci L yang sesuai untuk pembersihan setelah operasi.
+Komponen kontak pangan (pasangan Pisau Y, V-guide, plat penekan, hopper, drum feeder, chute) serta titik pelumasan dan penyetelan tegangan rantai ANSI 50/40 dapat diakses tanpa membongkar rangka. Pasangan Pisau Y dan pegas V-guide dapat dilepas untuk pembersihan atau penggantian menggunakan kunci pas standar. Hopper dipasang dengan baut L M6 sehingga dapat dilepas dengan mudah menggunakan kunci L yang sesuai untuk pembersihan setelah operasi.
 Keselamatan
-Jarak tangan operator ke zona pisau aktif dijamin secara geometris >264 mm melalui tinggi hopper (172 mm) dan drum feeder (Ø92 mm), melampaui batas DRO ≥150 mm. Hopper berperan sekaligus sebagai pelindung operator dari bahaya CNSL karena mengurangi kontak langsung tangan dengan cangkang kacang mete. Chute output menutup bagian bawah zona pisau dan rantai berhenti seketika saat kayuhan dihentikan, mencegah serpihan cangkang maupun kontak tak terkendali.
+Tangan operator dipisahkan dari zona pisau aktif secara geometris oleh hopper dan drum feeder (target DRO ≥ 150 mm; nilai CAD v56 dikonfirmasi pada Tabel 1). Hopper berperan sekaligus sebagai pelindung operator dari bahaya CNSL karena mengurangi kontak langsung tangan dengan cangkang kacang mete. Chute output menutup bagian bawah zona pisau dan rantai berhenti seketika saat putaran engkol dihentikan, mencegah serpihan cangkang maupun kontak tak terkendali.
 Model 3D
 Gambar 2 Model 3D Tampak Depan
 Gambar 3 Model 3D Tampak Depan Samping
 Gambar 4 Model 3D Tampak Belakang
 Gambar 5 Model 3D Tampak Belakang Samping
 Hubungan Model 3D dengan Konsep Terpilih
-Model CAD 3D yang dikembangkan merupakan perwujudan geometrik langsung dari Konsep A yang terpilih melalui evaluasi MADM pada Tugas 5. Seluruh elemen konseptual yang menjadi keunggulan Konsep A terefleksikan dalam model 3D: konveyor rantai berpenggerak pedal duduk 0 VA dengan transmisi standar ANSI 40/50/25, hopper dan drum feeder yang menjamin jarak aman >264 mm by design (mendukung keselamatan terstruktur), pasangan Pisau STAY/ADJS berpegas ganda dengan V-rail 90° (WKR ≥70%, 16,3 kg/4 jam), serta seluruh zona kontak pangan dari AISI 304L.
+Model CAD 3D yang dikembangkan merupakan perwujudan geometrik langsung dari Konsep A yang terpilih melalui evaluasi MADM pada Tugas 5. Seluruh elemen konseptual yang menjadi keunggulan Konsep A terefleksikan dalam model 3D: konveyor rantai berpenggerak engkol tangan 0 VA dengan transmisi standar ANSI 50/40, hopper dan drum feeder yang memisahkan tangan dari pisau by design (mendukung keselamatan terstruktur), pasangan Pisau Y dengan V-guide berpegas ganda (target WKR ≥70%, 27,3 kg/4 jam), serta seluruh zona kontak pangan dari AISI 304L.
 PEMILIHAN MATERIAL AWAL
 Pemilihan material awal dilakukan berdasarkan empat kriteria yang diterapkan secara bersamaan: (1) kesesuaian fungsi dan beban kerja komponen; (2) ketahanan terhadap lingkungan kerja, khususnya paparan Cashew Nut Shell Liquid (CNSL); (3) kemudahan pengadaan dan fabrikasi; serta (4) kesesuaian dengan anggaran biaya yang telah ditetapkan dalam Rencana Anggaran Biaya (RAB) proyek.
 Seluruh komponen dikelompokkan ke dalam dua kategori berdasarkan tingkat paparannya terhadap CNSL. Kategori pertama adalah komponen zona kontak yang bersentuhan langsung dengan kacang mete dan cangkangnya, sehingga harus mampu menahan sifat korosif CNSL yang mengandung senyawa fenolat aktif seperti anacardic acid. Kategori kedua adalah komponen struktural yang tidak berkontak langsung dengan bahan baku, sehingga prioritasnya beralih ke kekuatan mekanis, kemudahan fabrikasi, dan efisiensi biaya.
-Pemilihan kandidat material mengacu pada standar teknik dan parameter massa jenis untuk menjaga massa total alat tetap di bawah batas DRO (≤ 60 kg). Baja tahan karat austenitik AISI 304L (ASTM A240, massa jenis ρ ≈ 7,93–8,00 g/cm³) dipilih pada seluruh komponen zona kontak pangan dan pisau karena ketahanan korosi tingginya terhadap asam fenolat CNSL serta sifat mampu bentuk dan mampu las yang baik tanpa sensitisasi batas butir. Baja struktural karbon rendah BJ 37 / ASTM A36 dan baja karbon menengah 45C8 / AISI 1045 (ρ ≈ 7,85 g/cm³) digunakan pada rangka berongga, poros, serta komponen transmisi non-kontak karena kekuatan luluh tinggi, kemudahan pemesinan dan pengelasan, serta harga ekonomis. Sementara itu, polimer rekayasa UHMW-PE (ASTM D4020, ρ ≈ 0,93–0,94 g/cm³) digunakan pada rel pemandu rantai karena bobotnya ringan, koefisien gesek rendah, dan tahan aus tanpa pelumasan berlebih.
+Pemilihan kandidat material mengacu pada standar teknik dan parameter massa jenis untuk menjaga massa total alat tetap di bawah batas DRO (≤ 60 kg). Baja tahan karat austenitik AISI 304L (ASTM A240, massa jenis ρ ≈ 7,93–8,00 g/cm³) dipilih pada seluruh komponen zona kontak pangan dan pisau karena ketahanan korosi tingginya terhadap asam fenolat CNSL serta sifat mampu bentuk dan mampu las yang baik tanpa sensitisasi batas butir. Baja struktural karbon rendah BJ 37 / ASTM A36 dan baja karbon menengah 45C8 / AISI 1045 (ρ ≈ 7,85 g/cm³) digunakan pada rangka berongga, poros, serta komponen transmisi non-kontak karena kekuatan luluh tinggi, kemudahan pemesinan dan pengelasan, serta harga ekonomis. Model CAD v56 tidak lagi memakai pemandu rantai UHMW-PE maupun karet peredam. Total RAB material dan komponen sesuai Tabel 3 adalah Rp 5.487.240, di bawah pagu anggaran Rp 5.500.000 pada Tugas 1.
 Daftar Komponen Utama dan Kandidat Material Awal
 Tabel 3 merangkum seluruh komponen utama beserta kandidat material, spesifikasi dimensi aktual dari RAB, dan harga satuan referensi.
 Tabel 3 Kandidat Material Awal
 No | Komponen | Kandidat Material | Spesifikasi (dari RAB) | Harga Satuan | Paparan CNSL
-1 | Rangka utama (besi hollow) | Baja Struktural BJ 37 | SHS 30×30×2 mm (kaki 800 mm, basis y ≥ 550 mm) | Rp 160.000/batang | Tidak langsung
-2 | Lengan engkol & pedal (crank arm) | Baja Struktural BJ 37 | Pelat 30×10×170 mm & pedal duduk | [Konfirmasi RAB v3] | Tidak langsung
-3 | Pisau STAY & Pisau ADJS | Baja Tahan Karat AISI 304L | Custom pelat AISI 304L (zona 130 mm) | [Konfirmasi RAB v3] | Langsung
-4 | Press plate (4 unit) | Baja Tahan Karat AISI 304L | 4×25 mm AISI 304L anil (revisi CAD v3.1) | [Konfirmasi RAB v3] | Langsung
-5 | V-rail 90° & rel pegas dalam | Baja Tahan Karat AISI 304L | Pelat AISI 304L + 2 pegas rel (stopper δ ≤ 9,1 mm) | [Konfirmasi RAB v3] | Langsung
-6 | Hopper & drum feeder (2 kantong) | Baja Tahan Karat AISI 304L | Hopper 172 mm & drum Ø92 mm AISI 304L | [Konfirmasi RAB v3] | Langsung
-7 | Chute output | Baja Tahan Karat AISI 304L | Plat 304L 1 mm | Rp 367.000/lembar | Langsung
-8 | Pegas Pisau ADJS (2 unit) | Kawat Pegas Stainless Steel (SWG 10) | SWG 10 SS, k = 42,29 N/mm (2× paralel) | [Konfirmasi RAB v3] | Tidak langsung
-9 | Poros utama & poros pedal | Baja Karbon 45C8 (≈ AISI 1045) | Ø25 mm bawah (revisi CAD v3.1), Ø20 mm atas & pedal | [Konfirmasi RAB v3] | Tidak langsung
-10 | Sproket, rantai ANSI 40/50/25 & bantalan UCP | Baja Karbon Standar (dilindungi dari cipratan CNSL) | ANSI 40/50/25 + UCP205 (bawah) & UCP204 (atas/pedal) | [Konfirmasi RAB v3] | Tidak langsung
-11 | Chain guide & baut pengencang | UHMW-PE + Baut Stainless / Baja Karbon | Chain guide UHMW-PE 130 mm + pasak 10×8/8×7 & baut standar | [Konfirmasi RAB v3] | Tidak langsung
-12 | Karet peredam (rubber damper) | Karet Sintetis (beli jadi) | Damper standar | Rp 25.000/buah | Tidak langsung
+1 | Rangka utama (besi hollow) | Baja Struktural Fe 360 / BJ 37 | SHS 30×30×2 mm × 6 m (rangka 400×300×900 mm, ±8,92 m) | Rp 150.500/batang (2 batang) | Tidak langsung
+2 | Lengan engkol tangan (crank arm) | Baja Karbon S45C | Plat 10×33×300 mm (R = 165 mm) + gagang Ø20 mm dari sisa poros | Rp 30.000/potong | Tidak langsung
+3 | Pisau Y (2 unit) | Baja Tahan Karat AISI 304L | Plat strip SS304 4×50×500 mm | Rp 160.000/batang | Langsung
+4 | Plat penekan (4 unit) | Baja Tahan Karat AISI 304L | Plat strip 4×25×1000 mm (dipotong 4× 192×25×4 mm) | Rp 185.000/batang | Langsung
+5 | Hopper, drum feeder, V-guide & chute | Baja Tahan Karat AISI 304L | Plat SS304 1 mm, lembar 1220×2440 mm | Rp 1.485.000/lembar | Langsung
+6 | Poros atas, bawah & drum (3 unit) | Baja Karbon AISI 1045 / S45C bersertifikat | As Ø20 mm × 6 m (terpakai 1.450 mm) | Rp 374.400/batang | Tidak langsung
+7 | Rantai konveyor ANSI 50 & attachment K1 | Baja Karbon Standar | RS50-1 10 ft (2×84 mata) + 8 connecting link K1 | Rp 489.000/roll; K1 Rp 26.000/buah | Tidak langsung
+8 | Rantai drum ANSI 40 & sproket RS40 16T | Baja Karbon Standar | RS40-1 10 ft (38 mata) + 2 sproket 16T | Rp 320.000/roll; sproket Rp 34.000/buah | Tidak langsung
+9 | Sproket utama ANSI 50 21T (4 unit) | Baja Karbon Standar | RS50-1 21T, bore Ø20 mm + alur pasak 6 mm | Rp 89.570/buah | Tidak langsung
+10 | Bantalan Ø20 mm (6) & shaft collar (6) | Paduan logam & baja standar | KP004 Ø20 mm (ek. 4393N33) + collar DIN 705 A 20 | Rp 34.000/buah; collar Rp 70.000/buah | Tidak langsung
+11 | Pasak 6×6×22 mm (7) & pegas V-guide (2) | Baja pasak DIN 6885 & baja pegas | Spi 6×6×300 mm + pegas kawat Ø4 mm OD 25 L 50 mm | Rp 60.000/batang; pegas Rp 57.000/buah | Tidak langsung
+12 | Fastener M5/M6/M8, set screw & bahan las | SS304 / baja; elektroda NSN-308 & RD-260 | Baut, mur, ring, set screw sesuai BOM 3D; kawat las, dempul, amplas | Fastener Rp 119.060; las & finishing Rp 488.500 (total) | Sebagian langsung
 PERHITUNGAN UMUM ALAT
-Perhitungan teknik dasar dilakukan untuk memeriksa kelayakan awal rancangan mesin pengupas kacang mete konveyor rantai berpenggerak pedal (model v3) dari sisi kapasitas, kinematika, gaya, daya, kekuatan elemen mesin, dan kestabilan rangka. Perhitungan ini disusun sebagai preliminary design check: hasilnya dipakai untuk menetapkan ukuran komponen sebelum masuk ke desain rinci. Setiap rumus diambil dari empat buku acuan, yaitu Khurmi dan Gupta [2], Beer dkk. [3], Sadhu Singh [4], dan Meriam dan Kraige [5].
-Pendekatan perhitungan yang relevan mencakup kapasitas produksi, kebutuhan daya, kinematika transmisi, statika struktur, mekanika kekuatan bahan, dan elemen mesin. Sebaliknya, analisis dinamika impak tidak diterapkan karena konveyor bergerak kuasi-statik pada kecepatan rendah (87,46 mm/s), sedangkan pendekatan termodinamika, mekanika fluida, dan perpindahan panas tidak relevan karena pembelahan cangkang berlangsung secara mekanis murni pada suhu ruang tanpa fluida kerja bertekanan maupun proses termal.
-Urutan perhitungan ditunjukkan pada Gambar 6: kapasitas proses, kinematika penggerak, gaya pada plat penekan, tarikan rantai dan torsi, poros, pasak, bantalan, pegas, plat penekan, dan rangka. Urutan ini dipakai karena hasil setiap langkah menjadi masukan langkah berikutnya, sehingga pembaca dapat mengikuti alur dari kebutuhan operasi menuju ukuran komponen.
-Gambar 6 Diagram alir urutan perhitungan teknik dasar
-Seluruh perhitungan memakai dua kasus beban. Kasus nominal memakai gaya tekan rata-rata kacang lokal pada orientasi sejajar sumbu panjang (orientasi D), karena drum dan talang membuat kacang masuk ke pisau dalam posisi tegak. Kasus maksimum memakai batas atas gaya pecah kacang kukus dari literatur. Ukuran komponen ditetapkan dengan beban nominal yang dikalikan faktor kejut, lalu diperiksa terhadap beban maksimum. Rantai bergerak dengan kecepatan hampir konstan, sehingga gaya inersia diabaikan dan seluruh analisis gaya memakai kesetimbangan statis [5]. Data masukan dirangkum pada Tabel 4 dan sifat bahan pada Tabel 5.
-Tabel 4 Data masukan dan asumsi perhitungan
-Besaran | Simbol | Nilai | Sumber
-Massa kacang rata-rata | m | 5,42 g | Sudaryanto dkk. [1]
-Gaya tekan kacang orientasi D (nominal) | FD | 390,5 N | Sudaryanto dkk. [1]
-Gaya pecah kacang kukus, batas atas (maksimum) | Fmaks | 830 N | Sanchez dkk. [6]
-Koefisien gesek kacang–stainless | μ | 0,59 | Sudaryanto dkk. [1]
-Target kapasitas desain | Q | 4 kg/jam | DRO ≥ 2 kg/jam
-Efisiensi isi kantong drum | ηisi | 0,70 | asumsi
-Putaran kayuh / panjang engkol | np / Le | 50 rpm / 170 mm | asumsi kayuh duduk
-Rantai utama | – | ANSI 50 (10B), p = 15,875 mm, 74 mata, 2 untai | model CAD v3
-Sprocket utama | z | 21 gigi, jarak sumbu x = 420 mm | model CAD v3
-Jumlah plat penekan | nplat | 4 buah | model CAD v3
-Panjang zona pisau | Lp | 130 mm | model CAD v3
-Rantai drum | – | ANSI 25, 21T → 37T, x = 135,6 mm | model CAD v3
-Rantai pedal | – | ANSI 40 (08B), 17T → 54T | dihitung pada bagian 2
-Panjang poros / jarak bantalan | – | 450 mm / 370 mm | model CAD v3
-Massa per meter rantai ANSI 50 / 40 / 25 | m | 1,0 / 0,64 / 0,14 kg/m | katalog rantai
-Gesek bantalan (batas atas) | μb | 0,3 | Meriam Tabel D/1 [5]
-Gesek pemandu rantai UHMW | μg | 0,15 | Meriam Tabel D/1 [5], dibulatkan ke atas
-Sifat bahan setiap komponen diambil dari buku acuan dan dirangkum pada Tabel 5.
-Tabel 5 Sifat bahan yang dipakai
-Bahan | Penggunaan | σu (MPa) | σy (MPa) | E (GPa) | G (GPa) | Sumber
-Baja karbon 45C8 (≈ AISI 1045) | poros | 610 | 350 | 200 | 80 | Khurmi Tabel 14.1 (hlm. 510), Tabel 23.1 (hlm. 824)
-Baja tahan karat AISI 302/304 anil | plat penekan | 655 | 260 | 190 | 75 | Beer Lampiran B (hlm. A13)
-Baja tahan karat AISI 302/304 cold-rolled | alternatif plat | 860 | 520 | 190 | 75 | Beer Lampiran B (hlm. A13)
-Baja struktural (SHS 30 × 30 × 2) | rangka | 400 | 250 | 200 | 77,2 | Beer Lampiran B (hlm. A13)
-Kawat pegas stainless | pegas | – | τ izin 280 / 350 | 196 | 70 | Khurmi Tabel 23.1 (hlm. 824)
-Kapasitas Produksi dan Siklus Kerja
-Setiap plat penekan yang lewat di zona pisau membawa satu kacang, sehingga kapasitas mesin ditentukan oleh jumlah plat yang lewat per menit. Skema transmisi dan aliran kacang ditunjukkan pada Gambar 7. Jumlah kacang efektif yang harus dikupas per jam untuk mencapai target kapasitas dihitung dengan Persamaan 1,
-Gambar 7 Skema transmisi dan aliran kacang (tampak samping)
- | Nef=Qm | (1)
-dimana Q adalah target kapasitas 4 kg/jam = 4000 g/jam dan m adalah massa rata-rata satu kacang 5,42 g. Melalui substitusi nilai,
-Nef=40005,42=738 kacang/jam
-Tidak setiap kantong drum terisi kacang, sehingga jumlah lintasan plat yang dibutuhkan lebih besar daripada Nef. Dengan efisiensi isi kantong ηisi = 0,70, jumlah lintasan plat teoretis dihitung dengan Persamaan 2,
- | N=Nefηisi | (2)
-N=7380,70=1054 kacang/jam=17,6 kacang/menit
-Rantai utama memiliki Lk = 74 mata dan membawa nplat = 4 plat. Satu putaran poros menggerakkan rantai sejauh z = 21 mata, sehingga jumlah plat yang melewati zona pisau per putaran poros (Gambar 8) dihitung dengan Persamaan 3,
-Gambar 8 Rantai dibentangkan: empat plat pada 74 mata; satu putaran poros memindahkan rantai 21 mata
- | k=nplat zLk | (3)
-k=4×2174=1,135 kacang/putaran
-Putaran poros minimum agar target kapasitas tercapai dihitung dengan Persamaan 4,
- | nperlu=Nk | (4)
-nperlu=17,571,135=15,48 rpm
-Dengan demikian poros penggerak harus berputar sekurang-kurangnya 15,5 rpm. Putaran aktual dari penggerak pedal dihitung pada bagian 2, dan kapasitas aktual diperiksa kembali di akhir subbab tersebut.
-Kinematika Sistem Penggerak
-Sistem penggerak memakai tenaga kaki. Engkol pedal memutar sprocket 17T, yang menarik sprocket 54T pada poros bawah melalui rantai ANSI 40. Poros bawah memutar dua sprocket 21T ANSI 50 yang menggerakkan rantai utama, dan poros atas memutar drum pengumpan melalui rantai ANSI 25 (21T → 37T). Jumlah gigi sprocket kecil diambil 17, sesuai jumlah minimum untuk kecepatan sedang (Khurmi Art. 21.15, hlm. 770). Rasio transmisi pedal dihitung dengan Persamaan 5,
- | i=N1N2=z2z1 | (5)
-dimana z1 = 17 gigi adalah jumlah gigi sprocket pada engkol dan z2 = 54 gigi adalah jumlah gigi sprocket pada poros bawah. Melalui substitusi nilai diperoleh i = 54/17 = 3,176. Putaran poros bawah dihitung dengan Persamaan 6,
- | nporos=npi | (6)
-nporos=503,176=15,74 rpm
-Putaran ini lebih besar daripada nperlu = 15,48 rpm, sehingga rasio 17T/54T memenuhi target kapasitas. Kecepatan sudut poros dihitung dengan Persamaan 7,
- | ω=2πnporos60 | (7)
-ω=2π×15,7460=1,648 rad/s
-Geometri sprocket ditunjukkan pada Gambar 9. Diameter jarak bagi sprocket dihitung dengan Persamaan 8,
-Gambar 9 Geometri sprocket: jarak bagi rantai merupakan tali busur lingkaran jarak bagi
- | D=p cosec​180∘z | (8)
-dimana p adalah jarak bagi rantai dan z adalah jumlah gigi. Untuk sprocket utama 21T ANSI 50,
-D=15,875 cosec​180∘21=15,875sin8,571∘=106,51 mm,  R=53,26 mm
-Dengan cara yang sama diperoleh diameter jarak bagi sprocket lain pada Tabel 6.
-Tabel 6 Diameter jarak bagi sprocket
-Sprocket | Rantai | p (mm) | z | D (mm) | R (mm)
-Utama (poros atas dan bawah) | ANSI 50 | 15,875 | 21 | 106,51 | 53,26
-Engkol pedal | ANSI 40 | 12,7 | 17 | 69,12 | 34,56
-Pedal pada poros bawah | ANSI 40 | 12,7 | 54 | 218,42 | 109,21
-Penggerak drum (poros atas) | ANSI 25 | 6,35 | 21 | 42,61 | 21,30
-Drum pengumpan | ANSI 25 | 6,35 | 37 | 74,88 | 37,44
-Kecepatan rata-rata rantai utama dihitung dengan Persamaan 9,
- | v=z p nporos60 | (9)
-v=21×15,875×15,7460=87,46 mm/s
-Jika dihitung dengan v=πDn/60, hasilnya 87,79 mm/s, sedikit lebih besar karena D adalah diameter lingkaran yang melalui pusat engsel, sedangkan rantai menempuh tali busur. Kecepatan 0,087 m/s ini jauh di bawah batas rantai konveyor 2 m/s. Ketika mata rantai melingkari sprocket, kecepatannya berubah-ubah antara vmaks dan vmin (efek poligon). Perbandingan keduanya dihitung dengan Persamaan 10,
- | vminvmaks=cosθ2=cos​180∘z | (10)
-vminvmaks=cos8,571∘=0,9888
-Variasi kecepatan rantai hanya 1,1%, sehingga plat menekan kacang dengan kecepatan hampir rata. Waktu plat berada di zona pisau sepanjang Lp = 130 mm dihitung dengan Persamaan 11, dan selang waktu antar plat dengan Persamaan 12,
- | tp=Lpv | (11)
- | tsiklus=60nporos k | (12)
-tp=13087,46=1,49 s
-tsiklus=6015,74×1,135=3,36 s
-Plat menekan kacang selama 44,3% dari waktu siklus. Penekanan selama 1,49 s jauh lebih pelan daripada sistem impak, sesuai tujuan mengurangi kacang pecah. Putaran drum pengumpan dihitung dengan Persamaan 13,
- | nd=nporos z3z4 | (13)
-nd=15,74×2137=8,93 rpm
-Selama satu keliling rantai utama (74 mata), poros berputar 74/21 kali dan drum 74/37 = 2 kali. Drum memiliki 2 kantong, sehingga drum melepas tepat 4 kacang per keliling rantai, sama dengan jumlah plat. Rasio 37/21 inilah yang menjamin satu kacang untuk satu plat. Kapasitas aktual mesin dihitung dengan Persamaan 14,
- | Q=nporos k⋅60⋅ηisi m | (14)
-Q=15,74×1,135×60×0,70×0,00542=4,07 kg/jam
-Kapasitas 4,07 kg/jam setara 16,3 kg per 4 jam kerja, sehingga memenuhi DRO ≥ 8 kg per 4 jam. Kapasitas berbanding lurus dengan putaran kayuh, sehingga operator dapat mengatur laju kerja.
-Jumlah mata rantai dihitung dengan Persamaan 15 dan harus dibulatkan ke bilangan genap,
- | K=z1+z22+2xp+z2-z12π2px | (15)
-dimana x adalah jarak sumbu sprocket. Jika jumlah mata sudah ditetapkan, jarak sumbu aktual dihitung kembali dengan Persamaan 16,
- | x=p4K-z1+z22+K-z1+z222-8z2-z12π2 | (16)
-Untuk rantai pedal, jarak sumbu awal diusulkan 355 mm:
-K=17+542+2×35512,7+54-172π212,7355=92,6 mata
-Nilai ini dibulatkan ke atas menjadi 94 mata (genap). Dengan K = 94, Persamaan 16 memberi x = 363,8 mm. Jarak ini dikurangi 3 mm untuk kendur awal, sehingga jarak sumbu terpasang 360,8 mm. Hasil untuk ketiga rantai dirangkum pada Tabel 7.
-Tabel 7 Jumlah mata dan jarak sumbu rantai
-Rantai | z1 / z2 | x awal (mm) | K hitung | K dipakai | x dari Pers. 16 (mm)
-Utama ANSI 50 | 21 / 21 | 420 | 73,9 | 74 mata | 420,7
-Drum ANSI 25 | 21 / 37 | 135,6 | 72,0 | 72 mata | 135,6
-Pedal ANSI 40 | 17 / 54 | 355 (usulan) | 92,6 | 94 mata | 363,8
-Gaya Pengupasan dan Gaya Dorong Plat Penekan
-Gaya dorong plat penekan menentukan seluruh beban pada rantai, poros, dan rangka. Diagram benda bebas kacang saat melewati pisau ditunjukkan pada Gambar 10. Saat didorong turun melewati sepasang pisau, kacang mengalami tiga tahanan: tahanan pecah cangkang, gesekan pada kedua sisi pisau akibat jepitan pegas pisau ADJS, dan gesekan pada rel pengarah.
-Gambar 10 Diagram benda bebas kacang saat melewati pisau: (a) tampak samping, (b) potongan di zona pisau
-a. Gaya jepit pegas pisau ADJS
-Pisau ADJS ditekan ke arah kacang oleh dua pegas tekan yang dipasang paralel. Indeks pegas dihitung dengan Persamaan 17, dan kekakuan satu pegas dengan Persamaan 18,
- | C=Dd | (17)
- | k1=G d48 D3 n | (18)
-dimana d = 3,251 mm adalah diameter kawat (SWG 10), D = 19,75 mm adalah diameter rata-rata lilitan, n = 6 adalah jumlah lilitan aktif, dan G = 70 GPa adalah modulus geser kawat stainless. Melalui substitusi nilai,
-C=19,753,251=6,08
-k1=70 000×3,25148×19,753×6=21,15 N/mm
-Dua pegas paralel memiliki kekakuan total k=k1+k1 = 42,29 N/mm. Pegas diberi defleksi awal 3 mm saat tidak ada kacang (pra-tegang), dan defleksi bertambah menjadi 6 mm saat kacang paling tebal lewat. Gaya jepit pegas dihitung dengan Persamaan 19,
- | W=k δ | (19)
-W0=42,29×3=126,9 N (nominal)
-Wmaks=42,29×6=253,7 N (maksimum)
-Karakteristik pegas ditunjukkan pada Gambar 11. Pemeriksaan tegangan pegas dilakukan pada bagian 10.
-Gambar 11 Karakteristik pegas pisau ADJS
-b. Gesekan pada pisau dan rel
-Pisau ADJS menekan kacang dengan gaya W, dan pisau STAY memberi reaksi yang sama besar. Akibatnya terdapat dua permukaan gesek, masing-masing dengan gaya normal W, sehingga gaya gesek pada pisau dihitung dengan Persamaan 20,
- | Fg,pisau=2 μ W | (20)
-Fg,pisau=2×0,59×126,9=149,7 N (nominal)
-Fg,pisau=2×0,59×253,7=299,4 N (maksimum)
-Kacang juga dijepit oleh rel pegas dalam ke rel luar berbentuk V 90°. Dua pegas rel (kr = 0,455 N/mm per pegas, defleksi 10 mm, dihitung dengan Persamaan 18) memberi gaya Frel = 2 × 0,455 × 10 = 9,10 N. Gaya ini ditahan oleh kedua sisi V, sehingga gaya normal pada tiap sisi V adalah Frel/2sin45∘ = 6,44 N. Gaya normal total pada kacang dan gaya gesek rel dihitung dengan Persamaan 21,
- | Fg,rel=μFrel+2 Frel2sin45∘ | (21)
-Fg,rel=0,59×9,10+2×6,44=12,97 N
-c. Gaya dorong plat penekan
-Kesetimbangan gaya arah gerak kacang memberi gaya dorong plat penekan total pada Persamaan 22 (rekapitulasi komponen gaya disajikan pada Tabel 8),
- | Fp=Fkupas+2 μ W+Fg,rel | (22)
-Fp=390,5+149,7+13,0=553,2 N (nominal)
-Fp=830+299,4+13,0=1142,4 N (maksimum)
-Tabel 8 Rekapitulasi gaya pada plat penekan
-Besaran | Nominal | Maksimum
-Tahanan pecah cangkang Fkupas | 390,5 N | 830 N
-Gaya jepit pegas ADJS W | 126,9 N (δ = 3 mm) | 253,7 N (δ = 6 mm)
-Gesek pisau 2μW | 149,7 N | 299,4 N
-Gesek rel Fg,rel | 13,0 N | 13,0 N
-Gaya dorong plat Fp | 553,2 N | 1142,4 N
-d. Momen eksentrik pada mata rantai dan pemandu rantai
-Permukaan plat yang menekan kacang berada pada jarak e = 12,3 mm dari garis jarak bagi rantai (jarak dudukan attachment 10,3 mm ditambah setengah tebal plat). Setiap untai rantai menerima Fp/2 dengan lengan e, sehingga mata rantai attachment menerima momen (Gambar 12) yang dihitung dengan Persamaan 23,
-Gambar 12 Momen eksentrik pada mata rantai attachment dan reaksi pada pemandu rantai
- | Meks=Fp2 e | (23)
-Meks=553,22×12,3=3402 N⋅mm (nominal)
-Meks=7026 N⋅mm (maksimum)
-Momen ini harus ditahan oleh sepasang gaya lateral Fr pada dua pin mata rantai yang berjarak satu jarak bagi, sesuai Persamaan 24,
- | Fr=Meksp | (24)
-Fr=340215,875=214,3 N (nominal);  Fr=442,6 N (maksimum)
-Rantai bagian atas plat hanya bertegangan sisi kendur ±4,1 N per untai, sehingga momen yang dapat ditahannya sekitar 4,1 × 15,875 = 66 N·mm, jauh di bawah 3402 N·mm. Tanpa penahan, mata rantai attachment akan berputar dan plat menyenggol pisau. Karena itu di zona pisau kedua untai rantai diberi pemandu rantai berupa kanal UHMW yang menahan tepi pelat mata rantai dari dua sisi. Tahanan gesek pemandu untuk dua untai, masing-masing dengan dua titik kontak, dihitung dengan Persamaan 25,
- | Fgd=2×2 Fr μg | (25)
-Fgd=4×214,3×0,15=128,6 N (nominal)
-Fgd=4×442,6×0,15=265,5 N (maksimum)
-Tarikan Rantai, Torsi, dan Daya
-a. Beban drum pengumpan
-Volume hopper (frustum 220 × 220 mm ke 30 × 54 mm, tinggi 172 mm) adalah 3,38 L, berisi 1,86 kg kacang pada densitas curah 0,55 kg/L. Jika seluruh berat kacang bergesekan pada drum berjari-jari 46 mm, torsi gesek drum dihitung dengan Persamaan 26,
- | Td=μ mhop g rd | (26)
-Td=0,59×1,86×9,81×0,046=0,49 N⋅m
-Torsi desain drum diambil 1,0 N·m untuk menampung gesekan flap karet dan dudukan drum. Torsi ini dipindahkan ke poros atas melalui rantai ANSI 25 dengan efisiensi rantai η = 0,98, sesuai Persamaan 27,
- | Tfeed=Td z3z4 η | (27)
-Tfeed=1,0×2137×0,98=0,579 N⋅m
-F25=TfeedR21=579,221,30=27,2 N
-b. Tarikan rantai utama
-Gaya pada rantai utama dan sprocket ditunjukkan pada Gambar 13. Tarikan sisi tegang rantai terdiri atas gaya tangensial, tarikan sentrifugal, dan tarikan akibat kendur. Tarikan sentrifugal dan tarikan kendur dihitung dengan Persamaan 28 dan 29,
-Gambar 13 Gaya pada rantai utama dan sprocket (satu untai)
- | Fc=m v2 | (28)
- | Fs=k m g x | (29)
-dimana m adalah massa rantai per meter, v adalah kecepatan rantai (m/s), x adalah jarak sumbu (m), dan k adalah konstanta susunan rantai. Rantai utama tegak (> 40° terhadap horizontal) sehingga k = 1, sedangkan rantai pedal (miring 21,7°) dan rantai drum (miring 37,6°) kurang dari 40° sehingga k = 6.
-Fc=1,0×0,08752=0,0076 N
-Fs=1×1,0×9,81×0,42=4,12 N
-Untuk rantai pedal Fs,40 = 6 × 0,64 × 9,81 × 0,361 = 13,60 N, dan untuk rantai drum Fs,25 = 6 × 0,14 × 9,81 × 0,136 = 1,12 N. Setiap untai rantai utama menerima separuh gaya plat dan separuh tahanan pemandu, ditambah separuh beban poros atas, sehingga tarikan sisi tegang dan sisi kendur dihitung dengan Persamaan 30 dan 31,
- | T1=Fp2+Fgd2+Tfeed+Mb,atas2R+Fs+Fc | (30)
- | T2=Fs+Fc | (31)
-dimana Mb,atas adalah momen gesek bantalan poros atas. Momen gesek bantalan dihitung dengan model bantalan jurnal pada Persamaan 32,
- | Mb=μb r∑R | (32)
-dimana r adalah jari-jari lubang bantalan (12,5 mm untuk UCP205 di poros bawah dan 10 mm untuk UCP204 di poros atas) dan ∑R adalah jumlah reaksi kedua bantalan dari bagian 5 dan bagian 6. Nilai batas atas μb = 0,3 dipakai secara konservatif untuk mengantisipasi paparan debu dan uap CNSL pada bantalan; kesetimbangan simultan antara T1 dan reaksi tumpuan diselesaikan hingga konvergen. Hasil akhir kasus nominal:
-T1=553,22+128,62+579+23152×53,26+4,12+0,008=372,2 N
-T2=4,12+0,008=4,13 N
-c. Torsi poros bawah dan gaya kaki
-Poros bawah harus memberikan torsi untuk menggerakkan rantai utama, drum, dan mengatasi gesekan semua bantalan, sesuai Persamaan 33,
- | Tporos=Fp+Fgd R+Tfeed+Mb,atas+Mb,bawah | (33)
-Tporos=553,2+128,6×53,26+579+2315+3751=42.953 N⋅mm
-Torsi ini diberikan oleh rantai pedal pada sprocket 54T. Tarikan rantai pedal dihitung dengan Persamaan 34,
- | F40=TporosR54+Fs,40 | (34)
-F40=42.953109,21+13,60=406,9 N
-Torsi pada engkol dan gaya kaki pada pedal dihitung dengan Persamaan 35 dan 36,
- | Tpedal=Tporosi η | (35)
- | Fkaki=TpedalLe | (36)
-Tpedal=42.9533,176×0,98=13.798 N⋅mm
-Fkaki=13.798170=81,2 N
-Diagram benda bebas engkol pedal ditunjukkan pada Gambar 14. Hasil kasus nominal dan maksimum dirangkum pada Tabel 9.
-Gambar 14 Diagram benda bebas engkol pedal
-Tabel 9 Tarikan rantai, torsi, dan gaya kaki
-Besaran | Nominal | Maksimum
-Tahanan pemandu Fgd | 128,6 N | 265,5 N
-Tarikan sisi tegang T1 per untai | 372,2 N | 756,9 N
-Momen gesek bantalan atas / bawah | 2,31 / 3,75 N·m | 4,62 / 7,73 N·m
-Torsi poros bawah Tporos | 42,95 N·m | 87,91 N·m
-Tarikan rantai pedal F40 | 406,9 N | 818,5 N
-Torsi engkol Tpedal | 13,80 N·m | 28,24 N·m
-Gaya kaki Fkaki | 81,2 N | 166,1 N
-d. Daya
-Daya pada poros bawah dan daya kayuh dihitung dengan Persamaan 37,
- | P=T ω;  Pkayuh=Pη | (37)
-P=42,95×1,648=70,8 W;  Pkayuh=70,80,98=72,2 W
-Daya ini hanya terjadi selama plat berada di zona pisau, yaitu 44,3% waktu siklus (Gambar 15). Di luar zona pisau, beban hanya berasal dari drum dan gesekan bantalan, dengan torsi ±0,94 N·m atau daya ±1,5 W. Daya kayuh rata-rata dihitung dengan Persamaan 38,
-Gambar 15 Profil torsi poros bawah selama tiga siklus penekanan
- | P=Pkayuh tptsiklus+Pidle1-tptsiklus | (38)
-P=72,2×0,443+1,55×0,557=32,8 W
-Pada beban maksimum, daya kayuh sesaat menjadi 147,9 W. Mesin tidak memakai listrik, sehingga DRO “dapat bekerja pada kondisi listrik terbatas” terpenuhi.
-e. Faktor keamanan rantai
-Faktor keamanan rantai dihitung dengan Persamaan 39,
- | n=WBW | (39)
-dimana WB adalah beban putus rantai dan W adalah beban total pada sisi tegang. Beban putus rantai 10B (ANSI 50) adalah 22,2 kN dan rantai 08B (ANSI 40) adalah 17,8 kN. Rantai ANSI 25 tidak tercantum pada tabel, sehingga beban putusnya dihitung dengan rumus empiris WB=106 p2 = 106 × 6,35² = 4274 N.
-Tabel 10 Faktor keamanan rantai
-Rantai | WB (N) | W nominal (N) | n nominal | W maksimum (N) | n maksimum | n minimum
-Utama ANSI 50 | 22 200 | 372,2 | 59,6 | 756,9 | 29,3 | 7
-Pedal ANSI 40 | 17 800 | 406,9 | 43,7 | 818,5 | 21,7 | 7
-Drum ANSI 25 | 4274 | 28,3 | 151 | 28,3 | 151 | 7
-Berdasarkan hasil perhitungan pada Tabel 10, semua rantai memiliki faktor keamanan jauh di atas nilai minimum 7, sehingga rantai yang ada pada model CAD tidak perlu diubah.
-Perhitungan Poros Bawah (Poros Penggerak)
-Analisis pembebanan poros dilakukan dengan menentukan reaksi tumpuan melalui persamaan kesetimbangan, kemudian menghitung gaya dalam dengan metode irisan untuk membentuk SFD (Shear Force Diagram) dan BMD (Bending Moment Diagram). Poros bawah menerima dua jenis beban, yaitu momen puntir dari rantai pedal dan momen lentur dari tarikan rantai, berat sprocket, dan berat poros. Karena gaya-gaya tersebut tidak sebidang, analisis dilakukan pada dua bidang yang saling tegak lurus, yaitu bidang vertikal (z) dan bidang horizontal (y), lalu momen kedua bidang digabung menjadi momen resultan. Diameter poros ditentukan dengan pendekatan momen puntir ekuivalen dan momen lentur ekuivalen menurut Khurmi dan Gupta [2].
-a. Model pembebanan dan diagram benda bebas
-Model pembebanan poros bawah ditunjukkan pada Gambar 16. Posisi diukur dari ujung kiri poros (x = 0). Titik A adalah sprocket 54T rantai pedal (x = 11,5 mm), titik B dan F adalah bantalan (x = 40,0 dan 410,0 mm), titik C dan E adalah sprocket 21T rantai utama (x = 87,3 dan 362,7 mm), dan titik D adalah tengah poros tempat berat poros bekerja (x = 225,0 mm). Bantalan dimodelkan sebagai tumpuan sederhana. Gaya ke atas (bidang vertikal) dan gaya ke arah pedal (bidang horizontal) bertanda positif.
-Gambar 16 Poros bawah: (a) model pembebanan, (b) diagram benda bebas bidang vertikal, (c) diagram benda bebas bidang horizontal
-Gaya luar pada poros dihitung sebagai berikut. Rantai pedal menarik sprocket 54T dengan F40 = 406,9 N pada sudut θ = 21,7° terhadap horizontal ke arah poros pedal. Komponen vertikal dan horizontalnya, dikurangi berat sprocket 54T (1,5 kg), dihitung dengan Persamaan 40,
- | FAz=F40sinθ-m54 g;  FAy=F40cosθ | (40)
-FAz=406,9sin21,7∘-1,5×9,81=135,4 N
-FAy=406,9cos21,7∘=378,2 N
-Rantai utama tegak dan menarik sprocket C dan E ke atas sebesar T1+T2, dikurangi berat sprocket 21T (1,107 kg):
-FC=FE=T1+T2-m21 g=372,2+4,13-1,107×9,81=365,4 N
-Berat poros Ø20 × 450 mm (1,111 kg) dimodelkan sebagai gaya terpusat di tengah poros, WD = 1,111 × 9,81 = 10,9 N ke bawah. Berat ini dihitung dari poros model CAD v3; pertambahan berat bila poros diperbesar ke Ø25 hanya ±6 N dan diabaikan.
-b. Reaksi tumpuan bidang vertikal
-Kesetimbangan momen terhadap titik B (∑MB=0, momen berlawanan jarum jam positif) menghilangkan RBz dari persamaan, sehingga RFz dapat langsung dihitung:
-RFz xF-xB+FAz xA-xB+FC xC-xB+WD xD-xB+FE xE-xB=0
-RFz×370,0+135,4×-28,5+365,4×47,3+-10,9×185,0+365,4×322,7=0
-RFz×370,0+129.339,2=0 ⇒ RFz=-349,6 N
-Reaksi pada bantalan B diperoleh dari kesetimbangan gaya arah z (∑Fz=0):
-RBz+RFz+FAz+FC+WD+FE=0
-RBz=--349,6+135,4+365,4+-10,9+365,4=-505,9 N
-Tanda negatif menunjukkan bahwa kedua reaksi bidang vertikal bekerja ke bawah. Hal ini wajar karena tarikan rantai utama menarik poros ke atas, sehingga bantalan menahan poros agar tidak terangkat.
-c. Reaksi tumpuan bidang horizontal
-Kesetimbangan momen terhadap titik B (∑MB=0, momen berlawanan jarum jam positif) menghilangkan RBy dari persamaan, sehingga RFy dapat langsung dihitung:
-RFy xF-xB+FAy xA-xB=0
-RFy×370,0+378,2×-28,5=0
-RFy×370,0-10.778,5=0 ⇒ RFy=29,1 N
-Reaksi pada bantalan B diperoleh dari kesetimbangan gaya arah y (∑Fy=0):
-RBy+RFy+FAy=0
-RBy=-29,1+378,2=-407,3 N
-Reaksi resultan pada tiap bantalan merupakan jumlah vektor reaksi kedua bidang, sesuai Persamaan 41,
- | R=Rz2+Ry2 | (41)
-RB=-505,92+-407,32=649,5 N
-RF=-349,62+29,12=350,8 N
-Distribusi gaya geser (V) dan momen lentur (M) sepanjang poros bawah dihitung dengan metode irisan kesetimbangan statis pada bidang vertikal dan horizontal; penjabaran persamaan tiap segmen selengkapnya disajikan pada Lampiran Perhitungan Rinci.
-d. SFD, BMD, momen resultan, dan momen puntir
-Momen lentur kedua bidang bekerja saling tegak lurus, sehingga momen lentur resultan pada setiap penampang dihitung dengan Persamaan 42,
- | M=Mz2+My2 | (42)
-Momen puntir pada poros berubah di setiap titik yang memasukkan atau mengambil torsi. Torsi masuk di A sebesar Tporos = 42.953 N·mm. Bantalan B mengambil momen gesek μbrRB = 2436 N·mm, sprocket C mengambil separuh torsi rantai 19.601 N·mm, sprocket E mengambil separuh lainnya, dan bantalan F mengambil sisanya 1315 N·mm. Nilai gaya geser dan momen di setiap titik dirangkum pada Tabel 11, dan diagram lengkapnya ditunjukkan pada Gambar 17.
-Tabel 11 Gaya geser dan momen lentur poros bawah di titik-titik penting (beban nominal)
-Titik | x (mm) | Vz kiri / kanan (N) | Mz (N·m) | Vy kiri / kanan (N) | My (N·m) | M resultan (N·m)
-A | 11,5 | 0,0 / 135,4 | 0,00 | 0,0 / 378,2 | 0,00 | 0,00
-B | 40,0 | 135,4 / −370,4 | 3,86 | 378,2 / −29,1 | 10,78 | 11,45
-C | 87,3 | −370,4 / −5,0 | −13,66 | −29,1 / −29,1 | 9,40 | 16,58
-D | 225,0 | −5,0 / −15,9 | −14,35 | −29,1 / −29,1 | 5,39 | 15,33
-E | 362,7 | −15,9 / 349,6 | −16,53 | −29,1 / −29,1 | 1,38 | 16,59
-F | 410,0 | 349,6 / 0,0 | 0,00 | −29,1 / 0,0 | 0,00 | 0,00
-Gambar 17 SFD, BMD, momen resultan, dan diagram momen puntir poros bawah (garis putus-putus: beban maksimum)
-Berdasarkan Gambar 17, gaya geser bidang vertikal melonjak di setiap titik beban dan konstan di antaranya, sedangkan momen lentur berubah linear di setiap segmen. Momen lentur resultan terbesar terjadi di sprocket C dan E (±16,6 N·m). Momen puntir terbesar terjadi di antara A dan C, sehingga penampang kritis yang menerima kombinasi momen lentur dan momen puntir terbesar adalah penampang di sprocket C.
-e. Penentuan diameter poros
-Bahan poros adalah baja 45C8 dengan σu = 610 MPa dan σy = 350 MPa. Tegangan izin dihitung dengan Persamaan 43,
- | τizin=0,3 σy atau 0,18 σu;  σizin=0,6 σy atau 0,36 σu | (43)
-Melalui substitusi diperoleh τizin = 0,3 × 350 = 105 MPa atau 0,18 × 610 = 109,8 MPa, dan σizin = 210 MPa atau 219,6 MPa. Nilai ini jauh lebih tinggi daripada tegangan kerja maksimum menurut kode ASME untuk poros transmisi, yaitu 56 MPa (geser) dan 112 MPa (normal) tanpa alur pasak, serta 42 MPa dan 84 MPa dengan alur pasak. Untuk perancangan dipakai nilai ASME yang lebih rendah: penampang bantalan B (tanpa alur pasak) memakai 56 MPa dan 112 MPa, sedangkan penampang sprocket A, C, dan E (dengan alur pasak) memakai 42 MPa dan 84 MPa.
-Poros berputar dan menerima beban yang diberikan secara tiba-tiba setiap kali kacang masuk pisau, sehingga dipakai faktor kejut dan kelelahan Km = 2,0 untuk lentur dan Kt = 1,5 untuk puntir. Momen puntir ekuivalen dihitung dengan Persamaan 44, dan diameter minimum menurut teori tegangan geser maksimum dengan Persamaan 45,
- | Te=KmM2+KtT2 | (44)
- | d=316 Teπ τizin | (45)
-Momen lentur ekuivalen dihitung dengan Persamaan 46, dan diameter minimum menurut teori tegangan normal maksimum dengan Persamaan 47,
- | Me=12KmM+KmM2+KtT2 | (46)
- | d=332 Meπ σizin | (47)
-Untuk penampang kritis C, momen lentur resultan M = 16.583 N·mm dan momen puntir di sisi kiri sprocket T = 40.518 N·mm:
-Te=2,0×16.5832+1,5×40.5182=69.237 N⋅mm
-d=316×69.237π×42=20,32 mm
-Me=122,0×16.583+69.237=51.202 N⋅mm
-d=332×51.202π×84=18,38 mm
-Perhitungan yang sama untuk semua penampang penting dirangkum pada Tabel 12.
-Tabel 12 Diameter minimum poros bawah pada setiap penampang (beban nominal)
-Penampang | Alur pasak | M (N·m) | T (N·m) | Te (N·m) | Me (N·m) | τ / σ izin (MPa) | d dari Te (mm) | d dari Me (mm)
-A | ya | 0,00 | 42,95 | 64,43 | 32,21 | 42 / 84 | 19,84 | 15,75
-B | tidak | 11,45 | 42,95 | 68,38 | 45,64 | 56 / 112 | 18,39 | 16,07
-C | ya | 16,58 | 40,52 | 69,24 | 51,20 | 42 / 84 | 20,32 | 18,38
-E | ya | 16,59 | 20,92 | 45,67 | 39,43 | 42 / 84 | 17,69 | 16,85
-Diameter minimum terbesar adalah 20,32 mm di sprocket C, lebih besar daripada diameter poros model CAD v3 (Ø20 mm). Ukuran standar poros transmisi dimulai dari 25 mm dengan kenaikan 5 mm, sehingga diameter poros bawah ditetapkan 25 mm. Ukuran ini sesuai dengan diameter lubang bantalan UCP205 dan memungkinkan pasak 10 × 8 mm.
-f. Pemeriksaan poros Ø25 mm
-Beban puncak. Pada beban maksimum, penampang C menerima M = 33.858 N·mm dan T = 82.902 N·mm tanpa faktor kejut. Tegangan lentur, tegangan geser puntir, dan tegangan geser maksimum dihitung dengan Persamaan 48,
- | σb=32 Mπd3;  τ=16 Tπd3;  τmaks=12σb2+4τ2 | (48)
-σb=32×33.858π×253=22,07 MPa
-τ=16×82.902π×253=27,02 MPa
-τmaks=1222,072+4×27,022=29,19 MPa
-FS=τyτmaks=0,5×35029,19=6,00
-Puntiran. Jika poros terlalu lentur terhadap puntiran, sprocket E tertinggal dari sprocket C dan plat penekan menjadi miring. Sudut puntir di antara kedua sprocket dihitung dengan Persamaan 49,
- | φ=T LJ G;  J=πd432 | (49)
-φ=20.917×275,438.350×80 000=0,00188 rad=0,108∘
-Pergeseran keliling sprocket akibat puntiran adalah φR = 0,10 mm (nominal) dan 0,20 mm (maksimum). Untuk perbandingan, poros Ø20 menghasilkan 0,263°. Pergeseran sekecil ini jauh di bawah celah plat terhadap pisau, sehingga kemiringan plat dapat diabaikan.
-Perhitungan Poros Atas
-Poros atas menumpu dua sprocket 21T rantai utama dan sprocket 21T ANSI 25 penggerak drum di ujung kanan (titik G, x = 438,5 mm). Rantai utama menarik sprocket C dan E ke bawah sebesar T1+T2, ditambah berat sprocket. Rantai drum menarik sprocket G sebesar F25+Fs,25 = 28,3 N pada sudut 37,6°. Model pembebanan dan diagram benda bebasnya ditunjukkan pada Gambar 18. Prosedur perhitungannya sama dengan poros bawah.
-Gambar 18 Poros atas: (a) model pembebanan, (b) diagram benda bebas bidang vertikal, (c) diagram benda bebas bidang horizontal
-Gaya luar pada bidang vertikal adalah FC=FE = −(T1+T2) − m21g = −387,2 N, WD = −10,9 N, dan FGz = 14,3 N. Pada bidang horizontal hanya bekerja FGy = 22,4 N.
-a. Reaksi tumpuan
-Kesetimbangan momen terhadap titik B (∑MB=0, momen berlawanan jarum jam positif) menghilangkan RBz dari persamaan, sehingga RFz dapat langsung dihitung:
-RFz xF-xB+FC xC-xB+WD xD-xB+FE xE-xB+FGz xG-xB=0
-RFz×370,0+-387,2×47,3+-10,9×185,0+-387,2×322,7+14,3×398,5=0
-RFz×370,0-139.551,2=0 ⇒ RFz=377,2 N
-Reaksi pada bantalan B diperoleh dari kesetimbangan gaya arah z (∑Fz=0):
-RBz+RFz+FC+WD+FE+FGz=0
-RBz=-377,2+-387,2+-10,9+-387,2+14,3=393,7 N
-Kesetimbangan momen terhadap titik B (∑MB=0, momen berlawanan jarum jam positif) menghilangkan RBy dari persamaan, sehingga RFy dapat langsung dihitung:
-RFy xF-xB+FGy xG-xB=0
-RFy×370,0+22,4×398,5=0
-RFy×370,0+8930,5=0 ⇒ RFy=-24,1 N
-Reaksi pada bantalan B diperoleh dari kesetimbangan gaya arah y (∑Fy=0):
-RBy+RFy+FGy=0
-RBy=--24,1+22,4=1,7 N
-Reaksi resultan bantalan poros atas adalah RB = 393,7 N dan RF = 377,9 N.
-Distribusi gaya geser dan momen lentur sepanjang poros atas ditentukan dengan metode irisan dua bidang yang sama seperti poros bawah (penjabaran tiap segmen disajikan pada Lampiran Perhitungan Rinci).
-b. SFD, BMD, dan diameter poros atas
-Nilai gaya dalam di titik-titik penting dirangkum pada Tabel 13, dan diagram lengkapnya pada Gambar 19. Momen lentur hampir rata di antara C dan E, karena kedua tarikan rantai sama besar dan berat poros kecil. Momen puntir poros atas kecil, karena poros ini hanya menggerakkan drum dan mengatasi gesekan bantalannya sendiri.
-Tabel 13 Gaya geser dan momen lentur poros atas di titik-titik penting (beban nominal)
-Titik | x (mm) | Vz kiri / kanan (N) | Mz (N·m) | Vy kiri / kanan (N) | My (N·m) | M resultan (N·m)
-B | 40,0 | 0,0 / 393,7 | 0,00 | 0,0 / 1,7 | 0,00 | 0,00
-C | 87,3 | 393,7 / 6,6 | 18,62 | 1,7 / 1,7 | 0,08 | 18,62
-D | 225,0 | 6,6 / −4,3 | 19,53 | 1,7 / 1,7 | 0,32 | 19,53
-E | 362,7 | −4,3 / −391,5 | 18,93 | 1,7 / 1,7 | 0,56 | 18,94
-F | 410,0 | −391,5 / −14,3 | 0,41 | 1,7 / −22,4 | 0,64 | 0,76
-G | 438,5 | −14,3 / 0,0 | 0,00 | −22,4 / 0,0 | 0,00 | 0,00
-Gambar 19 SFD, BMD, momen resultan, dan diagram momen puntir poros atas (garis putus-putus: beban maksimum)
-Tabel 14 Diameter minimum poros atas pada setiap penampang (beban nominal)
-Penampang | Alur pasak | M (N·m) | T (N·m) | Te (N·m) | Me (N·m) | τ / σ izin (MPa) | d dari Te (mm) | d dari Me (mm)
-B | tidak | 0,00 | 1,18 | 1,77 | 0,89 | 56 / 112 | 5,44 | 4,32
-C | ya | 18,62 | 1,18 | 37,29 | 37,27 | 42 / 84 | 16,54 | 16,53
-E | ya | 18,94 | 1,71 | 37,96 | 37,91 | 42 / 84 | 16,63 | 16,63
-F | tidak | 0,76 | 1,71 | 2,98 | 2,25 | 56 / 112 | 6,47 | 5,89
-G | ya | 0,00 | 0,58 | 0,87 | 0,43 | 42 / 84 | 4,72 | 3,75
-Hasil perhitungan tiap penampang poros atas dirangkum pada Tabel 14, dengan diameter minimum terbesar 16,63 mm di sprocket E. Poros atas Ø20 mm dari model CAD v3 memenuhi syarat dan dipertahankan. Pada beban maksimum tanpa faktor kejut, tegangan geser maksimum Persamaan 48 adalah 23,71 MPa (FS = 7,38 terhadap τy = 175 MPa). Poros atas memakai bantalan UCP204 (lubang 20 mm).
-Perhitungan Poros Pedal dan Engkol
-Rangka dan poros pedal masih berupa usulan. Poros pedal dimodelkan dengan sprocket 17T menggantung 30 mm di luar bantalan terdekat, sehingga momen lentur terbesar terjadi di bantalan dan sama dengan F40 dikalikan lengan gantung. Momen puntirnya adalah Tpedal:
-M=F40×30=406,9×30=12.207 N⋅mm
-T=13.798 N⋅mm
-Te=2,0×12.2072+1,5×13.7982=32.007 N⋅mm
-d=316×32.007π×42=15,72 mm
-Dari momen lentur ekuivalen diperoleh d = 15,07 mm. Poros pedal ditetapkan Ø20 mm dengan dua bantalan UCP204. Pada beban maksimum, diameter minimumnya 19,89 mm, masih di bawah 20 mm. Jika jarak gantung sprocket pada desain rinci lebih dari 30 mm, perhitungan ini harus diulang.
-Engkol berupa pelat 30 × 10 mm sepanjang 170 mm yang menerima gaya kaki di ujungnya. Momen lentur di pangkal engkol dan tegangannya dihitung dengan Persamaan 50,
- | Me=Fkaki Le;  σ=Mebh2/6 | (50)
-σ=81,2×17010×302/6=9,20 MPa (nominal)
-σ=18,83 MPa (maksimum)
-Tegangan ini jauh di bawah σy baja struktural 250 MPa.
-Perhitungan Pasak
-Setiap sprocket dikunci ke poros dengan pasak benam persegi panjang. Ukuran penampang pasak dipilih dari tabel standar berdasarkan diameter poros: poros sampai 22 mm memakai pasak 8 × 7 mm, dan poros sampai 30 mm memakai pasak 10 × 8 mm. Panjang pasak minimum ditentukan dari kekuatan geser dengan Persamaan 51 dan kekuatan tumbuk dengan Persamaan 52,
- | lgeser=2 Tw τ d | (51)
- | ltumbuk=4 Tt σc d | (52)
-dimana T adalah torsi yang dipindahkan hub, w dan t adalah lebar dan tebal pasak, d adalah diameter poros, τ = 42 MPa adalah tegangan geser izin pasak, dan σc = 70 MPa adalah tegangan tumbuk izin pasak. Untuk sprocket 54T pada poros Ø25 (beban nominal),
-lgeser=2×42.95310×42×25=8,18 mm
-ltumbuk=4×42.9538×70×25=12,27 mm
-Hasil untuk semua hub pada beban nominal dirangkum pada Tabel 15.
-Tabel 15 Panjang pasak minimum (beban nominal)
-Hub | Poros | Pasak w×t (mm) | T (N·m) | l perlu geser (mm) | l perlu tumbuk (mm)
-Sprocket 54T (poros bawah) | Ø25 | 10 × 8 | 42,95 | 8,2 | 12,3
-Sprocket 21T (poros bawah, per sprocket) | Ø25 | 10 × 8 | 19,60 | 3,7 | 5,6
-Sprocket 21T (poros atas, per sprocket) | Ø20 | 8 × 7 | 1,45 | 0,4 | 0,6
-Sprocket 21T ANSI 25 (poros atas) | Ø20 | 8 × 7 | 0,58 | 0,2 | 0,2
-Sprocket 17T (poros pedal) | Ø20 | 8 × 7 | 13,80 | 4,1 | 5,6
-Pada beban maksimum, panjang pasak minimum yang dibutuhkan menjadi seperti pada Tabel 16.
-Tabel 16 Panjang pasak minimum (beban maksimum)
-Hub | Poros | Pasak w×t (mm) | T (N·m) | l perlu geser (mm) | l perlu tumbuk (mm)
-Sprocket 54T (poros bawah) | Ø25 | 10 × 8 | 87,91 | 16,7 | 25,1
-Sprocket 21T (poros bawah, per sprocket) | Ø25 | 10 × 8 | 40,09 | 7,6 | 11,5
-Sprocket 21T (poros atas, per sprocket) | Ø20 | 8 × 7 | 2,60 | 0,8 | 1,1
-Sprocket 21T ANSI 25 (poros atas) | Ø20 | 8 × 7 | 0,58 | 0,2 | 0,2
-Sprocket 17T (poros pedal) | Ø20 | 8 × 7 | 28,24 | 8,4 | 11,5
-Panjang pasak terbesar yang dibutuhkan adalah 25,1 mm pada sprocket 54T saat beban maksimum. Pasak dibuat sepanjang tebal hub sprocket (minimal 30 mm), sehingga semua pasak aman.
-Perhitungan Bantalan
-Poros bawah memakai bantalan UCP205 dan poros atas memakai UCP204. Sisipan bantalan UC205 dan UC204 adalah bantalan bola alur dalam baris tunggal seri 205 dan 204, dengan kapasitas dinamis dasar C = 11 kN dan 10 kN. Bantalan hanya menerima beban radial, sehingga beban ekuivalen sama dengan reaksi radial terbesar dikalikan faktor layanan KS = 1,5 untuk beban kejut ringan, sesuai Persamaan 53,
- | W=KS Wr | (53)
-Umur bantalan dalam putaran dan dalam jam dihitung dengan Persamaan 53 dan 55,
- | L=CWk×106 | (54)
- | LH=L60 n | (55)
-dimana k = 3 untuk bantalan bola dan n adalah putaran poros. Untuk bantalan B poros bawah pada beban maksimum,
-W=1,5×1335,2=2002,8 N
-L=11 0002002,83×106=165,7×106 putaran
-LH=165.680.21760×15,74=175.426 jam
-Tabel 17 Umur bantalan
-Bantalan | C (N) | Wr maks. (N) | W=KSWr (N) | LH nominal (jam) | LH maksimum (jam) | Syarat (jam)
-UCP205, poros bawah | 11 000 | 1335,2 | 2002,8 | 1.524.233 | 175.426 | 4000–8000
-UCP204, poros atas | 10 000 | 778,5 | 1167,7 | 5.140.107 | 665.006 | 4000–8000
-Sebagaimana dirangkum pada Tabel 17, umur bantalan jauh melebihi syarat mesin pertanian 4000–8000 jam, karena putaran poros sangat rendah (15,7 rpm). Pemilihan UCP205 dan UCP204 lebih ditentukan oleh diameter poros dan ketersediaan di pasar daripada oleh kapasitas beban.
-Perhitungan Pegas
-a. Pegas pisau ADJS
-Data pegas ADJS dan kekakuannya telah dihitung pada bagian 3. Pegas memakai kawat stainless SWG 10 (d = 3,251 mm) dengan D = 19,75 mm dan n = 6 lilitan aktif, ujung squared and ground. Tegangan geser pada kawat dihitung dengan Persamaan 57, dengan faktor tegangan Wahl pada Persamaan 56,
- | K=4C-14C-4+0,615C | (56)
- | τ=K 8 W Cπ d2 | (57)
-K=4×6,075-14×6,075-4+0,6156,075=1,249
-Beban per pegas adalah setengah gaya jepit total. Pada defleksi maksimum 6 mm, W1 = 126,9 N, sehingga
-τ=1,249×8×126,9×6,075π×3,2512=232,0 MPa
-Tegangan ini di bawah tegangan geser izin kawat stainless untuk layanan berat (severe service) 280 MPa. Pada defleksi nominal 3 mm, tegangannya 116,0 MPa. Ujung squared and ground menambah dua lilitan tidak aktif, sehingga jumlah lilitan total n' = n + 2 = 8. Panjang mampat dan panjang bebas minimum dihitung dengan Persamaan 58,
- | LS=n' d;  LF=n' d+δmaks+0,15 δmaks | (58)
-LS=8×3,251=26,01 mm;  LF=26,01+6+0,15×6=32,91 mm
-Panjang bebas pegas pada model adalah 38 mm, lebih besar daripada panjang minimum, sehingga lilitan tidak saling menempel pada defleksi maksimum. Perbandingan LF/D = 1,92 kurang dari 4, sehingga pegas tidak perlu diperiksa terhadap tekuk.
-b. Pegas rel dalam
-Pegas rel memakai kawat stainless d = 0,711 mm, D = 8,5 mm, dan n = 8 lilitan aktif. Dengan Persamaan 17, 18, 56, dan 57 diperoleh C = 11,95, kr = 0,455 N/mm, dan K = 1,120. Pada defleksi penuh 10 mm, W = 4,55 N dan
-τ=1,120×8×4,55×11,95π×0,7112=307,0 MPa
-Tegangan ini di bawah tegangan izin layanan sedang (average service) 350 MPa, tetapi di atas batas layanan berat 280 MPa. Pegas rel tertekan setiap kali kacang lewat (±18 kali per menit), sehingga sebaiknya defleksi maksimumnya dibatasi ±9,1 mm, atau kawatnya dinaikkan satu ukuran SWG.
-Perhitungan Plat Penekan
-a. Gaya dalam dengan metode irisan
-Plat penekan dibaut pada dua tab attachment rantai dengan jarak lubang L = 226,9 mm, dan menerima gaya kacang Fp di tengah bentang. Plat dimodelkan sebagai balok tumpuan sederhana dengan beban terpusat di tengah (Gambar 20). Karena beban simetris, reaksi pada kedua tab sama besar:
-RA=RB=Fp2=553,22=276,6 N (nominal)
-Gambar 20 Plat penekan: diagram benda bebas, irisan, SFD, dan BMD (beban nominal)
-Segmen A–C (0 < x < 113,5 mm). Bagian kiri potongan hanya memuat RA:
-∑F=0: RA-V=0 ⇒ V=276,6 N
-∑M=0: M=RA x=276,6 x N⋅mm
-Segmen C–B (113,5 < x < 226,9 mm). Bagian kiri potongan memuat RA dan Fp:
-V=RA-Fp=-276,6 N
-M=RA x-Fpx-L2=276,6 L-x N⋅mm
-Gaya geser berganti tanda di tengah bentang, sehingga momen lentur maksimum terjadi di titik C dan dihitung dengan Persamaan 59,
- | Mmaks=Fp L4 | (59)
-Mmaks=553,2×226,94=31.382 N⋅mm (nominal)
-Mmaks=64.808 N⋅mm (maksimum)
-b. Tegangan lentur dan pemilihan penampang
-Plat menahan beban pada sisi lebarnya, sehingga tinggi penampang h searah Fp. Modulus penampang dan tegangan lentur dihitung dengan Persamaan 60,
- | S=b h26;  σ=MS | (60)
-Untuk plat 4 × 20 mm dari model CAD v3, S = 4 × 20²/6 = 266,7 mm³:
-σ=64.808266,7=243,0 MPa (maksimum);  n=260243,0=1,07
-Tabel 18 Tegangan, faktor keamanan, dan lendutan plat penekan
-Penampang | S (mm³) | σ nom. (MPa) | σ maks. (MPa) | n statis (maks.) | δ nom. (mm)
-4 × 20, AISI 304L anil (CAD v3) | 266,7 | 117,7 | 243,0 | 1,07 | 0,27
-4 × 25, AISI 304L anil (usulan) | 416,7 | 75,3 | 155,5 | 1,67 | 0,14
-4 × 20, AISI 304L cold-rolled | 266,7 | 117,7 | 243,0 | 2,14 | 0,27
-Perbandingan ketiga kandidat penampang disajikan pada Tabel 18; plat 4 × 20 mm anil hanya memiliki faktor keamanan luluh statis n = 1,07 (< 1,5) pada beban maksimum sehingga berisiko mengalami deformasi permanen saat menerima kacang terkeras. Karena itu plat penekan diperbesar menjadi 4 × 25 mm (AISI 304L anil, n = 1,67 ≥ 1,5), atau alternatifnya memakai AISI 304L cold-rolled 4 × 20 mm (n = 2,14). Pemeriksaan kelelahan lanjutan disajikan pada Lampiran. Lendutan di tengah bentang dihitung dengan Persamaan 61,
- | δ=Fp L348 E I;  I=b h312 | (61)
-δ=553,2×226,9348×190 000×5208=0,136 mm (plat 4 × 25, nominal)
-c. Baut plat
-Setiap ujung plat dibaut ke tab attachment dengan satu baut M5. Baut menerima gaya geser Fp/2. Luas inti baut M5 dengan diameter inti 4,019 mm adalah 12,69 mm², sehingga tegangan gesernya dihitung dengan Persamaan 62,
- | τ=Fp/2π4 dc2 | (62)
-τ=276,612,69=21,8 MPa (nominal);  τ=45,0 MPa (maksimum)
-Tegangan geser ini rendah. Baut disarankan dari bahan stainless A2-70 karena terkena cairan CNSL dari kacang.
-Perhitungan Rangka
-a. Batang ring dudukan pisau
-Pisau STAY dan ADJS dibaut pada batang ring SHS 30 × 30 × 2 mm yang membentang L = 370 mm di antara dua tiang rangka. Batang ini dimodelkan sebagai balok tumpuan sederhana dengan dua beban di tengah bentang. Beban vertikal adalah reaksi gaya kupas dan gesek pisau, Pv=Fp-Fg,rel/2 = 270,1 N, dan beban horizontal adalah gaya pegas pisau, Ph=W = 126,9 N. Prosedur irisan sama dengan plat penekan: setiap segmen memiliki gaya geser konstan ±P/2, dan momen maksimum terjadi di tengah bentang, M=PL/4 (Gambar 21).
-Gambar 21 Batang ring dudukan pisau: diagram benda bebas, irisan, SFD, dan BMD bidang vertikal (beban nominal)
-Penampang SHS 30 × 30 × 2 memiliki I = (30⁴ − 26⁴)/12 = 29.419 mm⁴ dan S = I/15 = 1961 mm³. Momen pada kedua bidang menimbulkan tegangan maksimum di sudut penampang, yang dihitung dengan Persamaan 63,
- | σ=MvS+MhS=Pv+Ph L4 S | (63)
-σ=270,1+126,9×3704×1961=18,7 MPa (nominal)
-σ=38,6 MPa (maksimum)
-Faktor keamanan terhadap σy = 250 MPa adalah 13,4 (nominal) dan 6,5 (maksimum). Lendutan vertikal di tengah bentang adalah 0,048 mm, sehingga celah pisau tidak berubah berarti.
-b. Batang dudukan bantalan
-Bantalan kiri poros bawah duduk di tengah batang samping SHS 30 × 30 × 2 dengan bentang 270 mm. Batang ini menerima reaksi bantalan RBz = 505,9 N (vertikal) dan RBy = 407,3 N (horizontal) dari bagian 5. SFD dan BMD bidang vertikal ditunjukkan pada Gambar 22. Dengan Persamaan 63 diperoleh
-Gambar 22 Batang dudukan bantalan kiri poros bawah: diagram benda bebas, irisan, SFD, dan BMD bidang vertikal (beban nominal)
-σ=505,9+407,3×2704×1961=31,4 MPa (nominal)
-σ=64,5 MPa (maksimum)
-Faktor keamanannya 8,0 (nominal) dan 3,9 (maksimum).
-c. Kaki rangka
-Massa alat dari model CAD v3 adalah 39,7 kg. Setiap kaki depan menerima setengah berat alat dan gaya kaki, ditambah setengah reaksi bantalan terbesar, Pkaki = 560 N (nominal) dan 945 N (maksimum). Kaki SHS 30 × 30 × 2 setinggi 800 mm memiliki luas A = 224 mm² dan jari-jari girasi k=I/A = 11,46 mm. Kondisi ujung paling buruk diambil terjepit di bawah dan bebas di atas, sehingga panjang efektifnya Le = 2 × 800 = 1600 mm dan rasio kelangsingannya Le/k = 140. Beban kritis menurut Euler dan Rankine dihitung dengan Persamaan 62 dan 65,
- | Pcr=π2EILe2 | (64)
- | Wcr=σc A1+aLek2 | (65)
-Pcr=π2×200 000×29.41916002=22.684 N
-Wcr=320×2241+17500×139,62=19.917 N
-dimana σc = 320 MPa dan a = 1/7500 untuk baja lunak. Faktor keamanan tekuk berdasarkan Rankine adalah 35,6 (nominal) dan 21,1 (maksimum), sehingga kaki rangka aman.
-d. Stabilitas terhadap guling
-Pedal berada di depan alat. Saat operator menekan pedal ke bawah, gaya kaki cenderung menggulingkan alat terhadap kaki depan (titik O). Momen penahan berasal dari berat alat yang bekerja di pusat massa, 150 mm di belakang titik O, sedangkan momen guling berasal dari gaya kaki pada jarak terjauh telapak kaki, y = 335,5 + 170 = 505,5 mm dari bidang tengah alat atau 355,5 mm dari titik O (Gambar 23). Faktor keamanan guling dihitung dengan Persamaan 66,
-Gambar 23 Stabilitas alat terhadap gaya kaki pada pedal (tampak samping)
- | FSguling=∑Mpenahan∑Mguling=m g×150Fkaki y-150 | (66)
-FSguling=39,7×9,81×15081,2×355,5=2,02 (nominal)
-FSguling=0,99 (maksimum)
-Pada beban maksimum faktor keamanan guling hampir 1, sehingga alat dapat terangkat di sisi belakang jika operator menginjak keras saat kacang terkeras lewat. Karena itu rangka pedal diberi kaki atau landasan lantai yang menjangkau sampai y ≥ 550 mm, sehingga titik guling berpindah ke depan telapak kaki dan gaya kaki tidak lagi menghasilkan momen guling.
-Rekapitulasi Hasil Perhitungan
-Hasil perhitungan teknik dasar dirangkum pada Tabel 19. Semua komponen memenuhi syarat setelah perubahan ukuran yang ditunjukkan pada kolom keterangan.
-Tabel 19 Rekapitulasi hasil perhitungan teknik dasar
-No. | Komponen | Kriteria | Hasil (nominal / maksimum) | Keterangan
-1 | Kapasitas | ≥ 8 kg per 4 jam | 16,3 kg per 4 jam | memenuhi
-2 | Putaran poros | ≥ 15,48 rpm | 15,74 rpm | rasio pedal 17T/54T
-3 | Gaya kaki | – | 81 / 166 N | daya rata-rata 33 W
-4 | Rantai ANSI 50 / 40 / 25 | n ≥ 7 | 29,3 / 21,7 / 151 (maks.) | rantai dan sprocket tetap
-5 | Poros bawah | d≥dmin | dmin = 20,32 mm; FS puncak 6,00 | diubah ke Ø25
-6 | Poros atas | d≥dmin | dmin = 16,63 mm; FS puncak 7,38 | Ø20 tetap
-7 | Poros pedal | d≥dmin | dmin = 15,72 / 19,89 mm | Ø20 (usulan baru)
-8 | Pasak | l ≤ panjang hub | l perlu maks. 25,1 mm | 10 × 8 (Ø25), 8 × 7 (Ø20)
-9 | Bantalan | LH ≥ 8000 jam | UCP205: 175.426 jam (maks.) | UCP205 / UCP204
-10 | Pegas ADJS | τ ≤ 280 MPa | 232 MPa | memenuhi
-11 | Pegas rel | τ ≤ 280 MPa | 307 MPa | batasi defleksi ±9,1 mm
-12 | Plat penekan | n statis ≥ 1,5 | 4 × 20: 1,07; 4 × 25: 1,67 (maks.) | diubah ke 4 × 25
-13 | Ring dudukan pisau | σ ≤ 250 MPa | 38,6 MPa (maks.) | memenuhi
-14 | Kaki rangka | FS tekuk | 21,1 (maks.) | memenuhi
-15 | Stabilitas guling | FS ≥ 1,5 | 2,02 / 0,99 | rangka pedal sampai y ≥ 550 mm
+Pendahuluan
+a. Tujuan dan Lingkup
+Bagian ini memuat perhitungan umum alat pengupas kacang mete berpenggerak engkol manual pada tingkat preliminary design sesuai lingkup Tugas 6. Perhitungan dimulai dari gaya yang dibutuhkan untuk memecah cangkang kacang mete, diteruskan melalui plat penekan, rantai, dan poros hingga diperoleh gaya pedal, kemudian dilanjutkan dengan kapasitas, kinematika, energi dan daya, elemen mesin, statika rangka dan kestabilan, dinamika, kekuatan bahan, serta evaluasi kelayakan desain awal.
+b. Urutan Perhitungan
+Perhitungan disusun mengikuti aliran gaya dan sebab-akibat, sehingga setiap tahap memakai hasil tahap sebelumnya:
+a.	gaya penggerak dari zona pisau hingga pedal (Subbagian 2);
+b.	kapasitas alat terhadap target DRO (Subbagian 3);
+c.	kinematika mekanisme (Subbagian 4);
+d.	energi dan daya operator (Subbagian 5);
+e.	pasak sprocket dan sekrup pengunci (Subbagian 6);
+f.	poros atas terhadap gabungan lentur dan puntir (Subbagian 7);
+g.	collar penahan aksial poros (Subbagian 8);
+h.	statika rangka dan kestabilan alat (Subbagian 9);
+i.	dinamika sistem penggerak (Subbagian 10);
+j.	kekuatan bahan plat penekan, poros bawah, lendutan, dan puntiran poros (Subbagian 11);
+k.	bantalan dan rantai RS40 (Subbagian 12);
+l.	relevansi cabang perhitungan Tugas 6 (Subbagian 13);
+m.	rekapitulasi dan evaluasi kelayakan desain awal (Subbagian 14).
+c. Asumsi Umum
+a.	Gaya fraktur cangkang Ff = 390,5 N, yaitu beban tekan rata-rata kacang mete lokal Jawa Tengah pada orientasi sejajar sumbu longitudinal [INSERT CITATION: Sudaryanto dkk. 2022].
+b.	Interaksi kacang mete dengan mata pisau disederhanakan menjadi satu gaya reaksi pisau sebesar Ff yang bekerja berlawanan dengan gaya aksi plat penekan.
+c.	Gesekan diabaikan pada perhitungan gaya, kinematika, dan energi (efisiensi transmisi 100%). Pengaruh beban kejut diperhitungkan pada pemeriksaan poros melalui faktor kejut.
+d.	Analisis bersifat kuasi-statis; berat kacang mete (0,053 N) dan gaya inersia diabaikan karena kecepatan mekanisme rendah.
+e.	Satu putaran poros atas menghasilkan tepat satu proses pengupasan, karena jarak antarplat (21 pitch) sama dengan jumlah gigi sprocket utama dan drum Saluran Muat memiliki satu kantong.
+f.	Gaya pedal bekerja tegak lurus lengan engkol, dan pada pemeriksaan poros semua gaya dianggap searah (posisi engkol terburuk).
+d. Data Masukan
+Data masukan perhitungan dirangkum pada Tabel 4. Data geometri diperoleh dari model CAD 3D konsep terbaru, sedangkan sifat bahan diambil dari kajian literatur Tugas 3.
+Tabel 4 Data masukan perhitungan
+Parameter | Simbol | Nilai | Sumber
+Gaya fraktur cangkang (orientasi D) | Ff | 390,5 N | [INSERT CITATION: Sudaryanto dkk. 2022]
+Massa rata-rata kacang mete | m | 5,42 g | [INSERT CITATION: Sudaryanto dkk. 2022]
+Deformasi cangkang saat retak | δ | 3,72 mm | [INSERT CITATION: Ojolo & Eweina 2019]
+Target kapasitas (DRO) | QDRO | 2 kg/jam | DRO Tugas 2
+Pitch / gigi sprocket utama (#50) | p, z | 15,875 mm; 21 | Model CAD
+Jumlah rantai utama / mata rantai | nr, K | 2; 84 | Model CAD
+Jarak sumbu sprocket utama | x | 500 mm | Model CAD
+Jarak pengikat plat ke rantai | L | 177 mm | Model CAD
+Sprocket RS40 (poros atas : drum) | z1 : z2 | 16 : 16 | Model CAD
+Jari-jari engkol | R | 165 mm | Model CAD
+Rasio engkol : poros atas | i | 1 : 1 | Model CAD
+Diameter poros | d | 20 mm | Model CAD
+Panjang hub sprocket #50 dan RS40 | – | 25 mm | Model CAD
+Putaran engkol rencana | n | 30 rpm | Tugas 6
+Efisiensi kerja operator | ηk | 70% | Tugas 6
+Rangka (lebar × dalam × tinggi) | – | 400 × 300 × 900 mm | Model CAD
+Profil rangka (baja Fe 360) | – | hollow 30 × 30 × 2 mm | RAB Tugas 6
+Plat penekan (AISI 304L) | – | 192 × 25 × 4 mm | Model CAD
+Bantalan poros | – | 4393N33, Ø20, l = 21,5 mm | Model CAD
+Modulus elastisitas / geser baja | E, G | 200 / 80 GPa | Literatur
+Gaya Penggerak dari Zona Pisau hingga Pedal
+Seluruh diagram benda bebas pada bagian ini mengikuti kondisi kesetimbangan dua dimensi ΣFx = 0, ΣFy = 0, dan ΣMO = 0 [INSERT CITATION: Meriam & Kraige 2012].
+a. Gaya pada Kacang Mete
+Skema zona pisau dan diagram benda bebas kacang mete ditunjukkan pada Gambar 6. Plat penekan memberikan gaya aksi Fp ke bawah, sedangkan mata pisau memberikan gaya reaksi Rpisau ke atas yang besarnya sama dengan gaya fraktur cangkang (Persamaan 1).
+Gambar 6 (a) Skema zona pisau dan (b) diagram benda bebas kacang mete
+Rpisau = Ff = 390,5 N	(1)
+ΣFy = Rpisau − Fp = 0  →  Fp = 390,5 N	(2)
+b. Gaya pada Plat Penekan
+Diagram benda bebas plat penekan ditunjukkan pada Gambar 7. Plat diikat pada dua rantai #50 berjarak L = 177 mm dan kacang mete dianggap berada di tengah bentang. Kesetimbangan gaya vertikal dan momen terhadap titik pengikat kiri dinyatakan dengan Persamaan (3) dan (4).
+Gambar 7 Diagram benda bebas plat penekan
+ΣFy = Fp − T1 − T2 = 0	(3)
+ΣM1 = Fp · (L/2) − T2 · L = 0  →  T1 = T2 = Fp/2 = 195,3 N	(4)
+Gaya tarik efektif total kedua rantai adalah Ft = T1 + T2 = 390,5 N.
+c. Rantai dan Torsi Poros Atas
+Rantai rol hanya meneruskan gaya tarik. Ketika sprocket atas diputar, bagian yang tegang adalah untai naik, bagian bawah sprocket bawah, dan untai turun di bawah plat, sedangkan untai di atas plat kendur (Gambar 8). Diagram benda bebas sprocket atas ditunjukkan pada Gambar 9.
+Gambar 8 Skema lintasan gaya pada rantai utama
+Gambar 9 Diagram benda bebas sprocket atas (gaya akibat rantai utama)
+Diameter pitch sprocket dihitung dengan Persamaan (5) [INSERT CITATION: Khurmi & Gupta 2005], [INSERT CITATION: Singh 2011].
+dp = p · cosec(180°/z)	(5)
+dp = 15,875 / sin(180°/21) = 106,51 mm  →  rp = 53,26 mm
+Kesetimbangan momen terhadap sumbu poros atas menghasilkan torsi poros (Persamaan 6), dan kesetimbangan gaya vertikal menghasilkan reaksi poros akibat tarikan rantai (Persamaan 7).
+ΣMO = 0  →  Ts = Ft · rp = 390,5 × 0,05326	(6)
+Ts = 20,80 N·m
+ΣFy = 0  →  Ry = Ft = 390,5 N	(7)
+d. Pemeriksaan Rantai #50
+Beban total sisi tegang rantai adalah W = FT + FC + FS [INSERT CITATION: Khurmi & Gupta 2005]. Karena kecepatan rantai sangat rendah, tegangan sentrifugal FC dan tegangan lendutan FS diabaikan, sehingga beban setiap rantai sama dengan T1 (Persamaan 8). Kekuatan putus dan faktor keamanan rantai dihitung dengan Persamaan (9).
+W ≈ T1 = 195,3 N	(8)
+WB = 106 · p²  ;  n = WB / W	(9)
+WB = 106 × 15,875² = 26.714 N  ;  n = 26.714 / 195,3 = 136,8
+Faktor keamanan 136,8 jauh di atas nilai minimum 7 untuk rantai rol pitch 12–25 mm pada 50 rpm [INSERT CITATION: Khurmi & Gupta 2005], sehingga rantai #50 bukan elemen kritis.
+e. Gaya Pedal
+Engkol terpasang langsung pada ujung persegi 14 mm poros atas (rasio 1 : 1). Diagram benda bebas engkol ditunjukkan pada Gambar 10, dan kesetimbangan momennya menghasilkan gaya pedal (Persamaan 10).
+Gambar 10 Diagram benda bebas engkol (pedal)
+Fpedal = Ts / (i · R) = 20,80 / (1 × 0,165) = 126,0 N	(10)
+Gaya ini merupakan gaya puncak yang hanya bekerja sesaat ketika plat menekan kacang mete hingga cangkangnya retak.
+f. Pemeriksaan dengan Kerja Virtual
+Pada sistem ideal tanpa gesekan, kerja virtual seluruh gaya aktif bernilai nol [INSERT CITATION: Meriam & Kraige 2012]. Untuk putaran virtual δθ, pegangan bergerak R·δθ dan plat bergerak rp·δθ (Persamaan 11).
+δU = Fpedal · R · δθ − Fp · rp · δθ = 0	(11)
+Fpedal = Fp · rp / R = 390,5 × 53,26 / 165 = 126,0 N
+Hasilnya identik dengan Persamaan (10). Keuntungan mekanis sistem adalah MA = Fp/Fpedal = R/rp = 3,10 [INSERT CITATION: Singh 2011].
+Kapasitas Alat
+Target DRO ≥ 8 kg per 4 jam setara 2 kg/jam. Jumlah butir yang harus dikupas, kapasitas teoretis, kapasitas efektif, dan putaran minimum dihitung dengan Persamaan (12) sampai (15).
+NDRO = QDRO / m = 2.000 / 5,42 = 369,0 butir/jam	(12)
+Nteo = 60 · n  ;  Nef = ηk · Nteo	(13)
+Nteo = 60 × 30 = 1.800 butir/jam  ;  Nef = 0,70 × 1.800 = 1.260 butir/jam
+Q = Nef · m = 1.260 × 5,42 × 10⁻³ = 6,83 kg/jam	(14)
+nmin = NDRO / (60 · ηk) = 369,0 / (60 × 0,70) = 8,79 rpm	(15)
+Kapasitas efektif 6,83 kg/jam melampaui target DRO 2 kg/jam dengan rasio 3,4 kali, dan target sudah terpenuhi pada putaran engkol minimal 8,79 rpm.
+Kinematika Mekanisme
+Skema kinematika berskala ditunjukkan pada Gambar 11. Engkol, sprocket utama #50, dan sprocket RS40 berada pada poros atas yang sama. Arah kecepatan tangensial pegangan pedal vh selalu menyinggung lintasan lingkaran pegangan dan tegak lurus lengan engkol; demikian pula kecepatan rantai v pada lingkaran pitch sprocket.
+Gambar 11 Skema kinematika berskala mekanisme pengupas beserta arah kecepatan tangensial pegangan pedal (vh) dan rantai (v)
+Rasio kecepatan rantai RS40, kecepatan sudut poros, kecepatan rantai dan plat, serta kecepatan pegangan dihitung dengan Persamaan (16) sampai (19) [INSERT CITATION: Khurmi & Gupta 2005], [INSERT CITATION: Singh 2011].
+V.R. = n1/nd = z2/z1 = 16/16  →  nd = 30 rpm	(16)
+ω = 2π · n / 60 = 2π × 30 / 60 = 3,142 rad/s	(17)
+v = vp = z · p · n / 60 = 21 × 0,015875 × 30 / 60 = 0,167 m/s	(18)
+vh = ω · R = 3,142 × 0,165 = 0,518 m/s	(19)
+Selang waktu antara dua plat yang melewati zona pisau (Persamaan 20) sama dengan selang waktu antarkantong drum, tdrum = 60/nd = 2,00 s, sehingga setiap plat menerima tepat satu kacang mete.
+tplat = 21 · p / v = 0,3334 / 0,167 = 2,00 s	(20)
+Jumlah mata rantai diperiksa dengan Persamaan (21) [INSERT CITATION: Khurmi & Gupta 2005]; hasilnya pada Tabel 5 sama dengan model CAD.
+K = (z1 + z2)/2 + 2x/p + [(z2 − z1)/2π]² · p/x	(21)
+Tabel 5 Pemeriksaan jumlah mata rantai
+Rantai | z1 : z2 | x (mm) | K hitung | K model CAD
+Rantai utama #50 | 21 : 21 | 500,0 | 84,0 | 84
+Rantai RS40 ke drum | 16 : 16 | 139,7 | 38,0 | 38
+Energi dan Daya Operator
+Energi pengupasan per butir sama dengan luas daerah di bawah kurva gaya–deformasi cangkang hingga retak [INSERT CITATION: Beer dkk. 2012]. Untuk hubungan linear (Gambar 12), energi tersebut dihitung dengan Persamaan (22). Nilai δ = 3,72 mm adalah deformasi saat retak terbesar yang dilaporkan pada uji tekan 10 mm/menit [INSERT CITATION: Ojolo & Eweina 2019], dipilih agar estimasi konservatif.
+Gambar 12 Model kurva gaya–deformasi cangkang hingga retak
+U = ½ · Ff · δ = 0,5 × 390,5 × 0,00372 = 0,726 J	(22)
+Ejam = U · Nteo  ;  Prata = Ejam / 3.600	(23)
+Ejam = 0,726 × 1.800 = 1.307 J/jam  ;  Prata = 1.307 / 3.600 = 0,363 W
+Daya puncak terjadi sesaat sebelum cangkang retak dan dihitung dari torsi dan kecepatan sudut poros (Persamaan 24) [INSERT CITATION: Beer dkk. 2012]. Durasi pembebanan dalam satu putaran dihitung dengan Persamaan (25), dengan θ = δ/rp = 0,0698 rad.
+Ppuncak = Ts · ω = 20,80 × 3,142 = 65,3 W	(24)
+Δt = θ / ω = 0,0698 / 3,142 = 0,022 s	(25)
+Gambar 13 Profil daya operator dalam satu putaran engkol pada n = 30 rpm
+Daya berkelanjutan operator dengan engkol satu tangan adalah 54 ± 14 W [INSERT CITATION: Jansen & Slob 2003]. Daya rata-rata 0,363 W jauh di bawah nilai tersebut, sedangkan daya puncak 65,3 W hanya bekerja 0,022 s dari 2 s per putaran (Gambar 13). Dari sisi energi dan daya, alat layak dioperasikan secara manual.
+Pasak Sprocket dan Sekrup Pengunci
+a. Ukuran Pasak dan Alur
+Pasak dipakai pada seluruh sprocket dan drum, yaitu dua sprocket #50 z = 21 dan satu sprocket RS40 z = 16 pada poros atas, dua sprocket #50 z = 21 pada poros bawah, serta drum Saluran Muat dan sprocket RS40 z = 16 pada poros drum (Gambar 14). Pada poros atas dan sprocket RS40 drum, pasak meneruskan torsi. Pada sprocket poros bawah dan drum, torsinya sangat kecil, sehingga pasak terutama menjaga posisi sudut komponen terhadap poros. Sprocket RS40 pada model sudah memiliki alur hub lebar 6 mm dan dalam 2,8 mm, sesuai pasak 6 × 6 untuk poros 17–22 mm menurut DIN 6885-1 [INSERT CITATION: DIN 6885-1]. Agar seragam, ketujuh komponen tersebut memakai pasak sejajar bentuk A (kedua ujung bulat) 6 × 6 × 22 mm, karena alur poros berupa kantong tertutup yang dibuat dengan end mill. Tabel proporsi pada [INSERT CITATION: Khurmi & Gupta 2005] memberi 8 × 7 untuk diameter ini; ukuran 6 × 6 dipilih karena sesuai alur yang sudah ada dan merupakan ukuran standar pasar. Ukuran pasak dan alurnya ditunjukkan pada Tabel 6.
+Gambar 14 Skema penempatan pasak dan collar pada ketiga poros (tidak berskala)
+Tabel 6 Ukuran pasak dan alur pasak
+Bagian | Ukuran (mm) | Keterangan
+Pasak DIN 6885 A | 6 × 6 × 22, ujung R3 | Baja karbon, 7 buah
+Alur poros (t1) | lebar 6, dalam 3,5 +0,1 | Kantong 22 mm, end mill Ø6
+Alur hub (t2) | lebar 6, dalam 2,8 +0,1 | Tembus sepanjang hub 25 mm
+Celah di atas pasak | 3,5 + 2,8 − 6 = 0,3 | Disengaja agar hub mudah dipasang
+b. Gaya dan Panjang Minimum Pasak
+Torsi rencana pasak diambil torsi engkol penuh T = 20,80 N·m. Nilai ini konservatif karena setiap sprocket #50 hanya meneruskan 10,40 N·m. Torsi menimbulkan gaya tangensial F pada permukaan poros (Persamaan 26), yang bekerja pada sisi pasak di poros dan diimbangi gaya yang sama pada sisi pasak di hub (Gambar 15). Tegangan izin bahan pasak τ = 42 MPa dan σc = 70 MPa [INSERT CITATION: Khurmi & Gupta 2005].
+Gambar 15 (a) Penampang sambungan poros–pasak–hub dan (b) diagram benda bebas penampang pasak
+F = 2T / d = 2 × 20.800 / 20 = 2.080 N	(26)
+Panjang minimum berdasarkan geser dan tekan dihitung dengan Persamaan (27) dan (28) [INSERT CITATION: Khurmi & Gupta 2005]. Karena alur poros 3,5 mm, pasak hanya masuk hhub = t − t1 = 2,5 mm ke dalam hub, lebih kecil dari t/2 = 3 mm yang diasumsikan pada rumus. Oleh karena itu panjang minimum terhadap tekan dihitung dengan tinggi kontak sebenarnya.
+lgeser = 2T / (w · τ · d) = 41.600 / (6 × 42 × 20) = 8,25 mm	(27)
+ltekan = F / (hhub · σc) = 2.080 / (2,5 × 70) = 11,89 mm	(28)
+Panjang pasak dipilih l = 22 mm, yaitu ukuran standar yang tidak melebihi panjang hub 25 mm dan lebih besar dari kedua panjang minimum.
+c. Pemeriksaan Tegangan Pasak
+Tegangan pada pasak 6 × 6 × 22 dihitung dengan Persamaan (29) sampai (31).
+τk = F / (l · w) = 2.080 / (22 × 6) = 15,76 MPa	(29)
+σc,poros = F / (l · t1) = 2.080 / (22 × 3,5) = 27,01 MPa	(30)
+σc,hub = F / (l · hhub) = 2.080 / (22 × 2,5) = 37,82 MPa	(31)
+Faktor keamanan terhadap tegangan izin adalah 42/15,76 = 2,66 (geser), 70/27,01 = 2,59 (tekan sisi poros), dan 70/37,82 = 1,85 (tekan sisi hub). Sisi hub merupakan bagian terlemah. Kapasitas torsi pasak adalah 70 × 55 × 10 = 38.500 N·mm = 38,5 N·m, atau 1,85 kali torsi kerja. Dengan faktor kejut 1,5, faktor keamanannya masih 1,23.
+d. Pengaruh Alur Pasak pada Poros
+Tegangan puntir poros dan faktor kekuatan poros beralur (H. F. Moore) dihitung dengan Persamaan (32) dan (33) [INSERT CITATION: Khurmi & Gupta 2005], dengan kedalaman alur h = t1 = 3,5 mm.
+τp = 16T / (π · d³) = 16 × 20.800 / (π × 20³) = 13,24 MPa	(32)
+e = 1 − 0,2 · w/d − 1,1 · h/d = 1 − 0,2 × 6/20 − 1,1 × 3,5/20 = 0,75	(33)
+Kekuatan puntir poros beralur 56 × 0,75 = 41,9 MPa, sehingga faktor keamanannya 3,16. Pengaruh gabungan lentur dan puntir diperiksa pada Subbagian 7.
+e. Sekrup Pengunci Hub
+Pasak bentuk A tertahan aksial oleh ujung kantong alur poros, tetapi hub dapat bergeser di atas pasak karena alur hubnya tembus. Hub dikunci dengan sekrup pengunci tanpa kepala (set screw) yang menekan pasak. Rumus diameter sekrup pengunci pada [INSERT CITATION: Khurmi & Gupta 2005] berlaku jika sekrup menggantikan pasak (Persamaan 34). Di sini torsi sudah diteruskan pasak, sehingga sekrup hanya menahan posisi aksial.
+d = 0,125 · D + 8 = 0,125 × 20 + 8 = 10,5 mm	(34)
+F = 6,6 · d2,3 = 6,6 × 62,3 = 407 N  ;  T = F · D/2 = 4,1 N·m	(35)
+Gaya tahan sekrup M6 sebesar 407 N (Persamaan 35) jauh di atas gaya aksial pada sprocket yang hampir nol, tetapi torsi 4,1 N·m jauh di bawah torsi kerja; hal ini menegaskan bahwa pasak diperlukan. Spesifikasi sekrup pengunci ditunjukkan pada Tabel 7. Lubang sekrup dibor Ø5 mm lalu di-tap M6 × 1 di tengah panjang hub, tepat di atas alur pasak. Pada drum, kepala sekrup masuk ±17 mm di bawah permukaan drum, dan lubangnya ditempatkan berseberangan dengan kantong drum agar tidak mengganggu aliran kacang mete.
+Tabel 7 Spesifikasi sekrup pengunci hub
+Komponen | Tebal hub di atas alur | Sekrup | Jml
+#50 z = 21, poros atas | 38,1 − 12,8 = 25,3 mm | M6 × 20 ISO 4026 (ujung rata) | 2
+RS40 z = 16, poros atas dan drum | 23 − 12,8 = 10,2 mm | M6 × 8 ISO 4026 (ujung rata) | 2
+#50 z = 21, poros bawah | 38,1 − 12,8 = 25,3 mm | M6 × 20 ISO 4026 (ujung rata) | 2
+Drum Ø100 × 50, poros drum | 50 − 12,8 = 37,2 mm | M6 × 20 ISO 4026 (ujung rata) | 1
+Poros Atas terhadap Gabungan Lentur dan Puntir
+a. Model Pembebanan dan Reaksi Bantalan
+Poros atas Ø20 mm ditumpu dua bantalan 4393N33 di A (x = −209,5 mm) dan B (x = +209,5 mm), dengan asumsi bantalan menempel pada muka luar batang rangka x = ±200 mm (L = 419 mm). Beban berupa tarikan rantai 195,3 N pada sprocket C (x = −104 mm) dan D (x = +104 mm), serta gaya pedal 126,0 N di engkol (x = +240 mm). Diagram benda bebas, momen lentur, dan momen puntir ditunjukkan pada Gambar 16.
+Gambar 16 (a) Diagram benda bebas, (b) diagram momen lentur, dan (c) diagram momen puntir poros atas
+Reaksi bantalan dihitung dengan Persamaan (36) dan (37) [INSERT CITATION: Meriam & Kraige 2012].
+ΣMA = 0  →  RB · 419 = 195,3 × 105,5 + 195,3 × 313,5 + 126,0 × 449,5	(36)
+RB = 138.468 / 419 = 330,5 N
+ΣFy = 0  →  RA = 2 × 195,3 + 126,0 − 330,5 = 186,1 N	(37)
+b. Momen Lentur dan Momen Puntir
+Momen lentur di titik C, D, dan B dihitung dengan Persamaan (38) sampai (40). Momen puntir bernilai 20,80 N·m antara engkol dan D, 10,40 N·m antara D dan C, dan nol di kiri C.
+MC = RA × 105,5 = 186,1 × 105,5 = 19.636 N·mm = 19,6 N·m	(38)
+MD = RA × 313,5 − 195,3 × 208 = 17.729 N·mm = 17,7 N·m	(39)
+MB = −126,0 × 30,5 = −3.843 N·mm = −3,8 N·m	(40)
+Penampang kritis adalah D, karena momen lentur yang besar (17,7 N·m) bekerja bersama torsi penuh (20,80 N·m). Di C momen lentur sedikit lebih besar, tetapi torsinya hanya setengah.
+c. Momen Ekuivalen dan Tegangan
+Untuk poros berputar dengan beban tiba-tiba (kejut ringan) saat cangkang retak, faktor kejut dan kelelahan diambil Km = 2,0 dan Kt = 1,5 [INSERT CITATION: Khurmi & Gupta 2005]. Momen puntir ekuivalen dan momen lentur ekuivalen di D dihitung dengan Persamaan (41) dan (42).
+Te = √[(Km · M)² + (Kt · T)²]	(41)
+Te = √[(2,0 × 17,73)² + (1,5 × 20,80)²] = 47,2 N·m
+Me = ½ · [Km · M + Te] = ½ × (35,46 + 47,23) = 41,3 N·m	(42)
+Tegangan geser dan tegangan lentur maksimum dihitung dengan Persamaan (43) dan (44), dan dibandingkan dengan tegangan izin ASME untuk poros dengan alur pasak, yaitu τ = 42 MPa dan σ = 84 MPa [INSERT CITATION: Khurmi & Gupta 2005].
+τ = 16 · Te / (π · d³) = 16 × 47.230 / 25.133 = 30,1 MPa	(43)
+σ = 32 · Me / (π · d³) = 32 × 41.345 / 25.133 = 52,6 MPa	(44)
+Faktor keamanan terhadap tegangan izin adalah n = 42/30,1 = 1,40 untuk geser dan n = 84/52,6 = 1,60 untuk lentur.
+Diameter poros minimum yang dibutuhkan dihitung dengan Persamaan (45).
+dmin = [16 · Te / (π · τ)]1/3	(45)
+dmin = [16 × 47.230 / (π × 42)]1/3 = 17,9 mm
+Diameter minimum 17,9 mm lebih kecil dari diameter poros 20 mm, sehingga poros atas aman terhadap gabungan lentur dan puntir. Tanpa faktor kejut, tegangannya hanya 17,4 MPa (geser) dan 28,7 MPa (lentur).
+Collar Penahan Aksial Poros
+Bantalan 4393N33 menumpu beban radial tetapi tidak mengunci posisi aksial poros. Setiap poros diberi dua collar standar DIN 705 bentuk A ukuran 20 (Ø20 × Ø32 × 14 mm, satu sekrup M6) di sisi luar kedua bantalan [INSERT CITATION: DIN 705], seperti ditunjukkan pada Gambar 14. Daftar collar ditunjukkan pada Tabel 8.
+Tabel 8 BOM collar poros
+No | Komponen | Spesifikasi | Material | Jml | Lokasi
+1 | Collar poros atas | DIN 705 A 20; Ø20 × Ø32 × 14; M6 | Baja, lapis seng | 2 | Sisi luar bantalan A dan B
+2 | Collar poros drum | DIN 705 A 20; Ø20 × Ø32 × 14; M6 | Baja, lapis seng | 2 | Sisi luar kedua bantalan
+3 | Collar poros bawah | DIN 705 A 20; Ø20 × Ø32 × 14; M6 | Baja, lapis seng | 2 | Sisi luar kedua bantalan
+ | Total |  |  | 6 | 
+Pada poros atas, ruang antara bantalan B dan ujung persegi poros hanya sekitar 11 mm, lebih kecil dari lebar collar 14 mm. Collar kanan poros atas perlu dipindahkan ke sisi dalam bantalan B, atau panjang ujung persegi disesuaikan pada model.
+Statika Rangka dan Kestabilan Alat
+a. Gaya Luar dan Berat Alat
+Gaya rantai, gaya plat penekan, dan reaksi pisau merupakan gaya dalam yang saling meniadakan pada rangka. Poros atas ditarik ke bawah oleh untai tegang sebesar 390,5 N, poros bawah ditarik ke atas oleh kedua untai tegang sebesar 2 × 390,5 = 781 N (Subbagian 11.b), dan dudukan V-guide menerima reaksi pisau 390,5 N ke bawah. Jumlah ketiganya nol (Persamaan 46) [INSERT CITATION: Meriam & Kraige 2012], sehingga gaya luar yang bekerja pada alat hanya berat alat W dan gaya pedal dari operator.
+ΣFdalam = −390,5 + 781,0 − 390,5 = 0	(46)
+Massa alat diperkirakan dari geometri model CAD dengan massa jenis baja ρ = 7.860 kg/m³ [INSERT CITATION: Beer dkk. 2012]. Rangka memakai besi hollow 30 × 30 × 2 mm dengan luas penampang dan massa per meter pada Persamaan (47), serta panjang total batang sekitar 8,92 m. Rincian perkiraan massa ditunjukkan pada Tabel 9.
+At = 30² − 26² = 224 mm²  ;  mt = At · ρ = 224 × 10⁻⁶ × 7.860 = 1,76 kg/m	(47)
+Tabel 9 Perkiraan massa alat
+Komponen | Jumlah | Massa (kg)
+Rangka hollow 30 × 30 × 2 (± 8,92 m) | 1 set | 15,7
+Poros Ø20 (500, 500, dan 450 mm) | 3 | 3,6
+Sprocket #50 z = 21 (pelat + hub Ø76,2) | 4 | 4,4
+Sprocket RS40 z = 16 (pelat + hub Ø46) | 2 | 0,7
+Rantai #50, 2 × 84 mata (± 1,02 kg/m) | 2 | 2,7
+Rantai RS40, 38 mata (± 0,65 kg/m) | 1 | 0,3
+Plat penekan 192 × 25 × 4 mm | 4 | 0,6
+Bantalan 4393N33 | 6 | 0,9
+Hopper, Saluran Muat, V-guide, cover, engkol (perkiraan) | 1 set | 5,0
+Total |  | 33,9
+W = m · g = 33,9 × 9,81 = 333 N	(48)
+Nilai W ini merupakan perkiraan dan sebaiknya diganti dengan massa dari Inspect – Properties pada model CAD setelah material setiap komponen ditetapkan.
+b. Kestabilan terhadap Guling dan Geser
+Model kestabilan ditunjukkan pada Gambar 17(a). Engkol berputar pada bidang yang tegak lurus poros, sehingga tepi guling adalah kaki depan dan kaki belakang yang berjarak b = 300 mm. Tinggi sumbu poros atas hs = 670 + 19 = 689 mm, yaitu tinggi muka atas batang rangka ditambah tinggi pusat bantalan 19 mm [INSERT CITATION: McMaster-Carr 4393N33]. Poros dianggap berada di tengah lebar rangka dan pusat berat di tengah alas. Karena satu putaran menghasilkan tepat satu pengupasan (asumsi 1.c butir e), cangkang selalu retak pada sudut engkol θ yang sama setiap putaran. Sudut θ diukur dari posisi lengan engkol mendatar dengan pegangan bergerak ke bawah.
+Gambar 17 (a) Gaya luar pada rangka dan (b) faktor keamanan guling terhadap sudut engkol saat cangkang retak
+Faktor keamanan guling adalah perbandingan momen penahan akibat berat terhadap momen guling akibat gaya pedal terhadap tepi kaki [INSERT CITATION: Meriam & Kraige 2012] (Persamaan 49), dengan ytepi = ±150 mm dipilih pada tepi kaki ke arah komponen mendatar gaya pedal. Posisi pegangan dan komponen gaya pedal dinyatakan dengan Persamaan (50).
+n = W · (b/2) / MF  ;  MF = Fy · zh − Fz · (yh − ytepi)	(49)
+yh = R cos θ ; zh = hs − R sin θ ; Fy = −F sin θ ; Fz = −F cos θ	(50)
+Pada θ = 0° gaya pedal vertikal ke bawah dan pegangan hanya 15 mm di luar tepi kaki, sedangkan pada θ = 270° gaya pedal mendatar di puncak lintasan pegangan (zh = 854 mm). Kedua kasus dihitung dengan Persamaan (51) dan (52).
+θ = 0° :  n = 333 × 0,150 / (126,0 × 0,015) = 49,9 / 1,89 = 26,4	(51)
+θ = 270° :  n = 333 × 0,150 / (126,0 × 0,854) = 49,9 / 107,6 = 0,46	(52)
+Hasil untuk seluruh sudut ditunjukkan pada Gambar 17(b). Nilai terkecil n = 0,45 terjadi pada θ = 258°, dan n < 1 pada rentang 64°–139° serta 186°–328°. Untuk posisi terburuk, berat minimum agar alat tidak terguling adalah Wmin = 126,0 × 0,854/0,150 = 717 N (73 kg). Artinya, jika alat berdiri bebas dan fase engkol tidak diatur, alat dapat terguling saat cangkang retak.
+Koefisien gesek minimum antara kaki dan lantai agar alat tidak tergeser dihitung dengan Persamaan (53) [INSERT CITATION: Meriam & Kraige 2012]. Nilai terbesarnya 0,41 pada θ = 248°, sedangkan pada rentang θ = 0°–30° nilainya paling besar 0,14.
+μmin = |Fy| / (W − Fz)	(53)
+Ke arah sumbu poros, pegangan berada 40 mm di luar tepi rangka (x = 240 mm terhadap 200 mm). Gaya pedal vertikal maksimum 126,0 N menghasilkan n = 333 × 0,200/(126,0 × 0,040) = 13,2, sehingga arah ini aman.
+Rekomendasi: (1) atur fase engkol saat perakitan, yaitu posisi plat pada rantai terhadap lengan engkol, sehingga plat mencapai zona pisau ketika lengan engkol berada pada θ = 0°–30° (mendatar hingga 30° di bawah mendatar, pegangan bergerak ke bawah). Pada rentang ini n ≥ 7,98 dan operator menekan ke bawah, sehingga gaya pedal justru menambah gaya normal pada kaki. Atau (2) kaki rangka dibaut ke lantai atau landasan, sehingga kestabilan tidak bergantung pada fase engkol.
+c. Kekuatan Batang Rangka Penumpu Bantalan
+Setiap bantalan dibaut pada batang mendatar rangka yang menghubungkan kaki depan dan kaki belakang (bentang 270 mm). Batang dimodelkan sebagai balok tumpuan sederhana dengan beban terpusat di tengah, yang lebih konservatif daripada sambungan las yang sebenarnya jepit. Beban terbesar adalah reaksi bantalan poros bawah 390,5 N. Momen inersia, tegangan lentur, dan lendutan batang dihitung dengan Persamaan (54) sampai (56) [INSERT CITATION: Beer dkk. 2012].
+I = (30⁴ − 26⁴)/12 = 29.419 mm⁴  ;  S = I/c = 29.419/15 = 1.961 mm³	(54)
+σ = M/S = (P · L/4)/S = (390,5 × 270/4)/1.961 = 13,4 MPa	(55)
+δ = P · L³ / (48 · E · I)	(56)
+δ = 390,5 × 270³ / (48 × 200.000 × 29.419) = 0,027 mm
+Bahan rangka baja struktural Fe 360 (setara BJ 37) memiliki σu = 360 MPa dan σy = 220 MPa [INSERT CITATION: Khurmi & Gupta 2005]. Faktor keamanan berdasarkan kekuatan tarik adalah 360/13,4 = 26,8, jauh di atas nilai 8 untuk baja dengan beban hidup [INSERT CITATION: Khurmi & Gupta 2005]. Pada bantalan poros bawah, gaya rantai mengarah ke atas sehingga dua baut M8 setiap bantalan menerima tarik sekitar 195 N, nilai yang sangat kecil. Beban tekan kaki (paling besar (W + Fpedal)/2 ≈ 230 N per kaki) juga jauh di bawah beban tekuk Euler kaki 30 × 30 × 2 dengan panjang bebas 340 mm, yaitu Pcr = π²EI/L² ≈ 502 kN [INSERT CITATION: Beer dkk. 2012].
+Dinamika Sistem Penggerak
+Bagian ini memeriksa apakah gaya inersia dapat diabaikan (asumsi 1.3d) dan apakah putaran sistem membantu operator seperti roda gila. Semua bagian berputar terhadap porosnya, sedangkan rantai dan plat bergerak lurus dengan kecepatan v = ω · rp. Momen inersia ekuivalen terhadap poros atas dan energi kinetik sistem dihitung dengan Persamaan (57) dan (58) [INSERT CITATION: Singh 2011]. Rincian momen inersia ditunjukkan pada Tabel 10; sprocket dimodelkan sebagai cakram pelat ditambah hub berongga, dan engkol sebagai batang 0,4 kg dengan pegangan 0,15 kg.
+Ieq = ΣIputar + Σmlurus · rp²	(57)
+Tabel 10 Momen inersia ekuivalen sistem terhadap poros atas
+Bagian | Massa (kg) | I (kg·m²)
+Poros atas: 2 sprocket #50, 1 sprocket RS40, poros, engkol | – | 0,01030
+Poros bawah: 2 sprocket #50 dan poros | – | 0,00243
+Poros drum: drum Ø100, sprocket RS40, poros | – | 0,00146
+Rantai #50 dan plat penekan (m · rp²) | 3,32 | 0,00943
+Rantai RS40 (m · rp,16²) | 0,31 | 0,00033
+Total Ieq |  | 0,0240
+Ek = ½ · Ieq · ω² = 0,5 × 0,0240 × 3,142² = 0,118 J	(58)
+Energi kinetik sistem hanya 0,118/0,726 = 16% dari energi pengupasan satu butir (Persamaan 22), sehingga putaran sistem tidak mampu memecah cangkang dengan sendirinya. Gaya pedal 126,0 N harus diberikan langsung oleh operator; tidak ada efek roda gila. Torsi untuk mempercepat sistem dari diam hingga 30 rpm dalam ta = 0,5 s dihitung dengan Persamaan (59).
+Ta = Ieq · ω / ta  ;  Fa = Ta / R	(59)
+Ta = 0,0240 × 3,142 / 0,5 = 0,151 N·m  ;  Fa = 0,151 / 0,165 = 0,91 N
+Gaya percepatan 0,91 N hanya 0,7% dari gaya pedal 126,0 N, sehingga asumsi kuasi-statis pada Subbagian 2 sampai 7 dapat diterima. Sesaat setelah cangkang retak, torsi beban turun mendadak ke nol dan sisa gaya tangan mempercepat engkol, sehingga operator merasakan hentakan ringan. Karena Ieq kecil, hentakan ini mudah dikendalikan, tetapi pegangan engkol sebaiknya bergagang putar dan berpermukaan kasar agar tidak terlepas dari genggaman.
+Kekuatan Bahan Komponen Utama
+Pemeriksaan pada bagian ini merupakan order-of-magnitude check sesuai batasan Tugas 6, bukan analisis rinci komponen kritis.
+a. Plat Penekan
+Plat penekan adalah pelat strip 192 × 25 × 4 mm yang dibaut pada dua rantai berjarak L = 177 mm. Beban dari kacang mete bekerja pada arah lebar 25 mm, sehingga plat melentur terhadap sumbu kuatnya (Gambar 18). Momen lentur maksimum, tegangan lentur, dan lendutan dihitung dengan Persamaan (60) sampai (62) [INSERT CITATION: Beer dkk. 2012].
+Gambar 18 (a) Diagram benda bebas, (b) penampang, dan (c) diagram momen lentur plat penekan
+M = Fp · L / 4 = 390,5 × 177 / 4 = 17.280 N·mm	(60)
+σ = M / S = 6M / (b · h²)	(61)
+σ = 6 × 17.280 / (4 × 25²) = 41,5 MPa
+δ = Fp · L³ / (48 · E · I)  ;  I = b · h³/12 = 5.208 mm⁴	(62)
+δ = 390,5 × 177³ / (48 × 200.000 × 5.208) = 0,043 mm
+Plat penekan dibuat dari baja tahan karat AISI 304L anil dengan sifat minimum σu = 485 MPa dan σy = 170 MPa menurut ASTM A240 [INSERT CITATION: ASTM A240]. Faktor keamanan berdasarkan kekuatan tarik adalah 485/41,5 = 11,7, memenuhi nilai 8 untuk beban hidup [INSERT CITATION: Khurmi & Gupta 2005], dan terhadap tegangan luluh 170/41,5 = 4,10 (untuk AISI 304 dengan σy = 205 MPa nilainya 4,94). Lendutan 0,043 mm dapat diabaikan terhadap ukuran kacang mete (18,63–27,92 mm).
+b. Poros Bawah
+Seperti dijelaskan pada Subbagian 2.c, kedua untai yang melingkari sprocket bawah berada pada sisi tegang. Oleh karena itu setiap sprocket bawah menerima gaya 2T1 = 390,5 N ke atas, dua kali beban sprocket atas (Gambar 19). Sprocket bawah hanya berfungsi sebagai pengarah rantai, sehingga poros bawah tidak meneruskan torsi dan hanya menerima lentur. Kedua sprocket bawah dipasak, sehingga alur pasak berada tepat pada penampang dengan momen lentur terbesar (C' dan D'). Reaksi bantalan dan momen lentur maksimum dihitung dengan Persamaan (63) dan (64).
+Gambar 19 (a) Diagram benda bebas dan (b) diagram momen lentur poros bawah
+RA' = RB' = 2 × 390,5 / 2 = 390,5 N	(63)
+M = RA' × 105,5 = 41.198 N·mm = 41,2 N·m  (konstan antara C' dan D')	(64)
+Untuk poros yang hanya menerima lentur, momen ekuivalen adalah Km · M [INSERT CITATION: Khurmi & Gupta 2005]. Dengan Km = 2,0 seperti pada poros atas dan tegangan izin poros dengan alur pasak σ = 84 MPa [INSERT CITATION: Khurmi & Gupta 2005], tegangan lentur dan diameter minimum dihitung dengan Persamaan (65) dan (66).
+σ = 32 · Km · M / (π · d³) = 32 × 2,0 × 41.198 / (π × 20³) = 104,9 MPa	(65)
+dmin = [32 · Km · M / (π · σ)]1/3	(66)
+dmin = [32 × 2,0 × 41.198 / (π × 84)]1/3 = 21,5 mm
+Faktor keamanan terhadap tegangan izin adalah 84/104,9 = 0,80, dan diameter minimum 21,5 mm lebih besar dari 20 mm. Dengan tegangan izin ASME untuk baja poros tanpa spesifikasi, poros bawah berpasak Ø20 mm tidak memenuhi syarat. Poros bawah menerima momen lentur lebih besar daripada poros atas (41,2 terhadap 19,6 N·m) dan alur pasaknya berada pada penampang momen terbesar, sehingga merupakan poros yang paling kritis. Penyelesaiannya dibahas pada Subbagian 11.e.
+c. Lendutan Poros
+Lendutan poros dihitung dari persamaan kurva elastis EI · d²y/dx² = M(x) [INSERT CITATION: Beer dkk. 2012]. Untuk poros bawah dengan dua beban simetris P pada jarak a dari tumpuan, lendutan maksimum di tengah dan kemiringan di bantalan dihitung dengan Persamaan (67) dan (68), dengan I = πd⁴/64 = 7.854 mm⁴ dan E = 200 GPa. Lendutan poros atas dihitung dengan integrasi numerik dari diagram momen pada Gambar 16. Hasil keduanya ditunjukkan pada Gambar 20.
+ymaks = P · a · (3L² − 4a²) / (24 · E · I)	(67)
+ymaks = 41.198 × 482.162 / (24 × 200.000 × 7.854) = 0,527 mm
+θbantalan = P · a · (L − a) / (2 · E · I)	(68)
+θbantalan = 41.198 × 313,5 / (2 × 200.000 × 7.854) = 0,0041 rad = 0,24°
+Gambar 20 Kurva lendutan poros atas dan poros bawah
+Lendutan maksimum poros atas 0,237 mm dengan kemiringan di bantalan 0,0019 rad (0,11°), sedangkan poros bawah 0,527 mm dengan kemiringan 0,24°. Kemiringan ini dapat diakomodasi oleh bantalan 4393N33 yang bersifat self-aligning [INSERT CITATION: McMaster-Carr 4393N33]. Lendutan sprocket bawah di titik C' dan D' sebesar 0,385 mm hanya menambah kelonggaran rantai dan tidak mengganggu fungsi.
+d. Puntiran Poros Atas dan Ujung Persegi
+Sudut puntir poros atas dari engkol ke sprocket C dihitung dengan Persamaan (69) [INSERT CITATION: Khurmi & Gupta 2005], dengan J = πd⁴/32 = 15.708 mm⁴ dan G = 80 GPa. Batas yang umum dipakai adalah 1° untuk panjang 20d [INSERT CITATION: Khurmi & Gupta 2005], yaitu 0,86° untuk panjang 344 mm.
+θ = Σ T · L / (G · J)	(69)
+θ = (20.800 × 136 + 10.400 × 208) / (80.000 × 15.708) = 0,0040 rad = 0,23°
+Faktor keamanan terhadap batas puntir adalah 0,86/0,23 = 3,8. Selisih puntir antara sprocket C dan D hanya 0,099°, atau 0,092 mm pada lingkaran pitch, sehingga kedua rantai tetap sefase dan plat penekan tetap sejajar.
+Engkol dipasang pada ujung persegi 14 × 14 mm sepanjang 20 mm. Tegangan geser maksimum pada penampang persegi dihitung dengan Persamaan (70), dengan c1 = 0,208 untuk a/b = 1 [INSERT CITATION: Beer dkk. 2012].
+τmaks = T / (c1 · a³) = 20.800 / (0,208 × 14³) = 36,4 MPa	(70)
+Terhadap tegangan geser izin poros tanpa alur pasak 56 MPa, faktor keamanannya 1,54, atau 1,02 jika dikalikan Kt = 1,5. Ujung persegi memenuhi syarat dengan margin tipis, sama seperti poros bawah.
+e. Material Poros
+Tegangan izin ASME 56/112 MPa yang dipakai pada Subbagian 6, 7, dan 11 berlaku untuk baja poros tanpa spesifikasi pasti. Untuk poros yang dibeli dengan spesifikasi material yang jelas, tegangan izin boleh diambil σ = 0,6σel atau 0,36σu dan τ = 0,3σel atau 0,18σu, dipilih yang lebih kecil [INSERT CITATION: Khurmi & Gupta 2005]. Jika poros dibuat dari baja 45 C 8 (setara AISI 1045, σu = 610 MPa, σy = 350 MPa) [INSERT CITATION: Khurmi & Gupta 2005], tegangan izinnya adalah σ = 210 MPa dan τ = 105 MPa. Untuk poros beralur pasak, tegangan izin ini dikalikan dengan rasio yang sama seperti pada nilai ASME, yaitu 84/112 = 0,75, sehingga σ = 0,75 × 210 = 157,5 MPa. Dengan material ini, faktor keamanan poros bawah naik dari 0,80 menjadi 157,5/104,9 = 1,50 dengan diameter minimum ∛[32 × 2,0 × 41.198/(π × 157,5)] = 17,5 mm, dan ujung persegi (tanpa alur pasak) naik dari 1,02 menjadi 105/54,7 = 1,92, tanpa mengubah dimensi. Material poros AISI 1045 sudah tercantum pada RAB Tugas 6. Untuk poros bawah, material AISI 1045 bersertifikat merupakan syarat, bukan sekadar saran; alternatifnya adalah memperbesar poros bawah ke Ø25 mm beserta bantalannya. Ketiga poros disarankan memakai material yang sama agar seragam.
+Bantalan dan Rantai RS40
+a. Bantalan Luncur 4393N33
+Bantalan 4393N33 adalah bantalan luncur kering (dry-running mounted sleeve bearing) untuk poros Ø20 mm, bersifat self-aligning, dengan tinggi pusat 19 mm dan kapasitas beban radial dinamis 160 lb (711,7 N) pada 60 rpm [INSERT CITATION: McMaster-Carr 4393N33]. Tekanan bantalan rata-rata dihitung dengan Persamaan (71) [INSERT CITATION: Khurmi & Gupta 2005], dengan panjang bantalan l = 21,5 mm. Kecepatan luncur dan nilai PV dihitung dengan Persamaan (72).
+pb = P / (l · d)	(71)
+V = π · d · n / 60 = π × 0,020 × 30 / 60 = 0,0314 m/s  ;  PV = pb · V	(72)
+Kapasitas katalog setara dengan pb = 711,7/(21,5 × 20) = 1,66 MPa pada V = 0,0628 m/s (60 rpm), atau PV = 0,104 MPa·m/s. Hasil pemeriksaan setiap bantalan ditunjukkan pada Tabel 11.
+Tabel 11 Pemeriksaan bantalan 4393N33 pada n = 30 rpm
+Bantalan | P (N) | pb (MPa) | PV (MPa·m/s) | n beban | n PV
+A, poros atas | 186,1 | 0,43 | 0,014 | 3,82 | 7,65
+B, poros atas | 330,5 | 0,77 | 0,024 | 2,15 | 4,31
+A' dan B', poros bawah | 390,5 | 0,91 | 0,029 | 1,82 | 3,65
+Faktor keamanan beban dihitung terhadap kapasitas katalog pada 60 rpm, sedangkan alat bekerja pada 30 rpm sehingga nilainya konservatif. Semua bantalan memenuhi syarat, dengan bantalan poros bawah sebagai yang terberat. Bantalan poros drum hanya menahan tarikan rantai RS40 yang kecil.
+Pada RAB, bantalan diadakan sebagai ekuivalen lokal KP004 (pillow block Ø20 mm). Kapasitas beban dan tinggi pusat KP004 berbeda dari 4393N33, sehingga pemeriksaan Tabel 11 dan tinggi sumbu hs = 689 mm pada Subbagian 9.b wajib dikonfirmasi ulang dengan katalog KP004 [Konfirmasi katalog KP004] sebelum fabrikasi.12.2 Rantai RS40
+Rantai RS40 hanya memutar drum Saluran Muat, sehingga torsinya jauh lebih kecil dari torsi engkol. Sebagai batas atas, rantai diperiksa seolah-olah meneruskan seluruh torsi engkol 20,80 N·m, dengan diameter pitch sprocket z = 16 dari Persamaan (5) dan kekuatan putus dari Persamaan (9) [INSERT CITATION: Khurmi & Gupta 2005] (Persamaan 73).
+F = 2T / dp,16  ;  n = WB / F	(73)
+F = 2 × 20.800 / 65,10 = 639 N  ;  n = 106 × 12,7² / 639 = 17.097 / 639 = 26,8
+Bahkan pada batas atas ini, faktor keamanan 26,8 jauh di atas nilai minimum 7 [INSERT CITATION: Khurmi & Gupta 2005], sehingga rantai RS40 aman.
+Relevansi Cabang Perhitungan
+Petunjuk Tugas 6 meminta penjelasan relevan atau tidaknya setiap cabang perhitungan. Pemetaan sepuluh cabang perhitungan terhadap alat ini ditunjukkan pada Tabel 12.
+Tabel 12 Relevansi cabang perhitungan Tugas 6 terhadap alat
+Cabang | Status | Keterangan
+1. Kapasitas | Dipakai | Subbagian 3; dikaitkan dengan target DRO
+2. Energi dan daya | Dipakai | Subbagian 5; menentukan kelayakan operasi manual
+3. Statika struktur | Dipakai | Subbagian 2 (mekanisme) dan Subbagian 9 (rangka, kestabilan)
+4. Kinematika | Dipakai | Subbagian 4; rasio transmisi, kecepatan, sinkronisasi drum
+5. Dinamika | Dipakai | Subbagian 10; inersia, energi kinetik, percepatan awal
+6. Termodinamika | Tidak relevan | Tidak ada proses pemanasan, pembakaran, atau konversi energi termal; penggerak tenaga manusia
+7. Mekanika fluida | Tidak relevan | Tidak ada aliran fluida kerja. CNSL hanya kontaminan dalam jumlah kecil dan ditangani melalui pemilihan material AISI 304L
+8. Perpindahan panas | Tidak relevan | Tidak ada sumber panas; gesekan bantalan pada 30 rpm (PV ≤ 0,029 MPa·m/s) tidak menimbulkan panas berarti
+9. Kekuatan bahan | Dipakai | Subbagian 11; plat, poros, rangka, lendutan, puntiran
+10. Elemen mesin | Dipakai | Subbagian 2.4, 6, 7, 8, dan 12; rantai, pasak, poros, collar, bantalan
+Rekapitulasi dan Evaluasi Kelayakan Desain Awal
+Rekapitulasi seluruh hasil perhitungan ditunjukkan pada Tabel 13. Faktor keamanan poros dan pasak dihitung terhadap tegangan izin ASME, yang sudah memuat margin terhadap batas elastis bahan.
+Tabel 13 Rekapitulasi hasil perhitungan
+Besaran | Simbol | Nilai | Status
+Gaya tekan plat / torsi poros atas | Fp, Ts | 390,5 N / 20,80 N·m | –
+Gaya pedal (R = 165 mm) | Fpedal | 126,0 N | –
+Kapasitas efektif | Q | 6,83 kg/jam | ≥ DRO
+Daya rata-rata / puncak | P | 0,363 / 65,3 W | Layak manual
+Rantai #50 / RS40 | n | 136,8 / 26,8 | Aman
+Pasak 6 × 6 × 22 (tekan sisi hub) | n | 1,85 | Aman
+Poros atas, geser / lentur (Km, Kt) | n | 1,40 / 1,60 | Aman
+Poros bawah berpasak, lentur (Km = 2,0) | n | 0,80 (1,50*) | Perlu AISI 1045
+Ujung persegi 14 mm (Kt = 1,5) | n | 1,02 (1,92*) | Aman, margin tipis
+Lendutan maks. poros atas / bawah | y | 0,237 / 0,527 mm | Diterima
+Puntiran poros atas | θ | 0,23° (batas 0,86°) | Aman
+Plat penekan AISI 304L (σu / σy) | n | 11,7 / 4,10 | Aman
+Bantalan terberat (poros bawah) | n | 1,82 | Aman
+Batang rangka penumpu bantalan | n | 26,8 | Aman
+Guling, fase engkol θ = 0°–30° | n | ≥ 7,98 | Aman
+Guling, fase engkol bebas (terburuk) | n | 0,45 | Perlu diatur
+*dengan material poros 45 C 8 / AISI 1045 bersertifikat (Subbagian 11.e).
+Evaluasi kelayakan desain awal mengikuti butir F Petunjuk Tugas 6:
+a.	Kesesuaian dengan DRO. Kapasitas 6,83 kg/jam melampaui target 2 kg/jam, dan daya rata-rata 0,363 W memungkinkan operasi manual tanpa motor. Gaya pedal puncak 126,0 N bekerja sesaat (0,022 s) setiap putaran.
+b.	Kelogisan dimensi, konfigurasi, dan material. Rantai, pasak, poros atas, plat, bantalan, dan rangka memenuhi syarat kekuatan. Komponen paling kritis adalah poros bawah berpasak, yang hanya memenuhi syarat jika dibuat dari baja AISI 1045 bersertifikat (n = 1,50), serta ujung persegi poros atas yang marginnya tipis.
+c.	Dukungan hasil perhitungan terhadap fungsi. Satu putaran menghasilkan satu pengupasan dengan sinkronisasi plat dan drum (tplat = tdrum = 2,00 s), kedua rantai tetap sefase (selisih puntir 0,099°), dan lendutan poros tidak mengganggu fungsi.
+d.	Keterbatasan. Gesekan diabaikan, massa alat masih perkiraan, posisi bantalan dianggap menempel di muka luar rangka (x = ±209,5 mm), poros atas dianggap di tengah lebar rangka, dan kestabilan alat bergantung pada fase engkol jika alat tidak dibaut ke lantai.
+e.	Perubahan kecil sebelum tahap berikutnya. (1) Atur fase engkol agar cangkang retak pada θ = 0°–30°, atau baut kaki rangka ke lantai/landasan. (2) Tetapkan material ketiga poros AISI 1045 bersertifikat (wajib untuk poros bawah). (3) Pindahkan collar kanan poros atas ke sisi dalam bantalan B (Subbagian 8). (4) Ganti massa perkiraan dan posisi bantalan dengan data dari model CAD.
+Dengan perubahan kecil tersebut, desain awal dinilai layak untuk dilanjutkan ke tahap desain rinci dan analisis komponen kritis.
 EVALUASI KELAYAKAN DESAIN AWAL
-Berdasarkan model CAD v3 dan hasil perhitungan umum pada bagian D, dilakukan evaluasi kelayakan rancangan awal terhadap seluruh butir Design Requirements and Objectives (DRO) yang telah ditetapkan pada Tugas 2. Ringkasan pemenuhan target DRO disajikan pada Tabel 20.
-Tabel 20 Evaluasi pemenuhan DRO pada desain awal (Model v3)
-No. | Kriteria DRO | Target DRO | Hasil Model v3 | Status
-1 | Kualitas kupasan (WKR) | ≥ 70% biji utuh | V-rail 90° + Pisau STAY/ADJS (orientasi D) | Memenuhi
-2 | Kapasitas produksi | ≥ 8 kg/4 jam (≥ 2 kg/jam) | 4,07 kg/jam (16,3 kg/4 jam) | Melampaui (>2×)
-3 | Keselamatan operator | Jarak tangan–pisau ≥ 15 cm | > 264 mm (hopper 172 mm + drum Ø92 mm) | Memenuhi
-4 | Kebutuhan daya listrik | ≤ 450 VA | 0 VA (kayuhan duduk 50 rpm; 32,8 W rata-rata) | Memenuhi (0 VA)
-5 | Material kontak pangan | Stainless Steel AISI 304L | AISI 304L (pisau, press plate, V-rail, hopper, chute) | Memenuhi
-6 | Massa total alat | ≤ 60 kg | 39,7 kg (CAD Model v3) | Memenuhi
-7 | Ergonomi kerja | Tinggi kerja 65–100 cm | Kayuh duduk 50 rpm; gaya kaki 81,2 N nominal | Memenuhi
-8 | Dimensi global | ≤ 80 × 60 × 100 cm | Kaki 800 mm, basis y ≥ 550 mm; cek tinggi total CAD v3.1 | Perlu Verifikasi CAD
-Hasil evaluasi menunjukkan seluruh parameter kinerja, daya, keselamatan pasif, material kontak, dan massa telah memenuhi atau melampaui DRO. Sebelum masuk ke tahap desain rinci (Tugas 7–8), terdapat empat penyesuaian geometris wajib dari Tabel 19 untuk diterapkan pada pembaruan CAD v3.1, yaitu: (1) pembesaran diameter poros bawah dari Ø20 mm menjadi Ø25 mm beserta bantalan UCP205 dan pasak 10 × 8 mm; (2) penebalan plat penekan (press plate) dari 4 × 20 mm menjadi 4 × 25 mm AISI 304L anil (atau alternatif AISI 304L cold-rolled 4 × 20 mm); (3) penambahan stopper pembatas defleksi pegas rel dalam maksimum ±9,1 mm; serta (4) perpanjangan landasan kaki pedal depan hingga y ≥ 550 mm dari garis tengah alat beserta pemeriksaan tinggi total (kaki + drum + hopper) agar tetap berada dalam batas ≤ 100 cm.
-Potensi keterbatasan desain awal yang perlu diantisipasi pada tahap perancangan rinci dan pengujian prototipe meliputi tiga aspek: (1) konsistensi laju kapasitas aktual bergantung pada kestabilan ritme kayuhan operator di sekitar 50 rpm serta keteraturan pengumpanan satu butir kacang per kantong drum feeder pada variasi ukuran kacang asalan; (2) transmisi rantai tiga tingkat memerlukan penyetelan ketegangan berkala, pelumasan rutin, serta pelindung percikan (splash guard) agar residu CNSL tidak mengotori rantai utama; serta (3) target persentase biji utuh (WKR ≥ 70%) masih berupa prediksi analitis berbasis pemusatan V-rail 90° dan bukaan pegas Pisau ADJS, sehingga wajib diverifikasi secara empiris melalui uji kupas kacang mete kukus lokal Wonogiri pada prototipe fisik.
+Berdasarkan model CAD v56 dan hasil perhitungan umum pada bagian D, dilakukan evaluasi kelayakan rancangan awal terhadap seluruh butir Design Requirements and Objectives (DRO) yang telah ditetapkan pada Tugas 2. Ringkasan pemenuhan target DRO disajikan pada Tabel 14.
+Tabel 14 Evaluasi pemenuhan DRO pada desain awal (Model CAD v56)
+No. | Kriteria DRO | Target DRO | Hasil Model CAD v56 | Status
+1 | Kualitas kupasan (WKR) | ≥ 70% biji utuh | V-guide + pasangan Pisau Y (orientasi D) | Prediksi; uji prototipe
+2 | Kapasitas produksi | ≥ 8 kg/4 jam (≥ 2 kg/jam) | 6,83 kg/jam (27,3 kg/4 jam) | Melampaui (3,4×)
+3 | Keselamatan operator | Jarak tangan–pisau ≥ 15 cm | [TBD — Konfirmasi CAD v56 Adib] (hopper + drum feeder) | Perlu Verifikasi CAD
+4 | Kebutuhan daya listrik | ≤ 450 VA | 0 VA (engkol tangan 30 rpm; 0,363 W rata-rata, 65,3 W puncak) | Memenuhi (0 VA)
+5 | Material kontak pangan | Stainless Steel AISI 304L | AISI 304L (Pisau Y, plat penekan, V-guide, hopper, drum, chute) | Memenuhi
+6 | Massa total alat | ≤ 60 kg | ±33,9 kg (perkiraan analitis v56) | Memenuhi
+7 | Ergonomi kerja | Tinggi kerja 65–100 cm | Sumbu engkol 689 mm, pegangan 524–854 mm; bibir hopper ±1.110 mm | Memenuhi sebagian (hopper)
+8 | Dimensi global | ≤ 80 × 60 × 100 cm | Rangka 400 × 300 × 900 mm; bibir hopper ±1.110 mm | Memenuhi sebagian (hopper +110 mm)
+Hasil evaluasi menunjukkan parameter kapasitas, daya, material kontak, dan massa telah memenuhi atau melampaui DRO, sedangkan jarak tangan–pisau dan tinggi bibir hopper masih perlu dikonfirmasi pada CAD v56. Sebelum masuk ke tahap desain rinci (Tugas 7–8), terdapat empat penyesuaian wajib dari Tabel 13, yaitu: (1) penetapan material ketiga poros Ø20 mm AISI 1045 / S45C bersertifikat (wajib untuk poros bawah, n = 1,50); (2) pengaturan fase engkol agar cangkang retak pada θ = 0°–30° (n ≥ 7,98) atau pembautan kaki rangka ke lantai, karena pada fase bebas n minimum 0,45; (3) pemindahan collar kanan poros atas ke sisi dalam bantalan B; serta (4) penggantian massa perkiraan, posisi bantalan, dan data bantalan KP004 dengan data CAD dan katalog, termasuk opsi memangkas hopper 110 mm agar tinggi total ≤ 100 cm.
+Potensi keterbatasan desain awal yang perlu diantisipasi pada tahap perancangan rinci dan pengujian prototipe meliputi tiga aspek: (1) konsistensi laju kapasitas aktual bergantung pada kestabilan ritme putaran engkol operator di sekitar 30 rpm serta keteraturan pengumpanan satu butir kacang per putaran drum feeder pada variasi ukuran kacang asalan; (2) transmisi rantai dua tingkat memerlukan penyetelan ketegangan berkala, pelumasan rutin, serta pelindung percikan (splash guard) agar residu CNSL tidak mengotori rantai utama; serta (3) target persentase biji utuh (WKR ≥ 70%) masih berupa prediksi analitis berbasis pemusatan V-guide berpegas dan pasangan Pisau Y, sehingga wajib diverifikasi secara empiris melalui uji kupas kacang mete kukus lokal Wonogiri pada prototipe fisik.
 KESIMPULAN
-Perancangan awal (embodiment design) mesin pengupas kacang mete konveyor rantai berpenggerak pedal (Model v3) menghasilkan rancangan lima sub-sistem terintegrasi yang beroperasi tanpa listrik (0 VA) dengan kapasitas aktual 16,3 kg/4 jam, jarak aman pasif tangan–pisau > 264 mm, massa 39,7 kg, dan seluruh zona kontak pangan berbahan Stainless Steel AISI 304L. Rancangan awal dinyatakan layak secara teknis untuk dilanjutkan ke tahap desain rinci dan pembuatan prototipe setelah empat penyesuaian dimensi pada CAD v3.1 diterapkan.
+Perancangan awal (embodiment design) mesin pengupas kacang mete konveyor rantai berpenggerak engkol tangan (Model CAD v56) menghasilkan rancangan lima sub-sistem terintegrasi yang beroperasi tanpa listrik (0 VA) dengan kapasitas efektif 6,83 kg/jam (27,3 kg/4 jam pada 30 rpm), daya rata-rata 0,363 W, perkiraan massa 33,9 kg, zona kontak pangan AISI 304L, dan RAB Rp 5.487.240. Rancangan awal dinyatakan layak secara teknis untuk dilanjutkan ke tahap desain rinci dan pembuatan prototipe setelah empat penyesuaian pada bagian E diterapkan, terutama material poros AISI 1045 bersertifikat dan pengaturan fase engkol atau angkur rangka.
 DAFTAR PUSTAKA
 [1]	A. Sudaryanto, D. D. Hidayat, D. Sagita, A. Indriati, and A. Rahayuningtyas, “Engineering properties of the cashew nut in context of designing post-harvest handling and processing machinery,” Research in Agricultural Engineering, vol. 68, no. 4, pp. 201–209, 2022, doi: 10.17221/83/2021-RAE.
 [2]	R. S. Khurmi and J. K. Gupta, A Textbook of Machine Design, 1st multicolour ed. New Delhi, India: Eurasia Publishing House, 2005.
@@ -746,110 +604,85 @@ DAFTAR PUSTAKA
 [6]	A. Sanchez et al., “Physical, morphological, and mechanical properties of raw and steamed cashew nuts (Anacardium occidentale L.),” Int. J. Food Prop., vol. 27, no. 1, pp. 224–244, 2024, doi: 10.1080/10942912.2024.2304271.
 LAMPIRAN
 LEMBAR PERHITUNGAN RINCI
-Lampiran ini memuat penjabaran langkah irisan gaya dalam poros dan pemeriksaan awal kelelahan Soderberg sebagai pendukung ketertelusuran perhitungan umum pada Bagian D (sesuai Pedoman Tugas 6 bagian I.5).
-L.1 Metode Irisan Gaya Dalam Poros Bawah
-a. Gaya dalam poros bawah bidang vertikal dengan metode irisan
-Setelah reaksi tumpuan diketahui, gaya geser V dan momen lentur M dihitung dengan memotong poros di antara dua titik beban dan meninjau bagian kiri potongan. Gaya geser V dan momen M digambar pada arah positifnya: V ke bawah dan M berlawanan arah jarum jam pada muka potongan bagian kiri, sehingga tanda hasil hitungan langsung menunjukkan arah sebenarnya. Pada segmen 0 < x < 11,5 mm tidak ada gaya, sehingga V = 0 dan M = 0. Diagram irisan setiap segmen ditunjukkan pada Gambar L1.
-Gambar L1 Diagram irisan gaya dalam poros bawah bidang vertikal (beban nominal)
-Segmen A–B (11,5<x<40,0 mm). Potongan berada di antara titik A dan B; bagian kiri potongan memuat gaya FAz.
-∑Fz=0: FAz-V=0 ⇒ V=135,4=135,4 N
-∑Mirisan=0: M=135,4 x-11,5
-M=135,4 x-1557 N⋅mm
-Pada x=11,5 mm diperoleh M=0 N·mm dan pada x=40,0 mm diperoleh M=3860 N·mm. Gaya geser konstan sepanjang segmen karena tidak ada beban terbagi, sehingga momen berubah linear.
-Segmen B–C (40,0<x<87,3 mm). Potongan berada di antara titik B dan C; bagian kiri potongan memuat gaya FAz, RBz.
-∑Fz=0: FAz+RBz-V=0 ⇒ V=135,4+-505,9=-370,4 N
-∑Mirisan=0: M=135,4 x-11,5+-505,9 x-40,0
-M=-370,4 x+18.677 N⋅mm
-Pada x=40,0 mm diperoleh M=3860 N·mm dan pada x=87,3 mm diperoleh M=-13.661 N·mm. Momen turun ke arah kanan.
-Segmen C–D (87,3<x<225,0 mm). Potongan berada di antara titik C dan D; bagian kiri potongan memuat gaya FAz, RBz, FC.
-∑Fz=0: FAz+RBz+FC-V=0 ⇒ V=135,4+-505,9+365,4=-5,0 N
-∑Mirisan=0: M=135,4 x-11,5+-505,9 x-40,0+365,4 x-87,3
-M=-5,0 x-13.226 N⋅mm
-Pada x=87,3 mm diperoleh M=-13.661 N·mm dan pada x=225,0 mm diperoleh M=-14.348 N·mm. Momen turun ke arah kanan.
-Segmen D–E (225,0<x<362,7 mm). Potongan berada di antara titik D dan E; bagian kiri potongan memuat gaya FAz, RBz, FC, WD.
-∑Fz=0: FAz+RBz+FC+WD-V=0 ⇒ V=135,4+-505,9+365,4+-10,9=-15,9 N
-∑Mirisan=0: M=135,4 x-11,5+-505,9 x-40,0+365,4 x-87,3+
--10,9 x-225,0
-M=-15,9 x-10.774 N⋅mm
-Pada x=225,0 mm diperoleh M=-14.348 N·mm dan pada x=362,7 mm diperoleh M=-16.534 N·mm. Momen turun ke arah kanan.
-Segmen E–F (362,7<x<410,0 mm). Potongan berada di antara titik E dan F; bagian kiri potongan memuat gaya FAz, RBz, FC, WD, FE.
-∑Fz=0: FAz+RBz+FC+WD+FE-V=0 ⇒ V=135,4+-505,9+365,4+-10,9+365,4=349,6 N
-∑Mirisan=0: M=135,4 x-11,5+-505,9 x-40,0+365,4 x-87,3+
--10,9 x-225,0+365,4 x-362,7
-M=349,6 x-143.322 N⋅mm
-Pada x=362,7 mm diperoleh M=-16.534 N·mm dan pada x=410,0 mm diperoleh M=0 N·mm. Momen naik ke arah kanan.
-b. Gaya dalam poros bawah bidang horizontal dengan metode irisan
-Pada bidang horizontal hanya bekerja FAy dan reaksinya, sehingga cukup dua segmen (Gambar L2).
-Gambar L2 Diagram irisan gaya dalam poros bawah bidang horizontal (beban nominal)
-Segmen A–B (11,5<x<40,0 mm). Potongan berada di antara titik A dan B; bagian kiri potongan memuat gaya FAy.
-∑Fy=0: FAy-V=0 ⇒ V=378,2=378,2 N
-∑Mirisan=0: M=378,2 x-11,5
-M=378,2 x-4349 N⋅mm
-Pada x=11,5 mm diperoleh M=0 N·mm dan pada x=40,0 mm diperoleh M=10.778 N·mm. Gaya geser konstan sepanjang segmen karena tidak ada beban terbagi, sehingga momen berubah linear.
-Segmen B–F (40,0<x<410,0 mm). Potongan berada di antara titik B dan F; bagian kiri potongan memuat gaya FAy, RBy.
-∑Fy=0: FAy+RBy-V=0 ⇒ V=378,2+-407,3=-29,1 N
-∑Mirisan=0: M=378,2 x-11,5+-407,3 x-40,0
-M=-29,1 x+11.944 N⋅mm
-Pada x=40,0 mm diperoleh M=10.778 N·mm dan pada x=410,0 mm diperoleh M=0 N·mm. Momen turun ke arah kanan.
-L.2 Metode Irisan Gaya Dalam Poros Atas
-a. Gaya dalam poros atas dengan metode irisan
-Diagram irisan bidang vertikal ditunjukkan pada Gambar L3 dan bidang horizontal pada Gambar L4.
-Gambar L3 Diagram irisan gaya dalam poros atas bidang vertikal (beban nominal)
-Segmen B–C (40,0<x<87,3 mm). Potongan berada di antara titik B dan C; bagian kiri potongan memuat gaya RBz.
-∑Fz=0: RBz-V=0 ⇒ V=393,7=393,7 N
-∑Mirisan=0: M=393,7 x-40,0
-M=393,7 x-15.749 N⋅mm
-Pada x=40,0 mm diperoleh M=0 N·mm dan pada x=87,3 mm diperoleh M=18.623 N·mm. Gaya geser konstan sepanjang segmen karena tidak ada beban terbagi, sehingga momen berubah linear.
-Segmen C–D (87,3<x<225,0 mm). Potongan berada di antara titik C dan D; bagian kiri potongan memuat gaya RBz, FC.
-∑Fz=0: RBz+FC-V=0 ⇒ V=393,7+-387,2=6,6 N
-∑Mirisan=0: M=393,7 x-40,0+-387,2 x-87,3
-M=6,6 x+18.051 N⋅mm
-Pada x=87,3 mm diperoleh M=18.623 N·mm dan pada x=225,0 mm diperoleh M=19.526 N·mm. Momen naik ke arah kanan.
-Segmen D–E (225,0<x<362,7 mm). Potongan berada di antara titik D dan E; bagian kiri potongan memuat gaya RBz, FC, WD.
-∑Fz=0: RBz+FC+WD-V=0 ⇒ V=393,7+-387,2+-10,9=-4,3 N
-∑Mirisan=0: M=393,7 x-40,0+-387,2 x-87,3+-10,9 x-225,0
-M=-4,3 x+20.503 N⋅mm
-Pada x=225,0 mm diperoleh M=19.526 N·mm dan pada x=362,7 mm diperoleh M=18.927 N·mm. Momen turun ke arah kanan.
-Segmen E–F (362,7<x<410,0 mm). Potongan berada di antara titik E dan F; bagian kiri potongan memuat gaya RBz, FC, WD, FE.
-∑Fz=0: RBz+FC+WD+FE-V=0 ⇒ V=393,7+-387,2+-10,9+-387,2=-391,5 N
-∑Mirisan=0: M=393,7 x-40,0+-387,2 x-87,3+-10,9 x-225,0+
--387,2 x-362,7
-M=-391,5 x+160.928 N⋅mm
-Pada x=362,7 mm diperoleh M=18.927 N·mm dan pada x=410,0 mm diperoleh M=409 N·mm. Momen turun ke arah kanan.
-Segmen F–G (410,0<x<438,5 mm). Potongan berada di antara titik F dan G; bagian kiri potongan memuat gaya RBz, FC, WD, FE, RFz.
-∑Fz=0: RBz+FC+WD+FE+RFz-V=0 ⇒ V=393,7+-387,2+-10,9+-387,2+377,2=-14,3 N
-∑Mirisan=0: M=393,7 x-40,0+-387,2 x-87,3+-10,9 x-225,0+
--387,2 x-362,7+377,2 x-410,0
-M=-14,3 x+6290 N⋅mm
-Pada x=410,0 mm diperoleh M=409 N·mm dan pada x=438,5 mm diperoleh M=0 N·mm. Momen turun ke arah kanan.
-Gambar L4 Diagram irisan gaya dalam poros atas bidang horizontal (beban nominal)
-Segmen B–F (40,0<x<410,0 mm). Potongan berada di antara titik B dan F; bagian kiri potongan memuat gaya RBy.
-∑Fy=0: RBy-V=0 ⇒ V=1,7=1,7 N
-∑Mirisan=0: M=1,7 x-40,0
-M=1,7 x-69 N⋅mm
-Pada x=40,0 mm diperoleh M=0 N·mm dan pada x=410,0 mm diperoleh M=639 N·mm. Gaya geser konstan sepanjang segmen karena tidak ada beban terbagi, sehingga momen berubah linear.
-Segmen F–G (410,0<x<438,5 mm). Potongan berada di antara titik F dan G; bagian kiri potongan memuat gaya RBy, RFy.
-∑Fy=0: RBy+RFy-V=0 ⇒ V=1,7+-24,1=-22,4 N
-∑Mirisan=0: M=1,7 x-40,0+-24,1 x-410,0
-M=-22,4 x+9827 N⋅mm
-Pada x=410,0 mm diperoleh M=639 N·mm dan pada x=438,5 mm diperoleh M=0 N·mm. Momen turun ke arah kanan.
-L.3 Pemeriksaan Awal Kelelahan Soderberg pada Poros dan Plat Penekan
-Kelelahan. Poros berputar, sehingga tegangan lentur di setiap titik permukaan berbalik penuh setiap putaran (σm = 0, σv=σb). Torsi berfluktuasi antara torsi saat menekan dan torsi idle. Batas lelah bahan dihitung dengan σe = 0,5 σu = 305 MPa dan τe = 0,55 σe = 167,8 MPa. Dipakai faktor permukaan Ksur = 0,87, faktor ukuran Ksz = 0,85, serta faktor konsentrasi tegangan alur pasak Kfb = 1,6 (lentur) dan Kfs = 1,3 (puntir). Tegangan normal ekuivalen dan tegangan geser ekuivalen dihitung dengan Persamaan L1,
- | σne=σm+σv σy Kfbσe Ksur Ksz;  τes=τm+τv τy Kfsτe Ksur Ksz | (L1)
-Pada beban nominal: σv = 10,81 MPa, τm = 6,76 MPa, dan τv = 6,45 MPa, sehingga
-σne=0+10,81×350×1,6305×0,87×0,85=26,84 MPa
-τes=6,76+6,45×175×1,3167,75×0,87×0,85=18,59 MPa
-τmaks=12σne2+4τes2=22,92 MPa
-FS=17522,92=7,63
-Pada beban maksimum, faktor keamanan lelah menjadi 3,73. Kedua nilai di atas 1,5, sehingga poros Ø25 aman terhadap beban puncak dan kelelahan.
-Faktor keamanan 1,07 pada beban maksimum terlalu kecil. Plat menerima beban berulang dari nol sampai maksimum setiap kali melewati pisau, sehingga perlu juga diperiksa terhadap kelelahan. Untuk beban 0 → σ, tegangan rata-rata dan tegangan variabel sama, σm=σv=σ/2. Faktor keamanan lelah menurut Soderberg dihitung dengan Persamaan L2,
- | 1FS=σmσy+σvσe Ksur Ksz | (L2)
-dimana σe = 0,5 σu dan dipakai Ksur = 0,8 dan Ksz = 0,85. Hasil untuk tiga pilihan penampang dirangkum pada Tabel L1.
-Tabel L1 Pemeriksaan kelelahan Soderberg dan lendutan plat penekan
-Penampang | S (mm³) | σ nom. (MPa) | σ maks. (MPa) | n statis (maks.) | FS lelah (nom.) | FS lelah (maks.) | δ nom. (mm)
-4 × 20, AISI 304L anil (CAD v3) | 266,7 | 117,7 | 243,0 | 1,07 | 2,04 | 0,99 | 0,27
-4 × 25, AISI 304L anil (usulan) | 416,7 | 75,3 | 155,5 | 1,67 | 3,19 | 1,54 | 0,14
-4 × 20, AISI 304L cold-rolled | 266,7 | 117,7 | 243,0 | 2,14 | 3,18 | 1,54 | 0,27
+Lampiran ini memuat penjabaran langkah irisan gaya dalam poros atas dan poros bawah serta daftar simbol sebagai pendukung ketertelusuran perhitungan umum pada Bagian D (sesuai Pedoman Tugas 6 bagian I.5). Gaya ke atas bertanda positif, posisi x diukur dari bantalan kiri, dan gaya geser V serta momen M digambar pada arah positifnya pada muka potongan bagian kiri, sehingga tanda hasil hitungan langsung menunjukkan arah sebenarnya.
+L.1 Metode Irisan Gaya Dalam Poros Atas
+Poros atas ditumpu bantalan A (x = 0) dan B (x = 419,0 mm), menerima tarikan rantai FC = FD = 195,3 N ke bawah pada sprocket C (x = 105,5 mm) dan D (x = 313,5 mm), serta gaya pedal 126,0 N ke bawah di engkol K (x = 449,5 mm). Reaksi bantalan dari Persamaan 36 dan 37 adalah RA = 186,1 N dan RB = 330,5 N. Diagram benda bebas, SFD, dan BMD hasil irisan ditunjukkan pada Gambar L1.
+Gambar L1 Diagram benda bebas, SFD, dan BMD poros atas dengan metode irisan (beban nominal)
+Segmen A–C (0,0 < x < 105,5 mm). Potongan berada di antara titik A dan C; bagian kiri potongan memuat gaya RA.
+ΣFy = 0:  RA − V = 0  ⇒  V = 186,1 N
+ΣMirisan = 0:  M = 186,1 x N·mm
+Pada x = 0,0 mm diperoleh M = 0 N·mm dan pada x = 105,5 mm diperoleh M = 19.637 N·mm.
+Segmen C–D (105,5 < x < 313,5 mm). Potongan berada di antara titik C dan D; bagian kiri potongan memuat gaya RA, FC.
+ΣFy = 0:  RA + FC − V = 0  ⇒  V = 186,1 − 195,3 = −9,2 N
+ΣMirisan = 0:  M = 186,1 x − 195,3(x − 105,5) = −9,2 x + 20.604 N·mm
+Pada x = 105,5 mm diperoleh M = 19.637 N·mm dan pada x = 313,5 mm diperoleh M = 17.729 N·mm.
+Segmen D–B (313,5 < x < 419,0 mm). Potongan berada di antara titik D dan B; bagian kiri potongan memuat gaya RA, FC, FD.
+ΣFy = 0:  RA + FC + FD − V = 0  ⇒  V = 186,1 − 195,3 − 195,3 = −204,5 N
+ΣMirisan = 0:  M = 186,1 x − 195,3(x − 105,5) − 195,3(x − 313,5) = −204,5 x + 81.831 N·mm
+Pada x = 313,5 mm diperoleh M = 17.729 N·mm dan pada x = 419,0 mm diperoleh M = −3.843 N·mm.
+Segmen B–K (419,0 < x < 449,5 mm). Potongan berada di antara titik B dan K; bagian kiri potongan memuat gaya RA, FC, FD, RB.
+ΣFy = 0:  RA + FC + FD + RB − V = 0  ⇒  V = 186,1 − 195,3 − 195,3 + 330,5 = 126,0 N
+ΣMirisan = 0:  M = 186,1 x − 195,3(x − 105,5) − 195,3(x − 313,5) + 330,5(x − 419,0) = 126,0 x − 56.637 N·mm
+Pada x = 419,0 mm diperoleh M = −3.843 N·mm dan pada x = 449,5 mm diperoleh M = 0 N·mm.
+Momen lentur terbesar 19,6 N·m terjadi di sprocket C dan momen di sprocket D 17,7 N·m, sesuai Persamaan 38 dan 39. Momen negatif −3,8 N·m di bantalan B berasal dari gaya pedal pada ujung menggantung (Persamaan 40).
+L.2 Metode Irisan Gaya Dalam Poros Bawah
+Poros bawah ditumpu bantalan A' (x = 0) dan B' (x = 419,0 mm). Kedua sprocket C' (x = 105,5 mm) dan D' (x = 313,5 mm) ditarik ke atas sebesar 2T1 = 390,5 N, sedangkan kedua bantalan menahan poros ke bawah dengan RA' = RB' = 390,5 N (Persamaan 63). Hasil irisan ditunjukkan pada Gambar L2.
+Gambar L2 Diagram benda bebas, SFD, dan BMD poros bawah dengan metode irisan (beban nominal)
+Segmen A'–C' (0,0 < x < 105,5 mm). Potongan berada di antara titik A' dan C'; bagian kiri potongan memuat gaya RA'.
+ΣFy = 0:  RA' − V = 0  ⇒  V = −390,5 N
+ΣMirisan = 0:  M = −390,5 x N·mm
+Pada x = 0,0 mm diperoleh M = 0 N·mm dan pada x = 105,5 mm diperoleh M = −41.198 N·mm.
+Segmen C'–D' (105,5 < x < 313,5 mm). Potongan berada di antara titik C' dan D'; bagian kiri potongan memuat gaya RA', FC'.
+ΣFy = 0:  RA' + FC' − V = 0  ⇒  V = −390,5 + 390,5 = 0,0 N
+ΣMirisan = 0:  M = −390,5 x + 390,5(x − 105,5) = −41.198 N·mm
+Pada x = 105,5 mm diperoleh M = −41.198 N·mm dan pada x = 313,5 mm diperoleh M = −41.198 N·mm.
+Segmen D'–B' (313,5 < x < 419,0 mm). Potongan berada di antara titik D' dan B'; bagian kiri potongan memuat gaya RA', FC', FD'.
+ΣFy = 0:  RA' + FC' + FD' − V = 0  ⇒  V = −390,5 + 390,5 + 390,5 = 390,5 N
+ΣMirisan = 0:  M = −390,5 x + 390,5(x − 105,5) + 390,5(x − 313,5) = 390,5 x − 163.620 N·mm
+Pada x = 313,5 mm diperoleh M = −41.198 N·mm dan pada x = 419,0 mm diperoleh M = 0 N·mm.
+Gaya geser bernilai nol di antara C' dan D', sehingga momen lentur konstan 41,2 N·m (nilai mutlak) sepanjang segmen tersebut, sesuai Persamaan 64. Alur pasak sprocket berada tepat pada segmen momen terbesar ini.
+L.3 Daftar Simbol
+Simbol yang dipakai pada Bagian D dan Lampiran dirangkum pada Tabel L1.
+Tabel L1 Daftar simbol
+Simbol | Keterangan | Satuan
+Ff | Gaya fraktur cangkang kacang mete | N
+Rpisau | Gaya reaksi pisau pada kacang mete | N
+Fp | Gaya tekan plat penekan | N
+T1, T2, Ft | Gaya tarik setiap rantai dan total | N
+p, z | Pitch rantai dan jumlah gigi sprocket | mm, –
+dp, rp | Diameter dan jari-jari pitch sprocket | mm
+Ts, T | Torsi poros atas / torsi rencana | N·m
+Ry, RA, RB, RO | Gaya reaksi poros dan bantalan | N
+W, WB | Beban rantai dan kekuatan putus rantai | N
+R, i | Jari-jari engkol dan rasio transmisi | m, –
+Fpedal | Gaya pada pedal | N
+δθ, δU | Perpindahan sudut dan kerja virtual | rad, J
+MA | Keuntungan mekanis | –
+m, Q, N | Massa butir, kapasitas, jumlah butir | g, kg/jam, butir/jam
+n, ω | Putaran dan kecepatan sudut | rpm, rad/s
+ηk | Efisiensi kerja operator | –
+v, vp, vh | Kecepatan rantai, plat, dan pegangan pedal | m/s
+K, x | Jumlah mata rantai dan jarak sumbu | –, mm
+δ, U | Deformasi cangkang dan energi pengupasan | mm, J
+Ejam, P | Energi per jam dan daya | J/jam, W
+w, t, l | Lebar, tebal, dan panjang pasak | mm
+t1, t2, hhub | Kedalaman alur poros, alur hub, tinggi kontak di hub | mm
+τ, σ | Tegangan geser dan tegangan lentur/tekan | MPa
+e | Faktor kekuatan poros akibat alur pasak | –
+M, Me, Te | Momen lentur, momen lentur dan puntir ekuivalen | N·m
+Km, Kt | Faktor kejut dan kelelahan untuk lentur dan puntir | –
+n (keamanan) | Faktor keamanan | –
+W, b, hs | Berat alat, lebar alas, tinggi sumbu poros atas | N, mm, mm
+θ | Sudut engkol saat cangkang retak / sudut puntir / kemiringan | °, rad
+yh, zh | Posisi pegangan engkol | mm
+MF | Momen guling akibat gaya pedal | N·m
+μmin | Koefisien gesek minimum kaki–lantai | –
+I, S, J | Momen inersia luas, modulus penampang, momen inersia polar | mm⁴, mm³, mm⁴
+E, G | Modulus elastisitas dan modulus geser | GPa
+δ, y | Lendutan | mm
+Ieq, Ek | Momen inersia ekuivalen dan energi kinetik | kg·m², J
+Ta, Fa | Torsi dan gaya percepatan awal | N·m, N
+pb, V, PV | Tekanan bantalan, kecepatan luncur, dan hasil kalinya | MPa, m/s, MPa·m/s
 --- [word/footer1.xml] ---
 2
 --- [word/footer2.xml] ---

@@ -64,6 +64,18 @@ def _style_name(p) -> str:
         return ""
 
 
+def _is_deleted(p) -> bool:
+    """True when the paragraph sits inside a tracked deletion (v56 splice leaves old §D as deletions)."""
+    try:
+        start = int(p.Range.Start)
+        for r in p.Range.Revisions:
+            if int(r.Type) == 2 and int(r.Range.Start) <= start and int(r.Range.End) > start:
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def _is_caption_candidate(p, txt: str) -> bool:
     return (
         _style_name(p) in CAPTION_STYLES
@@ -93,7 +105,7 @@ def repair_body_paragraphs(doc) -> int:
     for p in doc.Paragraphs:
         txt = _para_text(p)
         key = next((k for k in BODY_REPAIRS if txt.startswith(k)), None)
-        if key is None:
+        if key is None or _is_deleted(p):
             continue
         sty = _style_name(p)
         if sty.startswith(TOC_STYLE_PREFIXES):
@@ -165,6 +177,8 @@ def main() -> int:
         for p in doc.Paragraphs:
             txt = _para_text(p)
             m = CAPTION_RE.match(txt)
+            if (m or APPENDIX_CAPTION_RE.match(txt)) and _is_deleted(p):
+                continue
             if m and _is_caption_candidate(p, txt):
                 label, num_str = m.group(1), m.group(2)
                 captions_seen += 1
@@ -207,6 +221,12 @@ def main() -> int:
                 p.Range.Font.Bold = False
                 appendix_captions += 1
 
+        # Refresh in Final / no-markup view so tracked deletions are not counted.
+        view = doc.ActiveWindow.View
+        prev_markup = int(view.RevisionsFilter.Markup)
+        prev_view = int(view.RevisionsFilter.View)
+        view.RevisionsFilter.Markup = 0
+        view.RevisionsFilter.View = 0
         # 1) SEQ numbers first, so TOF picks up the corrected numbering.
         for i in range(1, int(doc.Fields.Count) + 1):
             fld = doc.Fields.Item(i)
@@ -224,6 +244,8 @@ def main() -> int:
         for i in range(1, int(doc.TablesOfFigures.Count) + 1):
             doc.TablesOfFigures.Item(i).Update()
             updated_tofs += 1
+        view.RevisionsFilter.Markup = prev_markup
+        view.RevisionsFilter.View = prev_view
     finally:
         doc.TrackRevisions = prev_track
 

@@ -68,8 +68,11 @@ pending_team_locks:
     locked_at: "2026-12-07"
     note: "Model v3 (Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum) wins calibrated T5 MADM (438 / 4.38 vs B 408 / 4.08 vs C 390 / 3.90), operates at 0 VA seated pedaling, 16,3 kg/4 jam, >26 cm hand-blade clearance, AISI 304L, ~39,7 kg."
   rab_total_idr:
-    status: PENDING_LOCK
-    note: "Waiting on Punta/Adib Model v3 BOM pricing (superseding old Rp1.427.000 Manual and Rp7.143.500 Semi-Otomatis)."
+    status: LOCKED
+    value: 5487240
+    locked_at: "2026-12-10"
+    source: "RAB_KEPSTUN_Model_v3.xlsx sheet 'TUGAS 6 TABEL 3' (12 rows; fastener Rp 119.060, las/finishing Rp 488.500)"
+    note: "CAD v56 hand-crank build (3x poros O20 S45C, 2 rantai, KP004/4393N33, Pisau Y, plat 192x25x4). Under Rp 5.500.000 pagu. Supersedes Rp1.427.000 Manual and Rp7.143.500 Semi-Otomatis."
   grading_scope:
     status: EXCLUDED_IN_PROTOTYPE
     note: "T1-T5 synced; adaptive 90 deg V-rail + dual-spring Pisau ADJS handles local nut size variation without separate grading."
