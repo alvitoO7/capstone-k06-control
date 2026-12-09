@@ -56,6 +56,7 @@ Tabel 8 Skala Penilaian	17
 Tabel 9 Matriks Keputusan Berbobot	17
 Tabel 10 Perhitungan Nilai Total Tertimbang	18
 DAFTAR GAMBAR
+Gambar 1 Sketsa Konsep A Mekanisme Press Konveyor Rantai Berpenggerak  Pedal dengan Pengumpan Drum	2
 Gambar 2 Sketsa Konsep B Mekanisme Press Eksentrik (Crank-Slider) Bermotor Listrik	4
 Gambar 3 Sketsa Konsep C Mekanisme Press Multi-Pisau Paralel dengan Transmisi Rantai (Chain Drive)	6
 ALTERNATIF KONSEP DESAIN
@@ -65,7 +66,7 @@ Konsep A : Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan D
 Prinsip Kerja
 Konsep A mengonversi kayuhan kaki operator duduk (50 rpm, 0 VA, gaya injak nominal 81,2 N, daya rata-rata 32,8 W) untuk menggerakkan transmisi rantai-sproket tiga tingkat. Transmisi ANSI 40 (17T–54T) memutar konveyor rantai ganda ANSI 50 (21T–21T, v = 87,46 mm/s) berisi 4 press plate AISI 304L bertumpu pada chain guide UHMW. Rantai ANSI 25 (21T–37T, 8,93 rpm) memutar drum feeder dua kantong secara sinkron (1 kacang/plat) dari hopper ke V-rail 90° dan pemandu pegas dalam. Kacang ditekan melewati Pisau STAY dan Pisau ADJS berpegas ganda (Stainless Steel AISI 304L food-grade), lalu jatuh secara gravitasi ke chute output.
 Sketsa Konsep A
-Gambar 1 Sketsa Konsep A Mekanisme Press Konveyor Rantai Berpenggerak Pedal dengan Pengumpan Drum
+Gambar 1 Sketsa Konsep A Mekanisme Press Konveyor Rantai Berpenggerak  Pedal dengan Pengumpan Drum
 Komponen Utama dan Fungsinya
 Tabel 1 Komponen Utama dan Fungsi Konsep A
 No | Komponen | Fungsi

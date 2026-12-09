@@ -35,7 +35,7 @@ Tabel 2 Kebutuhan Pengguna	3
 Tabel 3 Matriks Perbandingan Alat Pengupas Kacang Mete	4
 Tabel 4 Design Requirements and Objectives	7
 Tabel 5 Prioritas Persyaratan Desain	9
-Tabel 6 Spesifikasi Teknis	9
+Tabel 6 Spesifikasi Teknis	10
 DAFTAR GAMBAR
 Gambar 1 House of Quality	6
 ANALISIS KEBUTUHAN PENGGUNA
@@ -147,7 +147,7 @@ DAFTAR PUSTAKA
 [1]	J. B. Matitu, W. L. Infante, M. A. Capitulo, M. Galang, E. J. Quiambao, and N. T. Florencodia, “Design and Fabrication of Cashew Nut De-Shelling Machine,” International Journal of Research and Scientific Innovation, vol. XII, no. II, pp. 1010–1024, 2025, doi: 10.51244/ijrsi.2025.12020080.
 [2]	S. K. Kyei, W. I. Eke, R. D. Nagre, I. Mensah, and O. Akaranta, “A comprehensive review on waste valorization of cashew nutshell liquid: Sustainable development and industrial applications,” Cleaner Waste Systems, vol. 6, 2023, doi: 10.1016/j.clwas.2023.100116.
 [3]	S. Nayak, R. B. Hegde, A. S. Rao, and H. K. Sachidananda, “Revitalizing agriculture with the potential of cashew nutshell liquid: a comprehensive exploration and synergy with AI,” Discover Applied Sciences, vol. 6, no. 11, 2024, doi: 10.1007/s42452-024-06258-6.
-[4]	M. T. Diallo, M. Madoumier, J. Bassama, L. Ollier, A. Chapuis, and A. Collignan, “Individual and combined impacts of water immersion, steaming at 100 °C and hot air drying on the cashew nut shelling process,” Journal of Food Science and Technology, 2025, doi: 10.1007/s13197-025-06344-6.
+[4]	M. T. Diallo, M. Madoumier, J. Bassama, L. Ollier, A. Chapuis, and A. Collignan, “Individual and combined impacts of water immersion, steaming at 100 °C and hot air drying on the cashew nut shelling process,” J. Food Sci. Technol., 2025, doi: 10.1007/s13197-025-06344-6.
 [5]	S. Borah, A. Kumar, D. Chetia, and D. Nath, “Manual Shelling of Preconditioned Cashew Nut Using Handtool and Its Impact on Occupational Health of Workers,” International Journal of Environment and Climate Change, vol. 13, no. 7, pp. 129–141, 2023, doi: 10.9734/ijecc/2023/v13i71860.
 LAMPIRAN
 Wawancara
