@@ -41,3 +41,7 @@ Preferred (AGENTS rule 6): tracked whole-body replacement inside the open master
 - Word wildcard `{n,m}` fails under some list-separator locales; Python heredocs that write `\b` into regexes produce a literal backspace — check generated scripts for `\x08`.
 - `cite` only sees documents open **before** it starts; "[cite][ERROR] open the T1 master" means the master was not open in Word yet.
 - If an isolated Word crashes it can keep `T1_rebuild.docx` locked (later opens become read-only, "This command is not available"). `pdf` therefore exports from a temporary copy; close stray `WINWORD.EXE` processes (no visible window) via Task Manager when this happens.
+
+## Merge step (implemented)
+
+`uv run scripts/t1_merge.py` — T1 master open (AutoSave off), `T1_rebuild.docx` closed. One tracked whole-body replacement via `splice_t6.splice`, then TOC/TOF refresh in Final view. Then Ctrl+S → `check_docx_gate.py --from-open-word --as 01_T1_Identifikasi --baseline`. Until the team accepts the redline, Mendeley Cite may still see the old (deleted) citations; accept, then Refresh.
