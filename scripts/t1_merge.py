@@ -34,6 +34,35 @@ def log(msg: str) -> None:
         f.write(f"[merge] {msg}\n")
 
 
+def styles(doc) -> None:
+    """Make the master use the rebuild's style definitions and page setup (formatting only)."""
+    import win32com.client as w
+    doc.CopyStylesFromTemplate(str(SRC))
+    log("styles copied from T1_rebuild.docx (Normal, Heading 1/2, List Paragraph, Caption, TOC ...)")
+    app = doc.Application
+    src = app.Documents.Open(str(WORK / "T1_merge_stage.docx"), ReadOnly=True, AddToRecentFiles=False, Visible=False)
+    try:
+        sp = src.Sections(1).PageSetup
+        attrs = ("PaperSize", "Orientation", "TopMargin", "BottomMargin", "LeftMargin", "RightMargin",
+                 "Gutter", "HeaderDistance", "FooterDistance")
+        vals = {a: getattr(sp, a) for a in attrs}
+        for sec in doc.Sections:
+            for a, v in vals.items():
+                try:
+                    setattr(sec.PageSetup, a, v)
+                except Exception as e:  # noqa: BLE001
+                    log(f"WARN page setup {a}: {e}")
+        log("page setup copied: " + ", ".join(f"{a}={round(float(v), 1)}" for a, v in vals.items()))
+    finally:
+        src.Close(False)
+    for coll in (doc.TablesOfContents, doc.TablesOfFigures):
+        for t in coll:
+            try:
+                t.Update()
+            except Exception:  # noqa: BLE001
+                pass
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     docs, _, _ = _collect_open_word_docs()
@@ -52,6 +81,10 @@ def main() -> int:
         pass
     stage = WORK / "T1_merge_stage.docx"
     shutil.copy2(SRC, stage)  # insert from a copy so no lock can interfere
+    if "--styles" in sys.argv:  # formatting-only fix on an already merged master
+        styles(doc)
+        log("DONE styles -> check the document, then press Ctrl+S in Word")
+        return 0
     log(f"master revisions before: {doc.Revisions.Count} | paragraphs: {doc.Paragraphs.Count}")
     doc.TrackRevisions = True
     splice(doc, 0, doc.Content.End - 1, stage, "T1 BODY")
@@ -72,6 +105,7 @@ def main() -> int:
         v.RevisionsFilter.Markup = pm
         v.RevisionsFilter.View = pv
         doc.TrackRevisions = True
+    styles(doc)
     log(f"DONE revisions after: {doc.Revisions.Count} | track={doc.TrackRevisions} | "
         f"content controls={doc.ContentControls.Count} -> now press Ctrl+S in Word")
     return 0

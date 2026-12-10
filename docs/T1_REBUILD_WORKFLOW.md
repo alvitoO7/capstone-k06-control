@@ -45,3 +45,4 @@ Preferred (AGENTS rule 6): tracked whole-body replacement inside the open master
 ## Merge step (implemented)
 
 `uv run scripts/t1_merge.py` — T1 master open (AutoSave off), `T1_rebuild.docx` closed. One tracked whole-body replacement via `splice_t6.splice`, then TOC/TOF refresh in Final view. Then Ctrl+S → `check_docx_gate.py --from-open-word --as 01_T1_Identifikasi --baseline`. Until the team accepts the redline, Mendeley Cite may still see the old (deleted) citations; accept, then Refresh.
+- After InsertFile the master's own style definitions win; `t1_merge.py --styles` copies the rebuild's styles + page setup into the master (also run automatically after a full merge).
