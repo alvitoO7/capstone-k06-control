@@ -334,20 +334,26 @@ def cite() -> None:
 
 # ---------------------------------------------------------------- pdf
 def pdf() -> None:
-    app, doc = open_isolated(OUT)
+    tmp = WORK / "T1_rebuild_pdfcopy.docx"
+    shutil.copy2(OUT, tmp)  # work on a copy so a lock on T1_rebuild.docx cannot make it read-only
+    app, doc = open_isolated(tmp)
     try:
         restore_page_breaks(doc)
-        for t in doc.TablesOfContents:
-            t.Update()
-        for t in doc.TablesOfFigures:
-            t.Update()
+        for coll in (doc.TablesOfContents, doc.TablesOfFigures):
+            for t in coll:
+                try:
+                    t.Update()
+                except Exception as e:  # noqa: BLE001
+                    log(f"[pdf][WARN] list update failed: {e}")
         doc.ExportAsFixedFormat(str(WORK / "T1_rebuild.pdf"), 17)
         log(f"[pdf] {WORK / 'T1_rebuild.pdf'} | pages={doc.ComputeStatistics(2)} "
             f"| fields={doc.Fields.Count} | content controls={doc.ContentControls.Count}")
-        doc.Save()
     finally:
-        doc.Close(False)
-        app.Quit()
+        for fn in (lambda: doc.Close(False), app.Quit):
+            try:
+                fn()
+            except Exception:  # noqa: BLE001
+                pass
 
 
 if __name__ == "__main__":

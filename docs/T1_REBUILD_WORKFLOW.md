@@ -39,3 +39,5 @@ Preferred (AGENTS rule 6): tracked whole-body replacement inside the open master
 - Scripts use an isolated, minimized Word (`DispatchEx`); hidden-window `Selection` use crashed Word on 2026-12-10 — avoid `Selection` on hidden documents.
 - A content control's `.Range` is its inside; copy `Range(cc.Start-1, cc.End+1)` to carry the control itself.
 - Word wildcard `{n,m}` fails under some list-separator locales; Python heredocs that write `\b` into regexes produce a literal backspace — check generated scripts for `\x08`.
+- `cite` only sees documents open **before** it starts; "[cite][ERROR] open the T1 master" means the master was not open in Word yet.
+- If an isolated Word crashes it can keep `T1_rebuild.docx` locked (later opens become read-only, "This command is not available"). `pdf` therefore exports from a temporary copy; close stray `WINWORD.EXE` processes (no visible window) via Task Manager when this happens.
