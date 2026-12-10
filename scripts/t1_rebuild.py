@@ -30,6 +30,8 @@ WORK = Path(r"E:\Kuliah\Capstone Mete\Revision Input\_t1_rebuild")
 OUT = WORK / "T1_rebuild.docx"
 LOG = WORK / "t1_rebuild.log"
 MASTER_STEM, MASTER_DOC = "01_T1_Identifikasi", "Kelompok 06_Nahlayla Punta_Tugas 1.docx"
+TAG = "T1"  # overridden by scripts/chapter_rebuild.py
+KEEP_HIGHLIGHT = False
 WD_YELLOW, WD_SEQ, WD_ONLY_LABEL_NUM = 7, 12, 3
 CAP_RE = re.compile(r"^(Tabel|Gambar) (\d+) \S")
 CITE_RE = re.compile(r"\[(\d{1,2}(?:\s*[,–-]\s*\d{1,2})*)\]")
@@ -141,6 +143,79 @@ def match_body_font(doc, s: int, e: int) -> None:
     r.Font.Size = size
 
 
+def clear_highlights(doc) -> int:
+    """Remove the reviewer's yellow highlights (the tracked merge already shows what is new);
+    their text is saved to <TAG>_highlighted_new.txt so nothing is lost."""
+    found = []
+    rng = doc.Content
+    f = rng.Find
+    f.ClearFormatting()
+    f.Highlight = True
+    f.Text = ""
+    f.Format = True
+    f.Forward = True
+    f.Wrap = 0
+    while f.Execute():
+        if rng.End <= rng.Start:
+            break
+        found.append(str(rng.Text).strip())
+        rng.HighlightColorIndex = 0
+        rng.Collapse(0)
+    (WORK / f"{TAG}_highlighted_new.txt").write_text("\n---\n".join(found) + "\n", encoding="utf-8")
+    log(f"[build] cleared {len(found)} highlighted passage(s) (saved to {TAG}_highlighted_new.txt)")
+    return len(found)
+
+
+def ieee_to_ris(entry: str) -> str:
+    """Best-effort IEEE entry -> RIS record (check in Mendeley after import)."""
+    e = entry.strip()
+    tag = lambda k, v: f"{k}  - {v}\n"  # noqa: E731
+    q = re.search(r"[“\"](.+?)[,]?[”\"]", e)
+    if not q:  # standard / regulation / book without quoted title
+        std = re.search(r"\b(ISO|IEC|SNI|DIN|ASTM|ANSI|JIS)\s[\w.:\-/ ]+?\d{4}", e)
+        out = tag("TY", "GEN")
+        parts = [x.strip() for x in e.split(",")]
+        if std:
+            out += tag("AU", "International Organization for Standardization" if std.group(1) == "ISO" else std.group(1))
+            out += tag("TI", parts[0]) + tag("M1", std.group(0)) + tag("SN", std.group(0))
+        else:
+            out += tag("AU", parts[0]) + tag("TI", ", ".join(parts[1:2]) or e[:200])
+        yr = re.findall(r"\b(?:19|20)\d{2}\b", e)
+        if yr:
+            out += tag("PY", yr[-1])
+        return out + "ER  - \n"
+    authors = e[:q.start()].strip().rstrip(",")
+    rest = e[q.end():].strip(" ,.")
+    out = tag("TY", "JOUR")
+    for a in re.split(r",\s*(?:and\s+)?|\s+and\s+", authors):
+        a = a.strip()
+        if a and a not in ("et al.", "et al"):
+            m = re.match(r"^((?:[A-Z]\.\s?-?)+)\s*(.+)$", a)
+            out += tag("AU", f"{m.group(2)}, {m.group(1).strip()}" if m else a)
+    out += tag("TI", q.group(1).strip().rstrip(","))
+    jo = re.split(r",\s*(?:vol\.|no\.|pp\.|\d{4})", rest)[0].strip()
+    if jo:
+        out += tag("JO", jo)
+    for k, rx in (("VL", r"vol\.\s*([\w-]+)"), ("IS", r"no\.\s*([\w-]+)")):
+        m = re.search(rx, rest)
+        if m:
+            out += tag(k, m.group(1))
+    m = re.search(r"pp\.\s*(\d+)\s*[–-]\s*(\d+)", rest)
+    if m:
+        out += tag("SP", m.group(1)) + tag("EP", m.group(2))
+    yr = re.findall(r"\b(?:19|20)\d{2}\b", rest)
+    if yr:
+        out += tag("PY", yr[-1] if "doi" not in rest else yr[0])
+    m = re.search(r"doi:\s*(\S+?)\.?$", rest)
+    if m:
+        out += tag("DO", m.group(1))
+    return out + "ER  - \n"
+
+
+def write_ris(entries: dict, path: Path) -> None:
+    path.write_text("\n".join(ieee_to_ris(v) for _, v in sorted(entries.items())), encoding="utf-8")
+
+
 def open_isolated(path: Path):
     app = w.DispatchEx("Word.Application")
     app.DisplayAlerts = 0
@@ -160,6 +235,8 @@ def build() -> None:
         breaks = h1_new_page_titles(doc)
         (WORK / "page_breaks.json").write_text(json.dumps(breaks, ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"[build] headings starting a new page in revision: {breaks}")
+        if not KEEP_HIGHLIGHT:
+            clear_highlights(doc)
         # 1. captions: Caption style + SEQ number (skip typed DAFTAR TABEL lines: they end with a page number)
         lst = section_range(doc, "DAFTAR TABEL")
         lst_span = (lst.Start, lst.End) if lst else (-1, -1)
@@ -254,7 +331,7 @@ def cite() -> None:
     docs, _, _ = _collect_open_word_docs()
     master = _find_matching_open_doc(docs, MASTER_STEM, MASTER_DOC)
     if master is None:
-        log("[cite][ERROR] open the T1 master in Word first")
+        log(f"[cite][ERROR] open the {TAG} master in Word first")
         raise SystemExit(2)
     app = master.Application
     work = app.Documents.Open(str(OUT), AddToRecentFiles=False, Visible=True)
@@ -291,6 +368,7 @@ def cite() -> None:
                 hits.append((p.Range.Start + m.start(), p.Range.Start + m.end(), m.group(0), expand(m.group(1))))
         moved = marked = 0
         new_refs: set[int] = set()
+        marked_nums: set[int] = set()
         for s, e, raw, nums in sorted(hits, reverse=True):
             tgt = work.Range(s, e)
             if str(tgt.Text) != raw:
@@ -309,6 +387,7 @@ def cite() -> None:
                 tgt.Text = f"[INSERT CITATION: {names}]"
                 tgt.HighlightColorIndex = WD_YELLOW
                 marked += 1
+                marked_nums |= set(nums)
                 new_refs |= {n for n in nums if r_title.get(n) not in m_title.values()}
         log(f"[cite] citations copied from master: {moved}; yellow markers: {marked}")
 
@@ -322,9 +401,14 @@ def cite() -> None:
             bib_rng.Font.Size = 12
             log("[cite] Daftar Pustaka -> master Mendeley bibliography control (click Refresh in Mendeley Cite)")
         missing = sorted(new_refs)
-        (WORK / "T1_new_refs_to_add.txt").write_text(
+        write_ris({n: rev_bib[n] for n in missing if n in rev_bib}, WORK / f"{TAG}_new_refs.ris")
+        known = sorted(n for n in marked_nums if n not in new_refs and n in rev_bib)
+        write_ris({n: rev_bib[n] for n in known}, WORK / f"{TAG}_maybe_in_library.ris")
+        log(f"[cite] .ris written: {TAG}_new_refs.ris ({len(missing)}), {TAG}_maybe_in_library.ris ({len(known)}: "
+            "in the master's bibliography text; import only if Mendeley search cannot find them)")
+        (WORK / f"{TAG}_new_refs_to_add.txt").write_text(
             "\n".join(f"[{n}] {rev_bib.get(n, '')}" for n in missing) + "\n", encoding="utf-8")
-        log(f"[cite] references not in master Mendeley (add via Mendeley, see T1_new_refs_to_add.txt): {missing}")
+        log(f"[cite] references not in master Mendeley (add via Mendeley, see {TAG}_new_refs_to_add.txt / {TAG}_new_refs.ris): {missing}")
         restore_page_breaks(work)
         work.Save()
         log("[cite] DONE")
@@ -334,7 +418,7 @@ def cite() -> None:
 
 # ---------------------------------------------------------------- pdf
 def pdf() -> None:
-    tmp = WORK / "T1_rebuild_pdfcopy.docx"
+    tmp = WORK / f"{TAG}_rebuild_pdfcopy.docx"
     shutil.copy2(OUT, tmp)  # work on a copy so a lock on T1_rebuild.docx cannot make it read-only
     app, doc = open_isolated(tmp)
     try:
@@ -345,8 +429,8 @@ def pdf() -> None:
                     t.Update()
                 except Exception as e:  # noqa: BLE001
                     log(f"[pdf][WARN] list update failed: {e}")
-        doc.ExportAsFixedFormat(str(WORK / "T1_rebuild.pdf"), 17)
-        log(f"[pdf] {WORK / 'T1_rebuild.pdf'} | pages={doc.ComputeStatistics(2)} "
+        doc.ExportAsFixedFormat(str(WORK / f"{TAG}_rebuild.pdf"), 17)
+        log(f"[pdf] {WORK / (TAG + '_rebuild.pdf')} | pages={doc.ComputeStatistics(2)} "
             f"| fields={doc.Fields.Count} | content controls={doc.ContentControls.Count}")
     finally:
         for fn in (lambda: doc.Close(False), app.Quit):

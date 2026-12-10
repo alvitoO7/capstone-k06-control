@@ -26,6 +26,8 @@ from splice_t6 import splice  # noqa: E402
 WORK = Path(r"E:\Kuliah\Capstone Mete\Revision Input\_t1_rebuild")
 SRC = WORK / "T1_rebuild.docx"
 LOG = WORK / "t1_rebuild.log"
+TAG = "T1"  # overridden by scripts/chapter_rebuild.py
+MASTER_STEM, MASTER_DOC = "01_T1_Identifikasi", "Kelompok 06_Nahlayla Punta_Tugas 1.docx"
 
 
 def log(msg: str) -> None:
@@ -38,9 +40,9 @@ def styles(doc) -> None:
     """Make the master use the rebuild's style definitions and page setup (formatting only)."""
     import win32com.client as w
     doc.CopyStylesFromTemplate(str(SRC))
-    log("styles copied from T1_rebuild.docx (Normal, Heading 1/2, List Paragraph, Caption, TOC ...)")
+    log(f"styles copied from {SRC.name} (Normal, Heading 1/2, List Paragraph, Caption, TOC ...)")
     app = doc.Application
-    src = app.Documents.Open(str(WORK / "T1_merge_stage.docx"), ReadOnly=True, AddToRecentFiles=False, Visible=False)
+    src = app.Documents.Open(str(WORK / f"{TAG}_merge_stage.docx"), ReadOnly=True, AddToRecentFiles=False, Visible=False)
     try:
         sp = src.Sections(1).PageSetup
         attrs = ("PaperSize", "Orientation", "TopMargin", "BottomMargin", "LeftMargin", "RightMargin",
@@ -67,19 +69,19 @@ def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     docs, _, _ = _collect_open_word_docs()
     if any(str(d.Name).lower() == SRC.name.lower() for d in docs):
-        log("ERROR close T1_rebuild.docx in Word first")
+        log(f"ERROR close {SRC.name} in Word first")
         return 2
-    doc = _find_matching_open_doc(docs, "01_T1_Identifikasi", "Kelompok 06_Nahlayla Punta_Tugas 1.docx")
+    doc = _find_matching_open_doc(docs, MASTER_STEM, MASTER_DOC)
     if doc is None:
-        log("ERROR open the T1 OneDrive master in Word first")
+        log(f"ERROR open the {TAG} OneDrive master in Word first")
         return 2
     try:
         if bool(doc.AutoSaveOn):
-            log("ERROR turn AutoSave OFF on the T1 master first")
+            log(f"ERROR turn AutoSave OFF on the {TAG} master first")
             return 2
     except Exception:
         pass
-    stage = WORK / "T1_merge_stage.docx"
+    stage = WORK / f"{TAG}_merge_stage.docx"
     shutil.copy2(SRC, stage)  # insert from a copy so no lock can interfere
     if "--styles" in sys.argv:  # formatting-only fix on an already merged master
         styles(doc)
@@ -87,7 +89,7 @@ def main() -> int:
         return 0
     log(f"master revisions before: {doc.Revisions.Count} | paragraphs: {doc.Paragraphs.Count}")
     doc.TrackRevisions = True
-    splice(doc, 0, doc.Content.End - 1, stage, "T1 BODY")
+    splice(doc, 0, doc.Content.End - 1, stage, f"{TAG} BODY")
     # refresh generated lists in Final view, tracking off only for the field refresh
     v = doc.ActiveWindow.View
     pm, pv = int(v.RevisionsFilter.Markup), int(v.RevisionsFilter.View)

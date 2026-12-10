@@ -1,37 +1,33 @@
 {
   "01_T1_Identifikasi.docx": {
-    "snapshot_sha256": "f7b1807e9adae7ac481026f038f6a0370f5bfb373261f693c3132cd9dd662165",
+    "snapshot_sha256": "d20216077fbd6656849ee1ae8b8cb265a6e0e005fb043c82b8bae78f08205942",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 1.docx",
     "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 1.docx",
     "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-08T03:29:00Z",
+    "modified_at": "2026-12-10T09:05:00Z",
     "xray": {
-      "pages": 15,
-      "tables": 4,
+      "pages": 18,
+      "tables": 3,
       "csl_citation_count": 0,
-      "mendeley_cite_count": 22,
+      "mendeley_cite_count": 29,
       "open_ins": 0,
       "open_del": 0,
       "comments": 0,
       "pengesahan_has_image": true,
       "low_dpi": [
-        "image1.png: 220 DPI (<300)",
-        "image5.png: 164 DPI (<300)",
-        "image6.png: 219 DPI (<300)",
-        "image7.png: 219 DPI (<300)",
-        "image8.png: 220 DPI (<300)",
-        "image9.jpeg: 254 DPI (<300)",
-        "image2.jpeg: 220 DPI (<300)",
-        "image3.jpeg: 220 DPI (<300)"
+        "image1.png: 245 DPI (<300)",
+        "image5.jpg: 221 DPI (<300)",
+        "image6.jpg: 295 DPI (<300)",
+        "image7.jpg: 119 DPI (<300)"
       ]
     }
   },
   "02_T2_Kebutuhan_DRO.docx": {
-    "snapshot_sha256": "5e668c99f93d436e04620dc630424b50478d6bc24d32a19d90e98389d276d7e5",
+    "snapshot_sha256": "ed36be3f4c32b75eb4572e2a62e1a15ae3e975b3412ded7564e91795ce214f73",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 2.docx",
     "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 2.docx",
-    "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-08T09:36:00Z",
+    "last_modified_by": "Lenovo loq",
+    "modified_at": "2026-12-10T01:25:00Z",
     "xray": {
       "pages": 21,
       "tables": 10,
@@ -55,21 +51,21 @@
         "image17.jpeg: 220 DPI (<300)",
         "image18.jpeg: 220 DPI (<300)",
         "image2.jpeg: 220 DPI (<300)",
-        "image3.jpeg: 220 DPI (<300)"
+        "image4.jpeg: 220 DPI (<300)"
       ]
     }
   },
   "03_T3_Literatur.docx": {
-    "snapshot_sha256": "e1a0c8e808999bb879c20affcdc37c77c60c576a9abb2ffa2befeaec09110ca8",
+    "snapshot_sha256": "b3108678c1924f260d8123db49b12bdf2d8081d435e02f0f64399c3245fc68a7",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 3.docx",
     "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 3.docx",
-    "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-08T09:43:00Z",
+    "last_modified_by": "Lenovo loq",
+    "modified_at": "2026-12-10T06:48:00Z",
     "xray": {
       "pages": 44,
-      "tables": 5,
+      "tables": 6,
       "csl_citation_count": 0,
-      "mendeley_cite_count": 69,
+      "mendeley_cite_count": 73,
       "open_ins": 0,
       "open_del": 0,
       "comments": 0,
@@ -84,18 +80,18 @@
         "image10.jpeg: 101 DPI (<300)",
         "image11.jpeg: 107 DPI (<300)",
         "image2.jpeg: 220 DPI (<300)",
-        "image3.jpeg: 220 DPI (<300)"
+        "image4.jpeg: 220 DPI (<300)"
       ]
     }
   },
   "04_T4_Perencanaan.docx": {
-    "snapshot_sha256": "2ce9e98d3ebcd01896fbae33877ae0ec0e02979b517765ea1c5b03cd6be7f41e",
+    "snapshot_sha256": "b275999c219a9d8d7fe5105703df02bc03c4dbe7d9a3b1d57e48316a7b730a56",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 4.docx",
     "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 4.docx",
-    "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-08T03:19:00Z",
+    "last_modified_by": "Lenovo loq",
+    "modified_at": "2026-12-09T18:15:00Z",
     "xray": {
-      "pages": 44,
+      "pages": 45,
       "tables": 13,
       "csl_citation_count": 0,
       "mendeley_cite_count": 5,
@@ -111,7 +107,7 @@
         "image9.png: 220 DPI (<300)",
         "image10.jpeg: 145 DPI (<300)",
         "image11.jpeg: 144 DPI (<300)",
-        "image12.emf: 129 DPI (<300)",
+        "image12.emf: 178 DPI (<300)",
         "image13.emf: 153 DPI (<300)",
         "image2.jpeg: 220 DPI (<300)",
         "image3.jpeg: 220 DPI (<300)"
@@ -119,13 +115,13 @@
     }
   },
   "05_T5_Seleksi_Konsep.docx": {
-    "snapshot_sha256": "19e19a8a05f9090b1f7dc3fa1a1a4d0c0be55e94f65094b8ec11d668807deef8",
+    "snapshot_sha256": "1f00c5d39b21e7f52863a4fe9697d4f40fd0e8ddc2c48362a3c45c9a4e45c5fb",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 5.docx",
     "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 5.docx",
-    "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-08T09:43:00Z",
+    "last_modified_by": "Lenovo loq",
+    "modified_at": "2026-12-10T06:20:00Z",
     "xray": {
-      "pages": 28,
+      "pages": 27,
       "tables": 12,
       "csl_citation_count": 0,
       "mendeley_cite_count": 0,
@@ -135,7 +131,7 @@
       "pengesahan_has_image": true,
       "low_dpi": [
         "image1.png: 220 DPI (<300)",
-        "image6.jpeg: 220 DPI (<300)",
+        "image6.jpg: 161 DPI (<300)",
         "image7.png: 210 DPI (<300)",
         "image8.png: 210 DPI (<300)",
         "image9.jpeg: 224 DPI (<300)",
@@ -145,22 +141,23 @@
     }
   },
   "06_T6_Embodiment.docx": {
-    "snapshot_sha256": "d52bde28229753ea25befdae75ebbd934b8093286e0d095750d5fc6437b371aa",
+    "snapshot_sha256": "1d73c56e0b3d131b5a260281efd33420b9a3a956a243eeb66382d1dc45b2267b",
     "original_name": "Kelompok 06_Nahlayla Punta_Tugas 6.docx",
     "source_path": "https://d.docs.live.net/a43dc5d6839cec18/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/Kelompok 06_Nahlayla Punta_Tugas 6.docx",
     "last_modified_by": "Muhammad Alvito",
-    "modified_at": "2026-12-09T21:30:00Z",
+    "modified_at": "2026-12-10T06:53:00Z",
     "xray": {
-      "pages": 114,
-      "tables": 91,
+      "pages": 58,
+      "tables": 17,
       "csl_citation_count": 0,
-      "mendeley_cite_count": 14,
-      "open_ins": 1890,
-      "open_del": 8125,
+      "mendeley_cite_count": 54,
+      "open_ins": 11,
+      "open_del": 11,
       "comments": 0,
       "pengesahan_has_image": true,
       "low_dpi": [
         "image1.png: 220 DPI (<300)",
+        "image5.png: 221 DPI (<300)",
         "image6.png: 220 DPI (<300)",
         "image7.png: 220 DPI (<300)",
         "image8.png: 220 DPI (<300)",
@@ -169,24 +166,8 @@
         "image14.png: 281 DPI (<300)",
         "image16.png: 266 DPI (<300)",
         "image17.png: 266 DPI (<300)",
-        "image25.png: 280 DPI (<300)",
-        "image30.png: 289 DPI (<300)",
-        "image31.png: 284 DPI (<300)",
-        "image34.png: 264 DPI (<300)",
-        "image35.png: 280 DPI (<300)",
-        "image36.png: 280 DPI (<300)",
-        "image37.png: 280 DPI (<300)",
-        "image38.png: 280 DPI (<300)",
-        "image39.png: 264 DPI (<300)",
-        "image40.png: 264 DPI (<300)",
-        "image41.png: 264 DPI (<300)",
-        "image42.png: 252 DPI (<300)",
-        "image43.png: 220 DPI (<300)",
-        "image44.png: 220 DPI (<300)",
-        "image45.png: 280 DPI (<300)",
-        "image46.png: 280 DPI (<300)",
-        "image47.png: 280 DPI (<300)",
-        "image48.png: 280 DPI (<300)",
+        "image25.png: 220 DPI (<300)",
+        "image26.png: 220 DPI (<300)",
         "image2.jpeg: 220 DPI (<300)",
         "image3.jpeg: 220 DPI (<300)"
       ]
